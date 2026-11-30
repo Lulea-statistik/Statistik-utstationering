@@ -130,6 +130,13 @@
     "precision": "street",
     "source": "OpenStreetMap Nominatim"
   },
+  "Domarvägen 2 96139 Boden|Boden": {
+    "lat": 65.7994183,
+    "lon": 21.744693,
+    "matched_name": "Domarvägen, Södra Svartbyn, Bodens kommun, Norrbottens län, 961 39, Sverige",
+    "precision": "street",
+    "source": "OpenStreetMap Nominatim"
+  },
   "Drottninggatan 4 96135 Boden|Boden": {
     "lat": 65.82430210388,
     "lon": 21.686909698035,
@@ -232,6 +239,13 @@
     "source": "OpenStreetMap Nominatim"
   },
   "Hummergatan 10 97334 Luleå|Luleå": {
+    "lat": 65.5997688,
+    "lon": 22.1452243,
+    "matched_name": "Hummergatan, Bergviken, Luleå, Luleå kommun, Norrbottens län, 973 34, Sverige",
+    "precision": "street",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Hummergatan 3A 97334 Luleå|Luleå": {
     "lat": 65.5997688,
     "lon": 22.1452243,
     "matched_name": "Hummergatan, Bergviken, Luleå, Luleå kommun, Norrbottens län, 973 34, Sverige",
@@ -645,6 +659,13 @@
     "lat": 65.5656155,
     "lon": 22.2168165,
     "matched_name": "Uddebovägen, Örnäset, Luleå, Luleå kommun, Norrbottens län, 974 38, Sverige",
+    "precision": "street",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Victoriavägen 8 97437 Luleå|Luleå": {
+    "lat": 65.5495785,
+    "lon": 22.2427756,
+    "matched_name": "Victoriavägen, Luleå, Luleå kommun, Norrbottens län, 974 54, Sverige",
     "precision": "street",
     "source": "OpenStreetMap Nominatim"
   },
