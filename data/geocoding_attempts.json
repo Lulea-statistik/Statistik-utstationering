@@ -1,8 +1,8 @@
 {
   "Flarkenvägen 15 Boden|Boden": {
-    "failures": 5,
-    "last_attempt": "2026-11-16",
-    "next_retry": "2026-12-02",
+    "failures": 6,
+    "last_attempt": "2026-12-07",
+    "next_retry": "2027-01-06",
     "status": "not_found"
   },
   "Hydrogränd 2 96143 Boden|Boden": {
@@ -15,6 +15,12 @@
     "failures": 1,
     "last_attempt": "2026-10-14",
     "next_retry": "2026-10-15",
+    "status": "not_found"
+  },
+  "Ronningsvägen 15 96140 Boden|Boden": {
+    "failures": 1,
+    "last_attempt": "2026-12-07",
+    "next_retry": "2026-12-08",
     "status": "not_found"
   },
   "Rödkallen 66 97592 Luleå|Luleå": {
@@ -30,9 +36,9 @@
     "status": "not_found"
   },
   "Viktoriavägen 1 97437 Luleå|Luleå": {
-    "failures": 5,
-    "last_attempt": "2026-11-16",
-    "next_retry": "2026-12-02",
+    "failures": 6,
+    "last_attempt": "2026-12-07",
+    "next_retry": "2027-01-06",
     "status": "not_found"
   },
   "Övre Buddbyn 141 96192 Boden|Boden": {
