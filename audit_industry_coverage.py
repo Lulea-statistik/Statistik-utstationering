@@ -34,24 +34,50 @@ class MembershipChanged(AuditError):
 
 
 def identity_index(records):
-    """Require exactly one observation per registration identity, excluding quantity."""
+    """Group source rows by identity, retaining every occurrence and quantity."""
     result = {}
     for key, n in records.items():
-        identity = key[:-1]
-        if n != 1 or identity in result:
-            raise AuditError("Registreringsidentiteten är inte entydig; kan inte koppla antal säkert.")
-        result[identity] = key
+        result.setdefault(key[:-1], Counter())[key] += n
     return result
+
+
+def membership_counts(records):
+    return Counter({identity: sum(group.values())
+                    for identity, group in identity_index(records).items()})
+
+
+def duplicate_stats(records):
+    counts = membership_counts(records)
+    return {
+        "unika_gruppidentiteter": len(counts),
+        "upprepade_identiteter": sum(n > 1 for n in counts.values()),
+        "extra_forekomster_i_upprepade_identiteter": sum(n - 1 for n in counts.values()),
+        "exakta_dubblettrader": sum(n - 1 for n in records.values()),
+    }
 
 
 def compare_membership(before, after):
     a, b = identity_index(before), identity_index(after)
+    ak, bk = membership_counts(before), membership_counts(after)
+    shared = a.keys() & b.keys()
     return {
         "saknade_identiteter": len(a.keys() - b.keys()),
         "extra_identiteter": len(b.keys() - a.keys()),
-        "andrat_antal": sum(a[k][-1] != b[k][-1] for k in a.keys() & b.keys()),
-        "netto_antalsforandring": sum(b[k][-1] - a[k][-1] for k in a.keys() & b.keys()),
+        "saknade_forekomster": sum((ak - bk).values()),
+        "extra_forekomster": sum((bk - ak).values()),
+        "andrat_antal": sum(a[k] != b[k] for k in shared if ak[k] == bk[k]),
+        "netto_antalsforandring": sum(workers(b[k]) - workers(a[k]) for k in shared if ak[k] == bk[k]),
     }
+
+
+def choose_pagination_result(observations):
+    """Use latest of two matching identity multisets, never merely similar totals."""
+    if len(observations) < 2:
+        return None
+    latest = membership_counts(observations[-1])
+    if any(membership_counts(previous) == latest for previous in observations[:-1]):
+        return len(observations) - 1
+    return None
 
 
 def workers(records):
@@ -120,12 +146,14 @@ def partition(codes, parent, query, leaves, checks):
         "overlappande_identiteter": len(overlap_ids),
     }
     checks.append(check)
-    if overlap_ids:
-        raise AuditError("Samma registreringsidentitet förekommer i flera branschgrupper.")
-    if missing_ids or extra_ids:
-        raise MembershipChanged("Registreringsidentiteterna stämmer inte mellan branschgrupperna och föräldern.")
     change = compare_membership(parent, union)
     check.update(change)
+    check["upprepade_identiteter_foralder"] = duplicate_stats(parent)["upprepade_identiteter"]
+    check["upprepade_identiteter_barn"] = duplicate_stats(union)["upprepade_identiteter"]
+    if overlap_ids:
+        raise AuditError("Samma registreringsidentitet förekommer i flera branschgrupper.")
+    if change["saknade_forekomster"] or change["extra_forekomster"]:
+        raise MembershipChanged("Registreringsidentiteter eller radmultiplicitet stämmer inte vid delning.")
     check["antal_avviker"] = bool(change["andrat_antal"])
     if check["antal_avviker"]:
         print(f"Antal varierade i {change['andrat_antal']} identiska registreringar; "
@@ -172,6 +200,26 @@ class LiveSearch:
         self.searches = 0
 
     def search(self, municipality, codes):
+        first, entry, sizes = self._search_once(municipality, codes)
+        if not entry["identiteter_over_sidgranser"]:
+            return first
+        # The same identity can legitimately span pages; it may also be an
+        # unstable sort/page boundary. Verify independently with a smaller size.
+        observations, entries = [first], [entry]
+        alternatives = [size for size in sizes if size != entry["sidstorlek"]]
+        for size in (alternatives + [entry["sidstorlek"]] * 2)[:2]:
+            result, next_entry, _ = self._search_once(municipality, codes, size)
+            observations.append(result)
+            entries.append(next_entry)
+            selected = choose_pagination_result(observations)
+            if selected is not None:
+                for i, item in enumerate(entries):
+                    item["paginering_verifierad"] = i == selected
+                print(f"Paginering avstämd mellan två sökningar ({municipality}).", flush=True)
+                return observations[selected]
+        raise MembershipChanged("Pagineringen gav inte två överensstämmande radidentitetsmängder.")
+
+    def _search_once(self, municipality, codes, page_size=None):
         if self.searches >= self.max_searches:
             raise AuditError("Anropsbudgeten uppnåddes innan verifieringen var klar.")
         if not codes or any(code not in self.options for code in codes):
@@ -191,7 +239,16 @@ class LiveSearch:
         page.locator("select#C").select_option(value="0")
         page.locator("select#E").select_option(value="0")
         page.locator("#ContractorName").fill("")
-        page.locator("#SelectedHitsPerPage").select_option(value="50")
+        sizes = sorted({int(x) for x in page.locator("#SelectedHitsPerPage option").evaluate_all(
+            "(options)=>options.map(o=>o.value.trim())"
+        ) if x.isdecimal() and int(x) > 0}, reverse=True)
+        if not sizes:
+            raise AuditError("Inga giltiga sidstorlekar i sökformuläret.")
+        size = sizes[0] if page_size is None else page_size
+        if size not in sizes:
+            raise AuditError("Begärd sidstorlek saknas i formuläret.")
+        page.locator("#SelectedHitsPerPage").select_option(value=str(size))
+        entry["sidstorlek"] = size
         with page.expect_navigation(wait_until="domcontentloaded", timeout=60000):
             page.locator("#posting-search-form").evaluate("(form)=>form.submit()")
         page.wait_for_load_state("networkidle")
@@ -209,6 +266,8 @@ class LiveSearch:
         entry["filter_atergivet"] = bool(industry_value and county_value)
         result = Counter()
         previous = set()
+        seen_identities, cross_page_identities = set(), set()
+        page_counts = []
         now = datetime.now(ZoneInfo("Europe/Stockholm"))
         for page_no in range(1, 101):
             links = page.locator("#posting-results a[href*='id=']")
@@ -236,22 +295,30 @@ class LiveSearch:
             if keys in previous:
                 raise AuditError("Upprepad resultatsida; avbryter för att undvika dubbelräkning.")
             previous.add(keys)
+            ids = {key[:-1] for key in keys}
+            cross_page_identities.update(seen_identities & ids)
+            seen_identities.update(ids)
+            page_counts.append(len(keys))
             result.update(keys)
             time.sleep(self.delay)
             if not click_next(page):
                 break
         else:
             raise AuditError("Resultatet nådde sidgränsen innan pagineringen avslutades.")
-        entry.update(describe(result), status="klar")
+        entry.update(describe(result), **duplicate_stats(result), status="klar",
+                     sidor=page_counts, identiteter_over_sidgranser=len(cross_page_identities))
         print(f"Sökning {self.searches}: {municipality}, {len(codes)} branschvärden, "
-              f"{sum(result.values())} registreringar, {workers(result)} arbetstagare", flush=True)
-        return result
+              f"{sum(result.values())} registreringar, {workers(result)} arbetstagare; "
+              f"upprepade identiteter={entry['upprepade_identiteter']}, "
+              f"över sidgränser={entry['identiteter_over_sidgranser']}", flush=True)
+        return result, entry, sizes
 
 
 def audit_municipality(municipality, codes, search, report, options):
     query = lambda values: search(municipality, values)
     baseline = query(codes)
     report["baslinje"] = describe(baseline)
+    report["baslinje_identiteter"] = duplicate_stats(baseline)
     if not baseline:
         raise AuditError("Den ordinarie totalsökningen är tom; kontroll krävs.")
     leaves = {}
@@ -265,17 +332,16 @@ def audit_municipality(municipality, codes, search, report, options):
         "extra": describe(final - baseline),
         **change,
     }
-    if change["saknade_identiteter"] or change["extra_identiteter"]:
-        raise MembershipChanged("Registreringsidentiteterna förändrades i totalsökningen.")
+    if change["saknade_forekomster"] or change["extra_forekomster"]:
+        raise MembershipChanged("Registreringsidentiteter eller radmultiplicitet förändrades i totalsökningen.")
     combined = sum(leaves.values(), Counter())
     final_index = identity_index(final)
-    observed_index = identity_index(combined)
-    if final_index.keys() != observed_index.keys():
-        raise MembershipChanged("Enskilda branschers identiteter stämmer inte mot slutsökningen.")
+    if membership_counts(final) != membership_counts(combined):
+        raise MembershipChanged("Enskilda branschers identiteter och radmultiplicitet stämmer inte mot slutsökningen.")
     # Use one common source snapshot for all employee counts. Never add counts
     # observed at different times across individual industry requests.
     reference_leaves = {
-        code: Counter(final_index[key[:-1]] for key in leaves[code])
+        code: sum((final_index[identity] for identity in identity_index(leaves[code])), Counter())
         for code in codes
     }
     normalized = sum(reference_leaves.values(), Counter())
@@ -287,6 +353,7 @@ def audit_municipality(municipality, codes, search, report, options):
         for code in codes
     ]
     report["klassificerat"] = describe(normalized)
+    report["slutbaslinje_identiteter"] = duplicate_stats(final)
     report["antal_vid_branschvisa_sokningar"] = describe(combined)
     report["antal_jamfort_med_referens"] = compare_membership(combined, final)
     report["antalsvariation_vid_delning"] = sum(

@@ -2,7 +2,7 @@
 import unittest
 from collections import Counter
 from types import SimpleNamespace
-from audit_industry_coverage import AuditError, audit_municipality, audit_with_retry, partition, record_key, ZERO, classify_empty
+from audit_industry_coverage import AuditError, audit_municipality, audit_with_retry, partition, record_key, ZERO, classify_empty, choose_pagination_result, duplicate_stats
 
 def row(id, workers):
     return ("Luleå", id, "Exempel AB", "Exempelväg", workers)
@@ -116,6 +116,37 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(actual["forsok"], 2)
         self.assertEqual(actual["tidigare_forsok"][0]["status"], "ej_avstamd")
         self.assertEqual(actual["klassificerat"]["arbetstagare"], 13)
+
+    def test_repeated_identity_within_one_industry(self):
+        same = row("A", 12)
+        self.by_code["01"] = Counter({self.a: 1, same: 1})
+        report = {"delningskontroller": []}
+        audit_municipality("Luleå", self.codes, lambda _, codes: self.query(codes),
+                           report, self.options)
+        self.assertEqual(report["klassificerat"], {"registreringar": 3, "arbetstagare": 25})
+        self.assertEqual(report["branschresultat"][1]["registreringar"], 2)
+        self.assertEqual(report["slutbaslinje_identiteter"]["upprepade_identiteter"], 1)
+
+    def test_exact_duplicate_occurrence_preserved_and_flagged(self):
+        self.by_code["01"] = Counter({self.a: 2})
+        report = {"delningskontroller": []}
+        audit_municipality("Luleå", self.codes, lambda _, codes: self.query(codes),
+                           report, self.options)
+        self.assertEqual(report["klassificerat"]["arbetstagare"], 23)
+        self.assertEqual(report["slutbaslinje_identiteter"]["exakta_dubblettrader"], 1)
+
+    def test_missing_occurrence_rejected(self):
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], Counter({self.a: 2, self.b: 1}),
+                      lambda c: Counter({self.a if c == ["01"] else self.b: 1}), {}, [])
+
+    def test_pagination_requires_matching_identity_and_multiplicity(self):
+        first = Counter({self.a: 2, self.b: 1})
+        second = Counter({self.a: 1, self.b: 2})
+        third = Counter({row("A", 12): 1, self.b: 2})
+        self.assertIsNone(choose_pagination_result([first, second]))
+        self.assertEqual(choose_pagination_result([first, second, third]), 2)
+        self.assertEqual(duplicate_stats(first)["upprepade_identiteter"], 1)
 
     def test_key_ignores_filter_url_and_preserves_address_and_count(self):
         r = SimpleNamespace(DetailURL="https://www.av.se/search?id=01234567-aaaa-bbbb-cccc-0123456789ab&E=1",
