@@ -21,3 +21,22 @@ Lokalt med installerade beroenden och Chromium:
 python -m unittest -v test_industry_audit
 python audit_industry_coverage.py --max-searches 300 --delay 1.5
 ```
+
+## Daglig branschinsamling (etapp 2)
+
+`collect_industry_daily.py` körs separat från den ordinarie insamlingen. Workflow **Daglig branschinsamling** startas efter lyckad **Daglig utstationering**, vid relevanta kodändringar på main och som reserv kl. 09.30 svensk tid. Manuell start är också möjlig. Samma dagsfil med oförändrad checksumma samlas inte in på nytt. En äldre ordinarie dagsfil får inte berikas med dagens branschobservationer.
+
+- Branscher med träffar i senaste verifierade källkörning söks **på nytt** individuellt. Alla andra aktuella koder söks i en restgrupp, och delas upp om de innehåller träffar. Startvärdena i `industry_seed.json` kommer från den godkända verifieringen 18 december 2026 och styr endast sökordning. Inga branscher antas vara oförändrade.
+- Alla registreringsidentiteter och radmultipliciteter måste stämma mot en verifierad gemensam referens. Om den prioriterade metoden inte går att stämma av prövas full uppdelning en gång inom samma anropsbudget. Tidigare pilots hantering av instabil paginering och start-/slutreferens kvarstår.
+- Resultatet kopplas till exakt gruppidentitet (kommun, detalj-ID, arbetsgivare, adress) i dagens befintliga `data/latest.csv`. Antal registreringar och arbetstagare är från den ordinarie filen, inte den senare branschsökningen. Samma dags branschobservation innebär inte att branschen säkert var identisk vid tidigare tidpunkt; observationstid och referenstyp sparas.
+- `verifierad`: en källangiven kod; `bransch_saknas_kallan`: källans kod **00**; `ej_matchad`: ingen verifierad match i dagens källa; `saknar_verifierbar_identitet`: ogiltigt/saknat detalj-ID. De sista två har tom branschkod. Alla ordinarie rader ingår i totalsumman. Om en kommun med registreringar har noll matchningar stoppas publicering.
+- Ingen ny rå arbetsgivarinformation lagras. Kopplingsnyckel `RowKey` är SHA-256 av UTF-8-kodat kompakt JSON med fyra strängar: `[Kommun, detalj-id i gemener, arbetsgivare, adress]`. Arbetsgivare/adress trimmas och sammanhängande blanktecken ersätts med ett mellanslag, som i befintlig Python-funktion `clean`. Vid ogiltig identitet används `["invalid", Kommun, rensad DetailURL, rensad arbetsgivare, rensad adress]`. Radnycklar grupperas per dag; `Registreringar` och `Arbetstagare` innehåller summerade ordinarie rader per identitet. Nyckeln är en pseudonymiserad kopplingsnyckel, inte en garanti för anonymitet.
+- Paket: `data/industry/latest.csv`, `history.csv`, `daily/industry_YYYY-MM-DD.csv`, `daily/quality_YYYY-MM-DD.json`, `latest_quality.json`. Kvalitetsfilerna redovisar matchningsgrad, källans kod 00, ej matchat, källreferenser samt SHA-256 för ordinarie snapshot och branschfil.
+- `historical_match_audit.json` mäter hur många äldre rader/registrerade arbetstagare som **skulle kunna** matchas på samma identitet mot dagens källa. Det är en granskningsindikator, inte historiskt verifierade branschvärden. Ingen historisk branschkod fylls retroaktivt; historiken byggs från verifierade dagspaket framåt.
+- Vid insamlingsfel lämnas tidigare branschpaket och ordinarie statistik orörda. Om ordinarie dagsfil byts under körningen blockeras publicering. Workflowen får endast committa `data/industry/`. Aggregerad källrapport sparas i Actions-artifact, utan arbetsgivarnamn/adresser.
+- Efter merge verifieras produktionsflödet och aktuell täckning innan webbgränssnittet byggs i etapp 3.
+
+```bash
+python -m unittest -v test_industry_audit test_industry_daily
+python collect_industry_daily.py --dry-run  # endast verifiering, inga datafiler skrivs
+```
