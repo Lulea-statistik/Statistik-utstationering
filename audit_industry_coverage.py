@@ -378,7 +378,42 @@ def map_counts_to_leaves(codes, leaves, reference):
     return mapped
 
 
-def audit_municipality(municipality, codes, search, report, options, reference_search=None):
+def partition_with_preferred(codes, baseline, query, leaves, checks, reference_query, preferred):
+    """Daily fast path: individually query known active codes, plus ALL others."""
+    preferred_set = set(preferred or ())
+    preferred = [code for code in codes if code in preferred_set]
+    if not preferred:
+        partition(codes, baseline, query, leaves, checks, reference_query)
+        return
+    rest = [code for code in codes if code not in preferred]
+    known = Counter()
+    seen = set()
+    for code in preferred:
+        current = query([code])
+        identities = set(identity_index(current))
+        if seen & identities:
+            raise AuditError("Samma registreringsidentitet förekommer i flera prioriterade branscher.")
+        seen.update(identities)
+        leaves[code] = current
+        known += current
+    expected = complement_if_complete_subset(baseline, known)
+    if expected is None:
+        raise MembershipChanged("Prioriterade branscher motsvarar inte hela identitetsgrupper i baslinjen.")
+    remaining = (reference_query(rest, expected) if reference_query else query(rest)) if rest else Counter()
+    if seen & set(identity_index(remaining)):
+        raise AuditError("Prioriterade branscher överlappar restgruppen.")
+    combined = known + remaining
+    change = compare_membership(baseline, combined)
+    checks.append({"metod": "prioriterade_och_rest", "foralder": describe(baseline),
+                   "prioriterade": describe(known), "rest": describe(remaining), **change})
+    if change["saknade_forekomster"] or change["extra_forekomster"]:
+        raise MembershipChanged("Prioriterade branscher och restgrupp stämmer inte mot baslinjen.")
+    if rest:
+        partition(rest, remaining, query, leaves, checks, reference_query)
+
+
+def audit_municipality(municipality, codes, search, report, options, reference_search=None,
+                       preferred_codes=None):
     query = lambda values: search(municipality, values)
     target_query = ((lambda values, expected: reference_search(municipality, values, expected))
                     if reference_search else None)
@@ -389,7 +424,8 @@ def audit_municipality(municipality, codes, search, report, options, reference_s
     if not baseline:
         raise AuditError("Den ordinarie totalsökningen är tom; kontroll krävs.")
     leaves = {}
-    partition(codes, baseline, query, leaves, report["delningskontroller"], target_query)
+    partition_with_preferred(codes, baseline, query, leaves, report["delningskontroller"],
+                             target_query, preferred_codes)
     combined = sum(leaves.values(), Counter())
     start_leaves = map_counts_to_leaves(codes, leaves, baseline)
     # Persist the independently reconciled partition before the final paginated
@@ -454,9 +490,11 @@ def audit_municipality(municipality, codes, search, report, options, reference_s
         report["status"] = "avstamd"
     missing_code = next(code for code in codes if options[code]["kod"] == "00")
     report["bransch_saknas_00"] = describe(reference_leaves[missing_code])
+    return reference_leaves
 
 
-def audit_with_retry(municipality, codes, search, options, report, reference_search=None):
+def audit_with_retry(municipality, codes, search, options, report, reference_search=None,
+                     preferred_codes=None):
     # Retry only identity-set mismatch; parser errors and actual overlaps are
     # not transient by assumption. Preserve the first attempt for diagnosis.
     previous = []
@@ -466,8 +504,9 @@ def audit_with_retry(municipality, codes, search, options, report, reference_sea
         if previous:
             current["tidigare_forsok"] = previous.copy()
         try:
-            audit_municipality(municipality, codes, search, current, options, reference_search)
-            return
+            # Use full partition on retry, independently of prior-day hints.
+            return audit_municipality(municipality, codes, search, current, options,
+                                      reference_search, preferred_codes if attempt == 1 else None)
         except MembershipChanged as exc:
             current["status"] = "ej_avstamd"
             current["fel"] = str(exc)

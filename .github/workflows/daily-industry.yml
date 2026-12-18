@@ -1,0 +1,115 @@
+name: Daglig branschinsamling
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Daglig utstationering"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "30 9 * * *"
+      timezone: "Europe/Stockholm"
+  push:
+    branches: [main]
+    paths:
+      - "collect_industry_daily.py"
+      - "industry_seed.json"
+      - ".github/workflows/daily-industry.yml"
+  pull_request:
+    paths:
+      - "audit_industry_coverage.py"
+      - "collect_industry_daily.py"
+      - "test_industry_daily.py"
+      - "industry_seed.json"
+      - ".github/workflows/daily-industry.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v test_industry_audit test_industry_daily
+
+  collect:
+    needs: test
+    if: github.event_name != 'pull_request' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    concurrency:
+      group: industry-audit
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Installera beroenden
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Samla och verifiera branschuppgifter
+        run: python collect_industry_daily.py --max-searches 300 --delay 1.5
+      - name: Sammanfattning
+        if: always()
+        run: |
+          if [ -f audit-output/daily-industry.json ]; then
+            python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          r=json.load(open("audit-output/daily-industry.json",encoding="utf-8"))
+          print("## Daglig branschinsamling")
+          print("Status:",r["status"],"Datum:",r.get("datum"))
+          print("Sökningar:",len(r["sokningar"]))
+          if r.get("fel"):
+              print("Orsak:",r["fel"])
+          for name,c in r.get("daglig_matchning",{}).items():
+              print("###",name)
+              print("Ordinarie dagsdata:",c["totalt"])
+              print("Matchat:",c["matchat"])
+              print("Bransch saknas (00):",c["bransch_saknas_00"])
+              print("Ej matchat:",c["ej_matchat"])
+          print("Historiska kandidater (ej backfill):",r.get("historiska_kandidater"))
+          PY
+          fi
+      - name: Aggregerad granskningsrapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-industry-audit
+          path: audit-output/daily-industry.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Publicera endast branschpaketet
+        run: |
+          if [[ -d data/industry ]]; then git add data/industry/; fi
+          if git diff --cached --quiet; then
+            echo "Inga nya branschfiler."
+            exit 0
+          fi
+
+          # Do not publish classification of an earlier version of today's
+          # ordinary snapshot if it was replaced while this job was running.
+          EXPECTED="$(python -c 'import json; print(json.load(open("data/industry/latest_quality.json"))["ordinarie_fil_sha256"])')"
+          git fetch origin main
+          CURRENT="$(git show origin/main:data/latest.csv | sha256sum | cut -d' ' -f1)"
+          if [[ "$CURRENT" != "$EXPECTED" ]]; then
+            echo "Ordinarie dagsdata har ändrats under körningen; paketet publiceras inte."
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Dagliga branschuppgifter $(TZ=Europe/Stockholm date +'%Y-%m-%d')"
+          git rebase origin/main
+          git push origin HEAD:main

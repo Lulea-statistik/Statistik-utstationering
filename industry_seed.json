@@ -1,0 +1,49 @@
+{
+  "datum": "2026-12-18",
+  "källa": "https://github.com/Lulea-statistik/Statistik-utstationering/actions/runs/50255011304",
+  "metod": "Aktiva koder i godkänd pilot. Endast sökordning, aldrig återanvändning av klassificering.",
+  "aktiva_branscher": {
+    "Luleå": [
+      "00",
+      "08",
+      "09",
+      "24",
+      "28",
+      "33",
+      "41",
+      "42",
+      "43",
+      "62",
+      "70",
+      "71",
+      "74",
+      "78",
+      "82",
+      "96"
+    ],
+    "Boden": [
+      "00",
+      "15",
+      "24",
+      "25",
+      "28",
+      "32",
+      "33",
+      "35",
+      "41",
+      "42",
+      "43",
+      "49",
+      "52",
+      "61",
+      "62",
+      "63",
+      "70",
+      "71",
+      "74",
+      "77",
+      "78",
+      "82"
+    ]
+  }
+}

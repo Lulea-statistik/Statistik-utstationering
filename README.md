@@ -121,3 +121,8 @@ Efter den ordinarie dagliga inläsningen körs `enrich_posting_details.py` autom
 - `Status=ok` betyder att minst ett tillåtet fält hittats. `fields_unavailable` betyder att den offentliga sidan kunde öppnas men inga godkända fält kunde extraheras. `fetch_failed` innebär misslyckat anrop som kan prövas på nytt.
 - Det ordinarie CSV-formatet och befintliga diagram har inte ändrats. Berikningen är ett separat förberedande dataset, inte en utlovad källa för alla uppgifter.
 - Steget är ett icke-blockerande tillägg så att datainsamlingen fortsätter även om Arbetsmiljöverkets detaljsidor ändras. Den faktiska träffsäkerheten måste valideras mot en fullständig GitHub Actions-körning innan nya webbdiagram byggs.
+
+
+## Branschstatistik
+
+Se [verifierings- och insamlingsmetoden](INDUSTRY_AUDIT.md). Daglig branschinsamling körs separat från den ordinarie hämtningen och publicerar endast sitt eget datamappaket. Historiska möjliga identitetsmatchningar redovisas som granskningsunderlag, inte som verifierad historisk branschstatistik.
