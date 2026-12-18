@@ -1,0 +1,67 @@
+name: Verifiera branschfilter för utstationering
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "audit_industry_coverage.py"
+      - "test_industry_audit.py"
+      - ".github/workflows/audit-industry.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: industry-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Installera beroenden
+        run: |
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Syntetiska tester
+        run: python -m unittest -v test_industry_audit
+      - name: Verifiera källans branschfilter
+        run: python audit_industry_coverage.py --max-searches 300 --delay 1.5
+      - name: Sammanfattning
+        if: always()
+        run: |
+          if [ -f audit-output/industry-audit.json ]; then
+            python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          r=json.load(open("audit-output/industry-audit.json",encoding="utf-8"))
+          print("## Branschverifiering")
+          print("Status:",r["status"])
+          print("Sökningar:",len(r["sokningar"]))
+          if r.get("fel"):
+              print("Orsak:",r["fel"])
+          for name,c in r["kommuner"].items():
+              print("###",name)
+              print("Baslinje:",c.get("baslinje"))
+              print("Klassificerat:",c.get("klassificerat"))
+              print("Bransch 00:",c.get("bransch_saknas_00"))
+              print("Numerisk status:",c.get("numerisk_status"))
+              print("Referens:",c.get("referens"))
+              print("Slutkontroll:",c.get("slutkontroll",{}).get("status"))
+              print("Upprepade identiteter i slutbaslinje:",c.get("slutbaslinje_identiteter"))
+              print("Antal jämfört med referens:",c.get("antal_jamfort_med_referens"))
+          PY
+          fi
+      - name: Aggregerad verifieringsrapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: branschverifiering
+          path: audit-output/industry-audit.json
+          if-no-files-found: warn
+          retention-days: 14
