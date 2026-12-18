@@ -1,4 +1,4 @@
-name: Test branschdashboard
+name: Test och kvalitetsgranskning av branschdashboard
 on:
   pull_request:
     paths:
@@ -6,17 +6,49 @@ on:
       - 'docs/industry.js'
       - 'docs/metod-data.html'
       - 'test_industry_dashboard.cjs'
+      - 'test_industry_browser.cjs'
+      - 'audit_industry_dashboard.cjs'
+      - 'INDUSTRY_DASHBOARD_QUALITY.md'
       - '.github/workflows/test-industry-dashboard.yml'
   workflow_dispatch:
+  schedule:
+    - cron: '30 16 * * *'
 permissions:
   contents: read
 jobs:
-  test:
+  numerical:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: node --test test_industry_dashboard.cjs
       - run: node --check docs/industry.js
+      - name: Kontrollera hela branschhistoriken
+        run: node audit_industry_dashboard.cjs
+      - name: Aggregerad kvalitetsrapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: industry-dashboard-quality
+          path: |
+            audit-output/industry_dashboard_quality.json
+            audit-output/industry_dashboard_daily.csv
+          if-no-files-found: warn
+          retention-days: 30
+  browser:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Installera testbibliotek
+        run: npm install --no-save --no-package-lock --ignore-scripts chart.js@4.4.7 papaparse@5.5.2 leaflet@1.9.4 playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: node test_industry_browser.cjs
