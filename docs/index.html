@@ -50,8 +50,8 @@ body.focus-open{overflow:hidden}
 </section>
 <section class="stats"><div class="stat"><strong id="workers">–</strong><span>Registrerade utstationerade arbetstagare</span></div><div class="stat"><strong id="sites">–</strong><span>Adresser</span></div><div class="stat"><strong id="entries">–</strong><span>Registreringar</span></div><div class="stat"><strong id="coverage">–</strong><span>Adresser med kartposition / totalt</span></div></section>
 <div class="cols"><section class="panel focus-panel"><h2><span>Registrerade arbetstagare per adress</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Registrerade arbetstagare per adress" title="Öppna i fokusläge">⛶ Fokus</button></h2><div id="map"></div><div class="geo-legend" aria-label="Koordinatnoggrannhet"><span><i></i>Verifierad adress</span><span><i class="matched"></i>Ej verifierad adressmatchning</span><span><i class="approximate"></i>Ungefärlig position</span></div><p class="hint">Cirklarnas <b>yta</b> motsvarar antalet utstationerade vid valt datum. Klicka på en cirkel för arbetsgivare och antal. Cirklarnas kant visar geokodningens säkerhet: heldragen = verifierad exakt adress, streckad = adressmatchning utan oberoende verifiering, prickad = ungefärlig gatuposition eller annan bedömd position. Positioner kan vara osäkra även när en punkt finns. Alla adresser finns i tabellen, även de som saknar kartposition.</p><div id="geoNotice" class="notice" hidden></div></section>
-<section class="panel"><h2>Adresser med flest registrerade arbetstagare</h2><p class="hint">Klicka på en adress för att zooma dit på kartan och visa dess tidsserie. Adresser utan koordinat kan inte zoomas in.</p><div class="scroll"><table><thead><tr><th>Adress</th><th>Kommun</th><th>Antal</th></tr></thead><tbody id="top"></tbody></table></div></section></div>
-<div class="cols"><section class="panel focus-panel"><h2><span>Utveckling per kommun</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Utveckling per kommun" title="Öppna i fokusläge">⛶ Fokus</button></h2><div class="chart-frame"><canvas id="municipalityChart"></canvas></div><p class="hint">Observerade dagliga totalsummor. Linjer mellan dagar är en visualisering, inte skattade värden.</p></section>
+<section class="panel"><h2>Adresser med flest registrerade arbetstagare</h2><p class="hint">Klicka på en adress för att zooma dit på kartan och visa dess tidsserie utan att ändra huvudfiltren. Adresser utan koordinat kan inte zoomas in.</p><div class="scroll"><table><thead><tr><th>Adress</th><th>Kommun</th><th>Antal</th></tr></thead><tbody id="top"></tbody></table></div></section></div>
+<div class="cols"><section class="panel focus-panel"><h2><span>Utveckling per kommun</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Utveckling per kommun" title="Öppna i fokusläge">⛶ Fokus</button></h2><div class="chart-frame"><canvas id="municipalityChart"></canvas></div><p id="municipalityDescription" class="hint">Observerade dagliga totalsummor. Linjer mellan dagar är en visualisering, inte skattade värden.</p></section>
 <section class="panel focus-panel"><h2><span>Utveckling per adress</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Utveckling per adress" title="Öppna i fokusläge">⛶ Fokus</button></h2><div class="chart-frame address-frame"><canvas id="addressChart"></canvas></div><p id="addressDescription" class="hint">Välj en adress ovan; annars visas de största adresserna vid senaste tillgängliga datum.</p></section></div>
 <section class="panel focus-panel"><h2><span>Arbetsgivarens bransch – valt datum</span><button type="button" class="panel-focus">⛶ Fokus</button></h2>
 <div class="industry-controls"><label>Visa<select id="industryMeasure"><option value="number">Antal arbetstagare</option><option value="share">Andel (%)</option></select></label></div>
@@ -116,7 +116,7 @@ async function init(){
  if(latest.status==='fulfilled'){const last=parse(latest.value),lastDates=new Set(last.map(r=>r.SnapshotDate));if(last.length)rows=rows.filter(r=>!lastDates.has(r.SnapshotDate)).concat(last)}
  if(geos.status==='fulfilled'){try{coords=JSON.parse(geos.value)}catch{}}else{$('status').textContent='Adresskoordinater saknas. Kör geokodningsflödet i GitHub Actions.'}
  if(!rows.length){$('status').textContent='Inga giltiga dataposter kunde läsas. Kontrollera CSV-filerna i repot.';return}
- if(industry.status==='fulfilled'){try{industryInfo=await IndustryData.classify(rows,parse(industry.value))}catch(e){industryError='Branschkoppling misslyckades: '+e.message;console.error(e)}}else industryError='Branschdata kunde inte hämtas.';
+ if(industry.status==='fulfilled'){try{industryInfo=await IndustryData.classify(rows,parse(industry.value))}catch(e){industryError='Branschkoppling misslyckades: '+e.message;for(const r of rows){delete r.industryObserved;delete r.industryEstimate}console.error(e)}}else industryError='Branschdata kunde inte hämtas.';
  const codes=industryInfo?.names||new Map([[IndustryData.UNKNOWN,'Ej klassificerad']]);
  $('industry').innerHTML='<option value="">Alla branscher</option>'+[...codes].sort((a,b)=>a[0].localeCompare(b[0])).map(([k,n])=>'<option value="'+esc(k)+'">'+esc(n)+'</option>').join('');
  $('date').innerHTML=dates().reverse().map(d=>'<option value="'+d+'">'+d+'</option>').join('');
@@ -171,7 +171,7 @@ function fitSelectedPopup(popup){
  });
 }
 function selectMapAddress(k,showPopup=true){
- activeAddress=k;$('address').value=k;$('addressCombo').refresh();drawCharts();
+ activeAddress=k;drawCharts();
  const marker=markerEntries.find(m=>m.addressKeys&&m.addressKeys.includes(k));
  if(showPopup&&marker){
   const item=marker.items.find(it=>it.k===k);
@@ -220,8 +220,6 @@ function render(){
    };
    const choose=(item)=>{
      activeAddress=item.k;
-     $('address').value=item.k;
-     $('addressCombo').refresh();
      drawCharts();
    };
    const initial=colocated.find(item=>item.k===$('address').value)||first;
@@ -278,7 +276,16 @@ function makeSeries(name,values,color){return {label:name,data:values,borderColo
 function drawCharts(){
  const ds=dates(),cols=['#c32834','#d2a52c','#2477a8','#48a174','#8962a3'];
  const municipalities=$('municipality').value?[$('municipality').value]:['Luleå','Boden'];const employer=$('employer').value;
- municipalityChart=chart('municipalityChart',municipalityChart,municipalities.map((m,i)=>makeSeries(m,ds.map(d=>count(rows.filter(r=>r.SnapshotDate===d&&r.Kommun===m&&industryMatches(r)&&(!employer||norm(r.Arbetsgivare)===employer)))),cols[i])),ds);
+ const industry=$('industry').value, estimates=includeEstimates();
+ const byDay=eachGroup(rows,r=>r.SnapshotDate);
+ const available=rs=>rs.some(r=>{const e=IndustryData.effective(r,estimates);return industry==='00'?['observed','source_missing'].includes(e.status):e.code!==IndustryData.UNKNOWN&&e.code!=='00'});
+ const knownBranch=industry&&industry!==IndustryData.UNKNOWN;
+ municipalityChart=chart('municipalityChart',municipalityChart,municipalities.map((m,i)=>makeSeries(m,ds.map(d=>{
+  const daily=(byDay.get(d)||[]).filter(r=>r.Kommun===m&&(!employer||norm(r.Arbetsgivare)===employer));
+  if(!daily.length||(knownBranch&&!available(daily)))return null;
+  return count(daily.filter(industryMatches));
+ }),cols[i])),ds);
+ $('municipalityDescription').textContent=industry?'Urval efter bransch. Historiska branscher kan vara skattade. Luckor visas när känt branschunderlag saknas helt; noll innebär ingen klassificerad träff.':'Observerade dagliga totalsummor. Linjer mellan dagar är en visualisering, inte skattade värden.';
  const choice=activeAddress||$('address').value;
  let keys;if(choice)keys=[choice];else{let recent=baseFiltered(dataAt(ds.at(-1))).filter(r=>!employer||norm(r.Arbetsgivare)===employer);keys=[...eachGroup(recent,r=>key(r.Plats,r.Kommun))].sort((a,b)=>count(b[1])-count(a[1])).slice(0,5).map(e=>e[0])}
  addressChart=chart('addressChart',addressChart,keys.map((k,i)=>makeSeries(k.split('|').join(' – '),ds.map(d=>{const daily=rows.filter(r=>r.SnapshotDate===d&&key(r.Plats,r.Kommun)===k&&industryMatches(r)&&(!employer||norm(r.Arbetsgivare)===employer));return daily.length?count(daily):null}),cols[i%cols.length])),ds);
@@ -302,14 +309,23 @@ function drawIndustryCharts(){
  const palette=['#005aa7','#bb5727','#3b8c72','#9060a9','#c09316','#586e83'];
  const details=(d,c)=>byDay.get(d)?.get(c);
  const series=codes.map((c,i)=>{
-  const values=ds.map(d=>details(d,c)?.total??(daily.has(d)?0:null));
+  const values=ds.map(d=>{
+   const hit=details(d,c);
+   if(hit)return hit.total;
+   const categories=byDay.get(d);
+   if(!daily.has(d))return null;
+   // Code 00 is a source observation, not an extrapolated historical category.
+   if(c==='00'&&![...categories.values()].some(x=>x.observed+x.source_missing>0))return null;
+   if(c!=='00'&&c!==IndustryData.UNKNOWN&&![...categories.keys()].some(code=>code!==IndustryData.UNKNOWN&&code!=='00'))return null;
+   return 0;
+  });
   const result=makeSeries(industryInfo?.names.get(c)||'Ej klassificerad',values,palette[i]);
   result.segment={borderDash:ctx=>[ctx.p0DataIndex,ctx.p1DataIndex].some(j=>{const x=details(ds[j],c);return x&&(x.identity_estimate+x.employer_estimate)>0})?[5,4]:undefined};
   return result;
  });
  industryTrend?.destroy();
  industryTrend=new Chart($('industryTrend'),{type:'line',data:{labels:ds,datasets:series},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},scales:{y:{beginAtZero:true,title:{display:true,text:'Antal registrerade arbetstagare'}}},plugins:{legend:{position:'bottom'},tooltip:{callbacks:{afterLabel:c=>{const x=details(ds[c.dataIndex],codes[c.datasetIndex]);return x?['Observerade: '+(x.observed+x.source_missing),'Skattade: '+(x.identity_estimate+x.employer_estimate),'Ej klassificerade: '+x.unknown]:[]}}}}}});
- $('industryTrendHint').textContent=($('industry').value?'Vald bransch. ':'De sex största kategorierna vid valt datum. ')+'Streckad linje vid historisk skattning. Noll innebär inga klassificerade arbetstagare i kategorin, inte att branschen säkert saknades. Okänd bransch kan innebära underskattning.';
+ $('industryTrendHint').textContent=($('industry').value?'Vald bransch. ':'De sex största kategorierna vid valt datum. ')+'Streckad linje vid historisk skattning. Luckor visas när branschunderlaget saknas helt. Noll innebär inga klassificerade arbetstagare i kategorin, inte att branschen säkert saknades. Okänd bransch kan innebära underskattning.';
 }
 function initFocusPanels(){
  const panels=[...document.querySelectorAll('.focus-panel')];
