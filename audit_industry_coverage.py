@@ -29,6 +29,31 @@ class AuditError(RuntimeError):
     pass
 
 
+class MembershipChanged(AuditError):
+    """The live set differs between requests; one new attempt may help."""
+
+
+def identity_index(records):
+    """Require exactly one observation per registration identity, excluding quantity."""
+    result = {}
+    for key, n in records.items():
+        identity = key[:-1]
+        if n != 1 or identity in result:
+            raise AuditError("Registreringsidentiteten är inte entydig; kan inte koppla antal säkert.")
+        result[identity] = key
+    return result
+
+
+def compare_membership(before, after):
+    a, b = identity_index(before), identity_index(after)
+    return {
+        "saknade_identiteter": len(a.keys() - b.keys()),
+        "extra_identiteter": len(b.keys() - a.keys()),
+        "andrat_antal": sum(a[k][-1] != b[k][-1] for k in a.keys() & b.keys()),
+        "netto_antalsforandring": sum(b[k][-1] - a[k][-1] for k in a.keys() & b.keys()),
+    }
+
+
 def workers(records):
     return sum(key[-1] * count for key, count in records.items())
 
@@ -68,7 +93,7 @@ def record_key(row):
 
 
 def partition(codes, parent, query, leaves, checks):
-    """Recursively split only non-empty groups; require an exact disjoint union."""
+    """Recursively split nonempty groups; require an exact disjoint identity union."""
     if not parent:
         for code in codes:
             leaves[code] = Counter()
@@ -80,17 +105,32 @@ def partition(codes, parent, query, leaves, checks):
     left_codes, right_codes = codes[:mid], codes[mid:]
     left, right = query(left_codes), query(right_codes)
     union = left + right
-    overlap = left & right
+    parent_index = identity_index(parent)
+    left_index, right_index = identity_index(left), identity_index(right)
+    overlap_ids = left_index.keys() & right_index.keys()
+    union_ids = left_index.keys() | right_index.keys()
+    missing_ids, extra_ids = parent_index.keys() - union_ids, union_ids - parent_index.keys()
     missing, extra = parent - union, union - parent
     check = {
         "vanster": list(left_codes), "hoger": list(right_codes),
         "foralder": describe(parent), "vanster_resultat": describe(left),
         "hoger_resultat": describe(right), "saknas": describe(missing),
-        "extra": describe(extra), "overlapp": describe(overlap),
+        "extra": describe(extra), "overlapp": describe(left & right),
+        "saknade_identiteter": len(missing_ids), "extra_identiteter": len(extra_ids),
+        "overlappande_identiteter": len(overlap_ids),
     }
     checks.append(check)
-    if missing or extra or overlap:
-        raise AuditError("Branschgrupperna bildar inte en exakt, disjunkt uppdelning.")
+    if overlap_ids:
+        raise AuditError("Samma registreringsidentitet förekommer i flera branschgrupper.")
+    if missing_ids or extra_ids:
+        raise MembershipChanged("Registreringsidentiteterna stämmer inte mellan branschgrupperna och föräldern.")
+    change = compare_membership(parent, union)
+    check.update(change)
+    check["antal_avviker"] = bool(change["andrat_antal"])
+    if check["antal_avviker"]:
+        print(f"Antal varierade i {change['andrat_antal']} identiska registreringar; "
+              f"netto {change['netto_antalsforandring']:+d} arbetstagare. "
+              "Referensantal hämtas från slutsökningen.", flush=True)
     partition(left_codes, left, query, leaves, checks)
     partition(right_codes, right, query, leaves, checks)
 
@@ -216,25 +256,72 @@ def audit_municipality(municipality, codes, search, report, options):
         raise AuditError("Den ordinarie totalsökningen är tom; kontroll krävs.")
     leaves = {}
     partition(codes, baseline, query, leaves, report["delningskontroller"])
-    # The source shows ongoing postings; check for changes during the audit.
+    # Separate identity coverage from worker-count changes in the live source.
     final = query(codes)
+    change = compare_membership(baseline, final)
     report["slutkontroll"] = {
         "baslinje_efter": describe(final),
         "saknas": describe(baseline - final),
         "extra": describe(final - baseline),
+        **change,
     }
-    if baseline != final:
-        raise AuditError("Totalsökningen förändrades under körningen; ny körning krävs.")
+    if change["saknade_identiteter"] or change["extra_identiteter"]:
+        raise MembershipChanged("Registreringsidentiteterna förändrades i totalsökningen.")
     combined = sum(leaves.values(), Counter())
-    if combined != baseline:
-        raise AuditError("Enskilda branscher stämmer inte mot baslinjen.")
+    final_index = identity_index(final)
+    observed_index = identity_index(combined)
+    if final_index.keys() != observed_index.keys():
+        raise MembershipChanged("Enskilda branschers identiteter stämmer inte mot slutsökningen.")
+    # Use one common source snapshot for all employee counts. Never add counts
+    # observed at different times across individual industry requests.
+    reference_leaves = {
+        code: Counter(final_index[key[:-1]] for key in leaves[code])
+        for code in codes
+    }
+    normalized = sum(reference_leaves.values(), Counter())
+    if normalized != final:
+        raise AuditError("Branschresultatet stämmer inte exakt mot slutsökningens antal.")
     report["branschresultat"] = [
-        {**options[code], **describe(leaves[code])} for code in codes
+        {**options[code], **describe(reference_leaves[code]),
+         "observerat_vid_branschsokning": describe(leaves[code])}
+        for code in codes
     ]
-    report["klassificerat"] = describe(combined)
+    report["klassificerat"] = describe(normalized)
+    report["antal_vid_branschvisa_sokningar"] = describe(combined)
+    report["antal_jamfort_med_referens"] = compare_membership(combined, final)
+    report["antalsvariation_vid_delning"] = sum(
+        check.get("andrat_antal", 0) for check in report["delningskontroller"]
+    )
+    count_changed = (
+        bool(change["andrat_antal"]) or bool(report["antalsvariation_vid_delning"]) or
+        bool(report["antal_jamfort_med_referens"]["andrat_antal"])
+    )
+    report["numerisk_status"] = ("avstamd_mot_gemensam_slutbaslinje_med_antalsvariation"
+                                 if count_changed else "exakt_avstamd_utan_antalsvariation")
     missing_code = next(code for code in codes if options[code]["kod"] == "00")
-    report["bransch_saknas_00"] = describe(leaves[missing_code])
+    report["bransch_saknas_00"] = describe(reference_leaves[missing_code])
     report["status"] = "avstamd"
+
+
+def audit_with_retry(municipality, codes, search, options, report):
+    # Retry only identity-set mismatch; parser errors and actual overlaps are
+    # not transient by assumption. Preserve the first attempt for diagnosis.
+    previous = []
+    for attempt in range(1, 3):
+        current = {"status": "inledd", "delningskontroller": [], "forsok": attempt}
+        report["kommuner"][municipality] = current
+        if previous:
+            current["tidigare_forsok"] = previous.copy()
+        try:
+            audit_municipality(municipality, codes, search, current, options)
+            return
+        except MembershipChanged as exc:
+            current["status"] = "ej_avstamd"
+            current["fel"] = str(exc)
+            if attempt == 2:
+                raise
+            previous.append(current)
+            print(f"{municipality}: identitetsavvikelse; gör en ny kommunvis avstämning.", flush=True)
 
 
 def main():
@@ -259,10 +346,8 @@ def main():
                 report["branscher"] = [options[code] for code in codes]
                 live = LiveSearch(page, options, report, args.max_searches, args.delay)
                 for municipality in MUNICIPALITIES:
-                    municipal_report = {"status": "inledd", "delningskontroller": []}
-                    report["kommuner"][municipality] = municipal_report
-                    audit_municipality(municipality, codes, live.search, municipal_report, options)
-                report["tomma_kandidater_avstamda"] = sum(
+                    audit_with_retry(municipality, codes, live.search, options, report)
+                report["tomma_kandidater_observerade"] = sum(
                     search.get("nolltyp") == "tom_kandidat_for_avstamning"
                     for search in report["sokningar"]
                 )

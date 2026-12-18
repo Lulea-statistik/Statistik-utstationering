@@ -2,7 +2,7 @@
 import unittest
 from collections import Counter
 from types import SimpleNamespace
-from audit_industry_coverage import AuditError, audit_municipality, partition, record_key, ZERO, classify_empty
+from audit_industry_coverage import AuditError, audit_municipality, audit_with_retry, partition, record_key, ZERO, classify_empty
 
 def row(id, workers):
     return ("Luleå", id, "Exempel AB", "Exempelväg", workers)
@@ -56,6 +56,67 @@ class AuditTests(unittest.TestCase):
         with self.assertRaises(AuditError):
             audit_municipality("Luleå", self.codes, search,
                                {"delningskontroller": []}, self.options)
+    def test_identity_change_in_workers_not_membership(self):
+        # Same registration, changed worker count from 10 to 12.
+        newer_a = row("A", 12)
+        baseline = Counter({self.a: 1, self.b: 1})
+        leaves = {}
+        checks = []
+        partition(["01", "03"], baseline,
+                  lambda c: Counter({newer_a if c == ["01"] else self.b: 1}),
+                  leaves, checks)
+        self.assertEqual(checks[0]["andrat_antal"], 1)
+        self.assertEqual(checks[0]["netto_antalsforandring"], 2)
+        self.assertEqual(checks[0]["saknade_identiteter"], 0)
+
+    def test_overlap_with_different_worker_count_rejected(self):
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], Counter({self.a: 1, self.b: 1}),
+                      lambda c: Counter({self.a if c == ["01"] else row("A", 12): 1}),
+                      {}, [])
+
+    def test_final_reference_counts_are_used(self):
+        # Source counts vary between queries; all identities remain the same.
+        queries = 0
+        def search(_, codes):
+            nonlocal queries
+            if codes == self.codes:
+                queries += 1
+                return Counter({row("A", 10 if queries == 1 else 15): 1, self.b: 1})
+            return sum((Counter({row("A", 12): 1}) if c == "01" else self.by_code[c]
+                        for c in codes), Counter())
+        report = {"delningskontroller": []}
+        audit_municipality("Luleå", self.codes, search, report, self.options)
+        self.assertEqual(report["klassificerat"]["arbetstagare"], 18)
+        self.assertEqual(report["antal_vid_branschvisa_sokningar"]["arbetstagare"], 15)
+        self.assertEqual(report["branschresultat"][1]["arbetstagare"], 15)
+        self.assertIn("med_antalsvariation", report["numerisk_status"])
+
+    def test_same_total_wrong_identity_rejected(self):
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], Counter({self.a: 1, self.b: 1}),
+                      lambda c: Counter({row("C", 10) if c == ["01"] else self.b: 1}), {}, [])
+
+    def test_ambiguous_identity_rejected(self):
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], Counter({self.a: 1, row("A", 12): 1}),
+                      lambda c: Counter({self.a if c == ["01"] else row("A", 12): 1}), {}, [])
+
+    def test_retry_after_membership_drift(self):
+        calls = 0
+        def search(_, codes):
+            nonlocal calls
+            calls += 1
+            if calls == 2:
+                return Counter()
+            return self.query(codes)
+        report = {"kommuner": {}}
+        audit_with_retry("Luleå", self.codes, search, self.options, report)
+        actual = report["kommuner"]["Luleå"]
+        self.assertEqual(actual["forsok"], 2)
+        self.assertEqual(actual["tidigare_forsok"][0]["status"], "ej_avstamd")
+        self.assertEqual(actual["klassificerat"]["arbetstagare"], 13)
+
     def test_key_ignores_filter_url_and_preserves_address_and_count(self):
         r = SimpleNamespace(DetailURL="https://www.av.se/search?id=01234567-aaaa-bbbb-cccc-0123456789ab&E=1",
                             Arbetsgivare="Exempel AB", Plats="Exempelväg", Kommun="Luleå", Arbetstagare="1 000")

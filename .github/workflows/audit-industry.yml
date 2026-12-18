@@ -50,6 +50,8 @@ jobs:
               print("Baslinje:",c.get("baslinje"))
               print("Klassificerat:",c.get("klassificerat"))
               print("Bransch 00:",c.get("bransch_saknas_00"))
+              print("Numerisk status:",c.get("numerisk_status"))
+              print("Antal jämfört med referens:",c.get("antal_jamfort_med_referens"))
           PY
           fi
       - name: Aggregerad verifieringsrapport
