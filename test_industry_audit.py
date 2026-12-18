@@ -1,0 +1,77 @@
+"""Synthetic tests; no HTTP access required."""
+import unittest
+from collections import Counter
+from types import SimpleNamespace
+from audit_industry_coverage import AuditError, audit_municipality, partition, record_key, ZERO
+
+def row(id, workers):
+    return ("Luleå", id, "Exempel AB", "Exempelväg", workers)
+
+class AuditTests(unittest.TestCase):
+    def setUp(self):
+        self.a, self.b = row("A", 10), row("B", 3)
+        self.codes = ["00", "01", "02", "03"]
+        self.options = {c: {"kod": c, "namn": "Exempel"} for c in self.codes}
+        self.by_code = {"00": Counter(), "01": Counter({self.a: 1}),
+                        "02": Counter(), "03": Counter({self.b: 1})}
+    def query(self, codes):
+        return sum((self.by_code[c] for c in codes), Counter())
+    def test_exact_partition(self):
+        report, leaves = [], {}
+        partition(self.codes, self.query(self.codes), self.query, leaves, report)
+        self.assertEqual(leaves, self.by_code)
+        self.assertTrue(all(not r["saknas"]["registreringar"] for r in report))
+    def test_overlap_rejected(self):
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], Counter({self.a: 2}),
+                      lambda _: Counter({self.a: 1}), {}, [])
+    def test_missing_rejected(self):
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], Counter({self.a: 1, self.b: 1}),
+                      lambda _: Counter(), {}, [])
+    def test_extra_rejected(self):
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], Counter({self.a: 1}),
+                      lambda c: Counter({self.a if c == ["01"] else self.b: 1}), {}, [])
+    def test_empty_tree_no_queries(self):
+        leaves = {}
+        partition(self.codes, Counter(), lambda _: self.fail("Unexpected query"), leaves, [])
+        self.assertEqual(leaves, {c: Counter() for c in self.codes})
+    def test_stable_baseline_and_totals(self):
+        report = {"delningskontroller": []}
+        audit_municipality("Luleå", self.codes, lambda _, codes: self.query(codes),
+                           report, self.options)
+        self.assertEqual(report["status"], "avstamd")
+        self.assertEqual(report["klassificerat"], {"registreringar": 2, "arbetstagare": 13})
+        self.assertEqual(report["bransch_saknas_00"]["registreringar"], 0)
+    def test_changed_baseline_rejected(self):
+        queries = 0
+        def search(_, codes):
+            nonlocal queries
+            if codes == self.codes:
+                queries += 1
+                if queries == 2:
+                    return Counter({self.a: 1})
+            return self.query(codes)
+        with self.assertRaises(AuditError):
+            audit_municipality("Luleå", self.codes, search,
+                               {"delningskontroller": []}, self.options)
+    def test_key_ignores_filter_url_and_preserves_address_and_count(self):
+        r = SimpleNamespace(DetailURL="https://www.av.se/search?id=01234567-aaaa-bbbb-cccc-0123456789ab&E=1",
+                            Arbetsgivare="Exempel AB", Plats="Exempelväg", Kommun="Luleå", Arbetstagare="1 000")
+        key = record_key(r)
+        self.assertEqual(key[-1], 1000)
+        r.DetailURL = r.DetailURL.replace("E=1", "E=2")
+        self.assertEqual(record_key(r), key)
+        r.Plats = "Annan adress"
+        self.assertNotEqual(record_key(r), key)
+        r.Arbetstagare = "okänt"
+        with self.assertRaises(AuditError):
+            record_key(r)
+    def test_zero_sentence(self):
+        self.assertIsNotNone(ZERO.search("Din sökning gav inga träffar."))
+        self.assertIsNotNone(ZERO.search("0 resultat"))
+        self.assertIsNone(ZERO.search("50 resultat"))
+
+if __name__ == "__main__":
+    unittest.main()
