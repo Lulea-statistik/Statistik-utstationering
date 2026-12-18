@@ -26,17 +26,17 @@ body{line-height:1.5}
 .site-nav a[aria-current="page"]{background:#005aa7;border-color:#005aa7;color:white}
 a{color:#005aa7}a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #0a6dc0;outline-offset:2px}
-/* Fokusläge för kartan och diagrammen, enligt medborgarundersökningens panelkontroller. */
+/* Fokusläge i dialog, enligt Demografi. Ingen helskärm eller helskärms-API. */
 .focus-panel>h2{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.panel-focus{border:1px solid #b8c5ce;border-radius:4px;background:#eef4f8;color:#005aa7;font:600 13px var(--font-body);padding:7px 10px;cursor:pointer;white-space:nowrap;margin-left:auto}
-.panel-focus:hover{background:#e1edf6}
-.focus-panel:fullscreen,.focus-panel.panel-focus-fallback{display:flex;flex-direction:column;box-sizing:border-box;background:white;color:#17304a;overflow:auto;padding:clamp(12px,2.5vw,24px);margin:0;border:0;border-radius:0;width:100%;height:100%}
-.focus-panel.panel-focus-fallback{position:fixed;inset:0;z-index:10000}
-body.panel-focus-active{overflow:hidden}
-.focus-panel:fullscreen>h2,.focus-panel.panel-focus-fallback>h2{flex:none}
-.focus-panel:fullscreen>.chart-frame,.focus-panel.panel-focus-fallback>.chart-frame{flex:1 0 260px;height:auto;min-height:260px}
-.focus-panel:fullscreen>#map,.focus-panel.panel-focus-fallback>#map{flex:1 0 300px;height:auto;min-height:300px}
-.focus-panel:fullscreen>.hint,.focus-panel.panel-focus-fallback>.hint{flex:none}
+.panel-focus{border:1px solid #d9e0e6;border-radius:7px;background:#fff;color:#003d72;font:700 .78rem var(--font-body);padding:5px 9px;cursor:pointer;white-space:nowrap;margin-left:auto}
+.panel-focus:hover{background:#edf5ff;border-color:#005aa7}
+.focus-dialog{border:1px solid #d9e0e6;border-radius:14px;padding:12px;width:min(96vw,1500px);max-width:none;max-height:94vh;max-height:94dvh;overflow:auto;background:#f4f7fb;color:#17304a;box-shadow:0 16px 55px #091f3960}
+.focus-dialog::backdrop{background:#101e2a9c}
+.focus-dialog .focus-panel{width:100%;margin:0;padding:clamp(12px,2.5vw,22px);min-height:0}
+.focus-dialog .chart-frame,.focus-dialog .chart-frame.address-frame{height:clamp(260px,68vh,750px)}
+.focus-dialog #map{height:clamp(300px,65vh,760px)}
+.focus-placeholder{border:1px dashed #d9e0e6;border-radius:12px;background:#edf2f7;margin-bottom:18px}
+body.focus-open{overflow:hidden}
 @media(max-width:600px){header{padding:22px 14px}.hero-brand{gap:12px}.hero-logo{height:48px;max-width:64px}.site-nav{padding:10px 14px}}
 </style></head><body><header><div class="hero-brand"><img class="hero-logo" src="https://lulea-statistik.github.io/BR-brottsstatistik/lulea-kommun-mark.png?v=3" alt="Luleå kommun" width="72" height="54"><div class="hero-brand-text"><p class="eyebrow">Luleå kommun · statistik om utstationering</p><h1>Utstationerad arbetskraft</h1><p class="lead">Daglig lägesbild och historisk utveckling i Luleå och Boden</p></div></div></header><nav class="site-nav" aria-label="Sidnavigering"><a href="index.html" aria-current="page">Startsida</a><a href="metod-data.html">Metod och data</a></nav>
 <main class="wrap"><section class="toolbar">
@@ -46,11 +46,12 @@ body.panel-focus-active{overflow:hidden}
 <label>Adress<div class="combo" id="addressCombo"><button type="button" class="combo-trigger" aria-expanded="false">Alla adresser ▾</button><div class="combo-menu"><input type="search" placeholder="Sök adress …" aria-label="Sök adress"><div class="combo-items"></div></div><select id="address"><option value="">Alla adresser</option></select></div></label>
 </section>
 <section class="stats"><div class="stat"><strong id="workers">–</strong><span>Registrerade utstationerade arbetstagare</span></div><div class="stat"><strong id="sites">–</strong><span>Adresser</span></div><div class="stat"><strong id="entries">–</strong><span>Registreringar</span></div><div class="stat"><strong id="coverage">–</strong><span>Adresser med kartposition / totalt</span></div></section>
-<div class="cols"><section class="panel focus-panel"><h2><span>Registrerade arbetstagare per adress</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Registrerade arbetstagare per adress">⛶ Fokusläge</button></h2><div id="map"></div><div class="geo-legend" aria-label="Koordinatnoggrannhet"><span><i></i>Verifierad adress</span><span><i class="matched"></i>Ej verifierad adressmatchning</span><span><i class="approximate"></i>Ungefärlig position</span></div><p class="hint">Cirklarnas <b>yta</b> motsvarar antalet utstationerade vid valt datum. Klicka på en cirkel för arbetsgivare och antal. Cirklarnas kant visar geokodningens säkerhet: heldragen = verifierad exakt adress, streckad = adressmatchning utan oberoende verifiering, prickad = ungefärlig gatuposition eller annan bedömd position. Positioner kan vara osäkra även när en punkt finns. Alla adresser finns i tabellen, även de som saknar kartposition.</p><div id="geoNotice" class="notice" hidden></div></section>
+<div class="cols"><section class="panel focus-panel"><h2><span>Registrerade arbetstagare per adress</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Registrerade arbetstagare per adress" title="Öppna i fokusläge">⛶ Fokus</button></h2><div id="map"></div><div class="geo-legend" aria-label="Koordinatnoggrannhet"><span><i></i>Verifierad adress</span><span><i class="matched"></i>Ej verifierad adressmatchning</span><span><i class="approximate"></i>Ungefärlig position</span></div><p class="hint">Cirklarnas <b>yta</b> motsvarar antalet utstationerade vid valt datum. Klicka på en cirkel för arbetsgivare och antal. Cirklarnas kant visar geokodningens säkerhet: heldragen = verifierad exakt adress, streckad = adressmatchning utan oberoende verifiering, prickad = ungefärlig gatuposition eller annan bedömd position. Positioner kan vara osäkra även när en punkt finns. Alla adresser finns i tabellen, även de som saknar kartposition.</p><div id="geoNotice" class="notice" hidden></div></section>
 <section class="panel"><h2>Adresser med flest registrerade arbetstagare</h2><p class="hint">Klicka på en adress för att zooma dit på kartan och visa dess tidsserie. Adresser utan koordinat kan inte zoomas in.</p><div class="scroll"><table><thead><tr><th>Adress</th><th>Kommun</th><th>Antal</th></tr></thead><tbody id="top"></tbody></table></div></section></div>
-<div class="cols"><section class="panel focus-panel"><h2><span>Utveckling per kommun</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Utveckling per kommun">⛶ Fokusläge</button></h2><div class="chart-frame"><canvas id="municipalityChart"></canvas></div><p class="hint">Observerade dagliga totalsummor. Linjer mellan dagar är en visualisering, inte skattade värden.</p></section>
-<section class="panel focus-panel"><h2><span>Utveckling per adress</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Utveckling per adress">⛶ Fokusläge</button></h2><div class="chart-frame address-frame"><canvas id="addressChart"></canvas></div><p id="addressDescription" class="hint">Välj en adress ovan; annars visas de största adresserna vid senaste tillgängliga datum.</p></section></div>
+<div class="cols"><section class="panel focus-panel"><h2><span>Utveckling per kommun</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Utveckling per kommun" title="Öppna i fokusläge">⛶ Fokus</button></h2><div class="chart-frame"><canvas id="municipalityChart"></canvas></div><p class="hint">Observerade dagliga totalsummor. Linjer mellan dagar är en visualisering, inte skattade värden.</p></section>
+<section class="panel focus-panel"><h2><span>Utveckling per adress</span><button type="button" class="panel-focus" aria-pressed="false" aria-label="Fokusläge: Utveckling per adress" title="Öppna i fokusläge">⛶ Fokus</button></h2><div class="chart-frame address-frame"><canvas id="addressChart"></canvas></div><p id="addressDescription" class="hint">Välj en adress ovan; annars visas de största adresserna vid senaste tillgängliga datum.</p></section></div>
 <section class="panel"><h2>Adresser utan geokodning <span id="missingCount" aria-live="polite"></span></h2><p class="hint">Adresser som saknar kartposition för valt datum och aktuella filter (kommun, arbetsgivare och adress). Listan uppdateras när du ändrar urvalet. Använd kartlänkarna för att kontrollera adresserna.</p><div class="scroll"><table><thead><tr><th>Adress</th><th>Kommun</th><th>Sök karta</th></tr></thead><tbody id="missingAddresses"></tbody></table></div></section><footer id="status" aria-live="polite">Läser in statistik …</footer></main>
+<dialog id="panelFocusDialog" class="focus-dialog" aria-label="Karta eller diagram i fokusläge"><div id="panelFocusContent"></div></dialog>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/papaparse@5.5.2/papaparse.min.js"></script>
@@ -271,7 +272,8 @@ function drawCharts(){
 }
 function initFocusPanels(){
  const panels=[...document.querySelectorAll('.focus-panel')];
- let fallback=null;
+ const dialog=$('panelFocusDialog'),content=$('panelFocusContent');
+ let focusedPanel=null,placeholder=null;
  function resizeVisuals(){
   requestAnimationFrame(()=>{
    if(map)map.invalidateSize({animate:false});
@@ -279,50 +281,58 @@ function initFocusPanels(){
    addressChart?.resize();
   });
  }
- function sync(){
-  for(const panel of panels){
-   const active=document.fullscreenElement===panel||fallback===panel;
-   const button=panel.querySelector('.panel-focus');
-   const title=panel.querySelector('h2 span').textContent;
-   button.textContent=active?'Avsluta fokusläge':'⛶ Fokusläge';
-   button.setAttribute('aria-pressed',String(active));
-   button.setAttribute('aria-label',(active?'Avsluta fokusläge: ':'Fokusläge: ')+title);
-  }
+ function setButton(panel,active){
+  const button=panel.querySelector('.panel-focus');
+  const title=panel.querySelector('h2 span').textContent;
+  button.textContent=active?'✕ Stäng fokus':'⛶ Fokus';
+  button.setAttribute('aria-pressed',String(active));
+  button.setAttribute('aria-label',(active?'Stäng fokusläge: ':'Öppna i fokusläge: ')+title);
+  button.setAttribute('title',active?'Stäng fokusläge':'Öppna i fokusläge');
+  return button;
+ }
+ function closeFocus(){
+  if(!focusedPanel)return;
+  const panel=focusedPanel;
+  const button=setButton(panel,false);
+  // Move the original panel back, preserving chart visibility and map state.
+  placeholder.replaceWith(panel);
+  focusedPanel=null;placeholder=null;
+  if(dialog.open)dialog.close();
+  document.body.classList.remove('focus-open');
+  resizeVisuals();
+  button.focus({preventScroll:true});
+ }
+ function openFocus(panel){
+  if(focusedPanel)return;
+  if(typeof dialog.showModal!=='function')return;
+  placeholder=document.createElement('div');
+  placeholder.className='focus-placeholder';
+  placeholder.setAttribute('aria-hidden','true');
+  placeholder.style.minHeight=panel.getBoundingClientRect().height+'px';
+  panel.before(placeholder);
+  focusedPanel=panel;
+  content.appendChild(panel);
+  const button=setButton(panel,true);
+  document.body.classList.add('focus-open');
+  try{dialog.showModal()}catch{closeFocus();return}
+  button.focus({preventScroll:true});
   resizeVisuals();
  }
- function exitFallback(){
-  if(!fallback)return;
-  const panel=fallback;
-  panel.classList.remove('panel-focus-fallback');
-  document.body.classList.remove('panel-focus-active');
-  fallback=null;
-  sync();
-  panel.querySelector('.panel-focus').focus({preventScroll:true});
- }
  for(const panel of panels){
-  const button=panel.querySelector('.panel-focus');
-  button.addEventListener('click',async()=>{
-   if(fallback===panel){exitFallback();return}
-   if(document.fullscreenElement===panel){await document.exitFullscreen();return}
-   if(fallback||document.fullscreenElement)return;
-   try{
-    if(!panel.requestFullscreen)throw new Error('Fullscreen unavailable');
-    await panel.requestFullscreen();
-   }catch{
-    fallback=panel;
-    panel.classList.add('panel-focus-fallback');
-    document.body.classList.add('panel-focus-active');
-    sync();
-   }
-  });
+  const button=setButton(panel,false);
+  button.addEventListener('click',()=>{if(focusedPanel===panel)closeFocus();else openFocus(panel)});
  }
- document.addEventListener('fullscreenchange',sync);
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&fallback){e.preventDefault();exitFallback()}});
+ dialog.addEventListener('cancel',e=>{e.preventDefault();closeFocus()});
+ dialog.addEventListener('close',()=>{if(!dialog.open)closeFocus()});
+ dialog.addEventListener('click',e=>{
+  if(e.target!==dialog)return;
+  const box=dialog.getBoundingClientRect();
+  if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)closeFocus();
+ });
  if(typeof ResizeObserver==='function'){
   const observer=new ResizeObserver(()=>{if(map)map.invalidateSize({animate:false})});
   observer.observe($('map'));
  }
- sync();
 }
 initFocusPanels();
 init().catch(e=>{$('status').textContent='Det gick inte att läsa in statistiken: '+e.message;console.error(e)});
