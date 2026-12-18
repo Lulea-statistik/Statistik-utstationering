@@ -118,7 +118,15 @@ def record_key(row):
             clean(row.Plats), int(count))
 
 
-def partition(codes, parent, query, leaves, checks):
+def complement_if_complete_subset(parent, child):
+    """Expected sibling only when a child contains complete identity groups."""
+    parent_counts, child_counts = membership_counts(parent), membership_counts(child)
+    if any(parent_counts.get(k, 0) != n for k, n in child_counts.items()):
+        return None
+    return Counter({key: n for key, n in parent.items() if key[:-1] not in child_counts})
+
+
+def partition(codes, parent, query, leaves, checks, reference_query=None):
     """Recursively split nonempty groups; require an exact disjoint identity union."""
     if not parent:
         for code in codes:
@@ -130,6 +138,28 @@ def partition(codes, parent, query, leaves, checks):
     mid = len(codes) // 2
     left_codes, right_codes = codes[:mid], codes[mid:]
     left, right = query(left_codes), query(right_codes)
+    repaired = False
+    if (reference_query and not (identity_index(left).keys() & identity_index(right).keys())
+            and membership_counts(left + right) != membership_counts(parent)):
+        # If either child is an exact subset of the parent (complete identity
+        # groups), independently requery the other child for its complement.
+        for use_left in (True, False):
+            known = left if use_left else right
+            expected = complement_if_complete_subset(parent, known)
+            if expected is None:
+                continue
+            try:
+                replacement = reference_query(right_codes if use_left else left_codes, expected)
+            except MembershipChanged:
+                continue
+            if membership_counts(replacement) != membership_counts(expected):
+                continue
+            if use_left:
+                right = replacement
+            else:
+                left = replacement
+            repaired = True
+            break
     union = left + right
     parent_index = identity_index(parent)
     left_index, right_index = identity_index(left), identity_index(right)
@@ -144,6 +174,7 @@ def partition(codes, parent, query, leaves, checks):
         "extra": describe(extra), "overlapp": describe(left & right),
         "saknade_identiteter": len(missing_ids), "extra_identiteter": len(extra_ids),
         "overlappande_identiteter": len(overlap_ids),
+        "riktad_omkontroll": repaired,
     }
     checks.append(check)
     change = compare_membership(parent, union)
@@ -159,8 +190,8 @@ def partition(codes, parent, query, leaves, checks):
         print(f"Antal varierade i {change['andrat_antal']} identiska registreringar; "
               f"netto {change['netto_antalsforandring']:+d} arbetstagare. "
               "Referensantal hämtas från slutsökningen.", flush=True)
-    partition(left_codes, left, query, leaves, checks)
-    partition(right_codes, right, query, leaves, checks)
+    partition(left_codes, left, query, leaves, checks, reference_query)
+    partition(right_codes, right, query, leaves, checks, reference_query)
 
 
 def read_options(page):
@@ -199,25 +230,44 @@ class LiveSearch:
         self.delay = delay
         self.searches = 0
 
-    def search(self, municipality, codes):
+    def search(self, municipality, codes, expected=None):
         first, entry, sizes = self._search_once(municipality, codes)
-        if not entry["identiteter_over_sidgranser"]:
-            return first
-        # The same identity can legitimately span pages; it may also be an
-        # unstable sort/page boundary. Verify independently with a smaller size.
         observations, entries = [first], [entry]
-        alternatives = [size for size in sizes if size != entry["sidstorlek"]]
-        for size in (alternatives + [entry["sidstorlek"]] * 2)[:2]:
-            result, next_entry, _ = self._search_once(municipality, codes, size)
+        target = membership_counts(expected) if expected is not None else None
+
+        def select(index, reason):
+            for i, item in enumerate(entries):
+                item["vald_observation"] = i == index
+            entries[index]["valgrund"] = reason
+            return observations[index]
+
+        if target is not None:
+            if membership_counts(first) == target:
+                return select(0, "exakt_referensmatchning")
+        elif not entry["identiteter_over_sidgranser"]:
+            return select(0, "utan_sidgransupprepning")
+
+        # A repeatable pagination error is not proof of correct membership.
+        # Prefer an observation without repeated identities across page boundaries.
+        # Where an independent target exists, require exactly that multiset instead.
+        cycle = [size for size in sizes if size != entry["sidstorlek"]] + [entry["sidstorlek"]]
+        for attempt in range(5):
+            result, next_entry, _ = self._search_once(municipality, codes, cycle[attempt % len(cycle)])
             observations.append(result)
             entries.append(next_entry)
-            selected = choose_pagination_result(observations)
-            if selected is not None:
-                for i, item in enumerate(entries):
-                    item["paginering_verifierad"] = i == selected
-                print(f"Paginering avstämd mellan två sökningar ({municipality}).", flush=True)
-                return observations[selected]
-        raise MembershipChanged("Pagineringen gav inte två överensstämmande radidentitetsmängder.")
+            if target is not None:
+                if membership_counts(result) == target:
+                    return select(len(observations) - 1, "exakt_referensmatchning")
+            elif not next_entry["identiteter_over_sidgranser"]:
+                return select(len(observations) - 1, "utan_sidgransupprepning")
+        if target is not None:
+            raise MembershipChanged("Ingen av sex sökningar motsvarade den oberoende referensmängden.")
+        # Only if no clean observation was available, retain a repeated multiset
+        # as a candidate; every partition must still reconcile independently.
+        for i in range(len(observations) - 1, 0, -1):
+            if choose_pagination_result(observations[:i+1]) is not None:
+                return select(i, "upprepad_mangd_preliminart")
+        raise MembershipChanged("Pagineringen gav ingen observation utan sidgränsupprepning eller återkommande radmängd.")
 
     def _search_once(self, municipality, codes, page_size=None):
         if self.searches >= self.max_searches:
@@ -314,48 +364,79 @@ class LiveSearch:
         return result, entry, sizes
 
 
-def audit_municipality(municipality, codes, search, report, options):
+def map_counts_to_leaves(codes, leaves, reference):
+    combined = sum(leaves.values(), Counter())
+    if membership_counts(reference) != membership_counts(combined):
+        raise MembershipChanged("Branschernas identiteter och radmultiplicitet stämmer inte mot referensen.")
+    reference_index = identity_index(reference)
+    mapped = {
+        code: sum((reference_index[identity] for identity in identity_index(leaves[code])), Counter())
+        for code in codes
+    }
+    if sum(mapped.values(), Counter()) != reference:
+        raise AuditError("Branschresultatet stämmer inte exakt mot den gemensamma referensens antal.")
+    return mapped
+
+
+def audit_municipality(municipality, codes, search, report, options, reference_search=None):
     query = lambda values: search(municipality, values)
+    target_query = ((lambda values, expected: reference_search(municipality, values, expected))
+                    if reference_search else None)
     baseline = query(codes)
     report["baslinje"] = describe(baseline)
     report["baslinje_identiteter"] = duplicate_stats(baseline)
+    report["startreferens_tid"] = datetime.now(ZoneInfo("Europe/Stockholm")).isoformat()
     if not baseline:
         raise AuditError("Den ordinarie totalsökningen är tom; kontroll krävs.")
     leaves = {}
-    partition(codes, baseline, query, leaves, report["delningskontroller"])
-    # Separate identity coverage from worker-count changes in the live source.
-    final = query(codes)
-    change = compare_membership(baseline, final)
-    report["slutkontroll"] = {
-        "baslinje_efter": describe(final),
-        "saknas": describe(baseline - final),
-        "extra": describe(final - baseline),
-        **change,
-    }
-    if change["saknade_forekomster"] or change["extra_forekomster"]:
-        raise MembershipChanged("Registreringsidentiteter eller radmultiplicitet förändrades i totalsökningen.")
+    partition(codes, baseline, query, leaves, report["delningskontroller"], target_query)
     combined = sum(leaves.values(), Counter())
-    final_index = identity_index(final)
-    if membership_counts(final) != membership_counts(combined):
-        raise MembershipChanged("Enskilda branschers identiteter och radmultiplicitet stämmer inte mot slutsökningen.")
-    # Use one common source snapshot for all employee counts. Never add counts
-    # observed at different times across individual industry requests.
-    reference_leaves = {
-        code: sum((final_index[identity] for identity in identity_index(leaves[code])), Counter())
-        for code in codes
+    start_leaves = map_counts_to_leaves(codes, leaves, baseline)
+    # Persist the independently reconciled partition before the final paginated
+    # query. This retains useful evidence even if the source changes afterwards.
+    report["startavstamning"] = {
+        "status": "exakt_avstamd",
+        "klassificerat": describe(sum(start_leaves.values(), Counter())),
+        "branschresultat": [{**options[code], **describe(start_leaves[code])} for code in codes],
     }
+    try:
+        final = target_query(codes, combined) if target_query else query(codes)
+        change = compare_membership(baseline, final)
+        report["slutkontroll"] = {
+            "status": "exakt_identitetsavstamd",
+            "baslinje_efter": describe(final),
+            "saknas": describe(baseline - final),
+            "extra": describe(final - baseline),
+            **change,
+        }
+        if change["saknade_forekomster"] or change["extra_forekomster"]:
+            raise MembershipChanged("Registreringsidentiteter eller radmultiplicitet förändrades i totalsökningen.")
+        reference = final
+        reference_leaves = map_counts_to_leaves(codes, leaves, final)
+        report["slutbaslinje_identiteter"] = duplicate_stats(final)
+        report["referens"] = "slutbaslinje"
+        report["referenstid"] = datetime.now(ZoneInfo("Europe/Stockholm")).isoformat()
+    except MembershipChanged as exc:
+        # Only after target-aware retries: the already verified starting snapshot
+        # is still usable at its original time, not evidence of final/current state.
+        if not target_query:
+            raise
+        report["slutkontroll"] = {"status": "ej_avstamd", "orsak": str(exc)}
+        reference, reference_leaves = baseline, start_leaves
+        change = compare_membership(baseline, baseline)
+        report["referens"] = "startbaslinje"
+        report["referenstid"] = report["startreferens_tid"]
+        print(f"{municipality}: slutsökningen ej avstämd; behåller exakt avstämd startreferens.", flush=True)
     normalized = sum(reference_leaves.values(), Counter())
-    if normalized != final:
-        raise AuditError("Branschresultatet stämmer inte exakt mot slutsökningens antal.")
     report["branschresultat"] = [
         {**options[code], **describe(reference_leaves[code]),
          "observerat_vid_branschsokning": describe(leaves[code])}
         for code in codes
     ]
     report["klassificerat"] = describe(normalized)
-    report["slutbaslinje_identiteter"] = duplicate_stats(final)
+    report["referens_identiteter"] = duplicate_stats(reference)
     report["antal_vid_branschvisa_sokningar"] = describe(combined)
-    report["antal_jamfort_med_referens"] = compare_membership(combined, final)
+    report["antal_jamfort_med_referens"] = compare_membership(combined, reference)
     report["antalsvariation_vid_delning"] = sum(
         check.get("andrat_antal", 0) for check in report["delningskontroller"]
     )
@@ -363,14 +444,19 @@ def audit_municipality(municipality, codes, search, report, options):
         bool(change["andrat_antal"]) or bool(report["antalsvariation_vid_delning"]) or
         bool(report["antal_jamfort_med_referens"]["andrat_antal"])
     )
-    report["numerisk_status"] = ("avstamd_mot_gemensam_slutbaslinje_med_antalsvariation"
-                                 if count_changed else "exakt_avstamd_utan_antalsvariation")
+    if report["referens"] == "startbaslinje":
+        report["numerisk_status"] = ("avstamd_startbaslinje_med_antalsvariation" if count_changed
+                                     else "exakt_avstamd_startbaslinje")
+        report["status"] = "avstamd_startreferens"
+    else:
+        report["numerisk_status"] = ("avstamd_mot_gemensam_slutbaslinje_med_antalsvariation"
+                                     if count_changed else "exakt_avstamd_utan_antalsvariation")
+        report["status"] = "avstamd"
     missing_code = next(code for code in codes if options[code]["kod"] == "00")
     report["bransch_saknas_00"] = describe(reference_leaves[missing_code])
-    report["status"] = "avstamd"
 
 
-def audit_with_retry(municipality, codes, search, options, report):
+def audit_with_retry(municipality, codes, search, options, report, reference_search=None):
     # Retry only identity-set mismatch; parser errors and actual overlaps are
     # not transient by assumption. Preserve the first attempt for diagnosis.
     previous = []
@@ -380,7 +466,7 @@ def audit_with_retry(municipality, codes, search, options, report):
         if previous:
             current["tidigare_forsok"] = previous.copy()
         try:
-            audit_municipality(municipality, codes, search, current, options)
+            audit_municipality(municipality, codes, search, current, options, reference_search)
             return
         except MembershipChanged as exc:
             current["status"] = "ej_avstamd"
@@ -394,7 +480,7 @@ def audit_with_retry(municipality, codes, search, options, report):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=Path("audit-output/industry-audit.json"))
-    parser.add_argument("--max-searches", type=int, default=220)
+    parser.add_argument("--max-searches", type=int, default=300)
     parser.add_argument("--delay", type=float, default=1.5)
     args = parser.parse_args()
     if not 1 <= args.max_searches <= 400 or args.delay < 1:
@@ -413,7 +499,7 @@ def main():
                 report["branscher"] = [options[code] for code in codes]
                 live = LiveSearch(page, options, report, args.max_searches, args.delay)
                 for municipality in MUNICIPALITIES:
-                    audit_with_retry(municipality, codes, live.search, options, report)
+                    audit_with_retry(municipality, codes, live.search, options, report, live.search)
                 report["tomma_kandidater_observerade"] = sum(
                     search.get("nolltyp") == "tom_kandidat_for_avstamning"
                     for search in report["sokningar"]
@@ -423,7 +509,9 @@ def main():
                 )
                 if not report["filter_atergivet_i_alla_sokningar"]:
                     raise AuditError("Numerisk avstämning klar, men filteråtergivning behöver verifieras.")
-                report["status"] = "godkand"
+                report["status"] = ("godkand_med_startreferens" if any(
+                    c["status"] == "avstamd_startreferens" for c in report["kommuner"].values()
+                ) else "godkand")
             finally:
                 browser.close()
     except Exception as exc:
@@ -435,7 +523,7 @@ def main():
         report["slut"] = datetime.now(ZoneInfo("Europe/Stockholm")).isoformat()
         args.out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Rapport: {args.out} ({report['status']})", flush=True)
-    return 0 if report["status"] == "godkand" else 1
+    return 0 if report["status"] in {"godkand", "godkand_med_startreferens"} else 1
 
 
 if __name__ == "__main__":

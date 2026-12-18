@@ -2,7 +2,7 @@
 import unittest
 from collections import Counter
 from types import SimpleNamespace
-from audit_industry_coverage import AuditError, audit_municipality, audit_with_retry, partition, record_key, ZERO, classify_empty, choose_pagination_result, duplicate_stats
+from audit_industry_coverage import AuditError, MembershipChanged, LiveSearch, audit_municipality, audit_with_retry, partition, record_key, ZERO, classify_empty, choose_pagination_result, duplicate_stats
 
 def row(id, workers):
     return ("Luleå", id, "Exempel AB", "Exempelväg", workers)
@@ -147,6 +147,48 @@ class AuditTests(unittest.TestCase):
         self.assertIsNone(choose_pagination_result([first, second]))
         self.assertEqual(choose_pagination_result([first, second, third]), 2)
         self.assertEqual(duplicate_stats(first)["upprepade_identiteter"], 1)
+
+    def test_target_search_rejects_repeated_wrong_majority(self):
+        target = Counter({self.a: 1, self.b: 1})
+        wrong = Counter({self.a: 2})
+        live = LiveSearch(None, {}, {}, 20, 1)
+        sequence = iter([(wrong, 1), (wrong, 1), (target, 0)])
+        def once(*args):
+            result, repeat = next(sequence)
+            return result, {"identiteter_over_sidgranser": repeat, "sidstorlek": 50}, [50, 20]
+        live._search_once = once
+        self.assertEqual(live.search("Luleå", self.codes, target), target)
+
+    def test_untargeted_prefers_clean_candidate(self):
+        target = Counter({self.a: 1, self.b: 1})
+        wrong = Counter({self.a: 2})
+        live = LiveSearch(None, {}, {}, 20, 1)
+        sequence = iter([(wrong, 1), (target, 0)])
+        def once(*args):
+            result, repeat = next(sequence)
+            return result, {"identiteter_over_sidgranser": repeat, "sidstorlek": 50}, [50, 20]
+        live._search_once = once
+        self.assertEqual(live.search("Luleå", self.codes), target)
+
+    def test_targeted_sibling_repair(self):
+        parent = Counter({self.a: 1, self.b: 1})
+        leaves, checks = {}, []
+        partition(["01", "03"], parent,
+                  lambda c: Counter({self.a: 1}) if c == ["01"] else Counter(),
+                  leaves, checks, lambda c, expected: Counter({self.b: 1}))
+        self.assertTrue(checks[0]["riktad_omkontroll"])
+        self.assertEqual(sum(leaves.values(), Counter()), parent)
+
+    def test_verified_start_snapshot_retained_after_targeted_final_failure(self):
+        report = {"delningskontroller": []}
+        def reference_search(_, codes, expected):
+            raise MembershipChanged("Instabil paginering")
+        audit_municipality("Luleå", self.codes, lambda _, codes: self.query(codes),
+                           report, self.options, reference_search)
+        self.assertEqual(report["status"], "avstamd_startreferens")
+        self.assertEqual(report["slutkontroll"]["status"], "ej_avstamd")
+        self.assertEqual(report["klassificerat"]["arbetstagare"], 13)
+        self.assertEqual(report["startavstamning"]["status"], "exakt_avstamd")
 
     def test_key_ignores_filter_url_and_preserves_address_and_count(self):
         r = SimpleNamespace(DetailURL="https://www.av.se/search?id=01234567-aaaa-bbbb-cccc-0123456789ab&E=1",
