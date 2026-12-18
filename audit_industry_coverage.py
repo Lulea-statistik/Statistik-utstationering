@@ -37,6 +37,21 @@ def describe(records):
     return {"registreringar": sum(records.values()), "arbetstagare": workers(records)}
 
 
+def classify_empty(page_no, text, filters_echoed, search_form_present, candidate_rows):
+    """Distinguish a source-confirmed zero from a guarded provisional empty.
+
+    A provisional empty is accepted only as a candidate result. Its sibling must
+    cover the complete parent exactly; the end-of-run baseline must also match.
+    """
+    if page_no != 1 or candidate_rows:
+        raise AuditError("Tom resultatsida efter paginering eller oväntade tabellrader.")
+    if ZERO.search(text):
+        return "uttrycklig_nolltraff"
+    if filters_echoed and search_form_present:
+        return "tom_kandidat_for_avstamning"
+    raise AuditError("Tomt sökresultat utan nolltext eller verifierat formulärurval.")
+
+
 def record_key(row):
     """Match the actual registration/row; never match only on employer name."""
     parsed = urlparse(row.DetailURL)
@@ -160,9 +175,18 @@ class LiveSearch:
             if not links.count():
                 main = page.locator("main")
                 text = clean(main.inner_text()) if main.count() == 1 else ""
-                if page_no != 1 or not ZERO.search(text):
-                    raise AuditError("Tomt eller okänt sökresultat utan uttrycklig nollträff.")
-                entry["nolltraff"] = True
+                result_container = page.locator("#posting-results")
+                entry["resultatbehallare_finns"] = bool(result_container.count())
+                # A nonempty table without detail links may indicate schema drift.
+                candidate_rows = page.locator("#posting-results tbody tr").evaluate_all(
+                    "(rows) => rows.filter(r => r.querySelectorAll('td').length >= 3).length"
+                )
+                entry["nolltyp"] = classify_empty(
+                    page_no, text, entry["filter_atergivet"],
+                    page.locator("#posting-search-form").count() == 1, candidate_rows
+                )
+                print(f"Tomt urval {self.searches}: {entry['nolltyp']}; "
+                      f"filter återgivet={entry['filter_atergivet']}", flush=True)
                 break
             rows = scrape_current_page(page, now.date().isoformat(),
                                        now.strftime("%H:%M:%S%z"), municipality, page_no)
@@ -238,6 +262,10 @@ def main():
                     municipal_report = {"status": "inledd", "delningskontroller": []}
                     report["kommuner"][municipality] = municipal_report
                     audit_municipality(municipality, codes, live.search, municipal_report, options)
+                report["tomma_kandidater_avstamda"] = sum(
+                    search.get("nolltyp") == "tom_kandidat_for_avstamning"
+                    for search in report["sokningar"]
+                )
                 report["filter_atergivet_i_alla_sokningar"] = all(
                     search.get("filter_atergivet") for search in report["sokningar"]
                 )

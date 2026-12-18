@@ -2,7 +2,7 @@
 import unittest
 from collections import Counter
 from types import SimpleNamespace
-from audit_industry_coverage import AuditError, audit_municipality, partition, record_key, ZERO
+from audit_industry_coverage import AuditError, audit_municipality, partition, record_key, ZERO, classify_empty
 
 def row(id, workers):
     return ("Luleå", id, "Exempel AB", "Exempelväg", workers)
@@ -68,6 +68,21 @@ class AuditTests(unittest.TestCase):
         r.Arbetstagare = "okänt"
         with self.assertRaises(AuditError):
             record_key(r)
+    def test_empty_with_exact_echo_is_provisional(self):
+        self.assertEqual(classify_empty(1, "", True, True, 0), "tom_kandidat_for_avstamning")
+        self.assertEqual(classify_empty(1, "Inga träffar", True, True, 0), "uttrycklig_nolltraff")
+        for args in [(1, "", False, True, 0), (1, "", True, False, 0),
+                     (2, "", True, True, 0), (1, "", True, True, 1)]:
+            with self.assertRaises(AuditError):
+                classify_empty(*args)
+    def test_empty_candidate_requires_sibling_to_cover_parent(self):
+        parent = Counter({self.a: 1})
+        leaves = {}
+        partition(["01", "03"], parent, lambda c: parent if c == ["01"] else Counter(),
+                  leaves, [])
+        self.assertEqual(leaves["03"], Counter())
+        with self.assertRaises(AuditError):
+            partition(["01", "03"], parent, lambda _: Counter(), {}, [])
     def test_zero_sentence(self):
         self.assertIsNotNone(ZERO.search("Din sökning gav inga träffar."))
         self.assertIsNotNone(ZERO.search("0 resultat"))
