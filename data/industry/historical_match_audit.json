@@ -1,5 +1,5 @@
 {
-  "observerad_branchtidpunkt": "2026-12-18",
+  "observerad_branchtidpunkt": "2026-12-19",
   "metod": "Exakt gruppidentitet mot dagens verifierade källmapping. Kandidater, inte historiskt verifierade branscher.",
   "historiska_rader_med_ogiltigt_datum_eller_antal": 0,
   "per_dag_kommun": [
@@ -8,8 +8,8 @@
       "kommun": "Boden",
       "registreringar": 251,
       "arbetstagare": 3314,
-      "mojliga_matchningar_registreringar": 188,
-      "mojliga_matchningar_arbetstagare": 2998
+      "mojliga_matchningar_registreringar": 184,
+      "mojliga_matchningar_arbetstagare": 2918
     },
     {
       "datum": "2026-09-28",
@@ -24,8 +24,8 @@
       "kommun": "Boden",
       "registreringar": 251,
       "arbetstagare": 3342,
-      "mojliga_matchningar_registreringar": 189,
-      "mojliga_matchningar_arbetstagare": 3029
+      "mojliga_matchningar_registreringar": 185,
+      "mojliga_matchningar_arbetstagare": 2953
     },
     {
       "datum": "2026-09-29",
@@ -40,8 +40,8 @@
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3358,
-      "mojliga_matchningar_registreringar": 189,
-      "mojliga_matchningar_arbetstagare": 3040
+      "mojliga_matchningar_registreringar": 185,
+      "mojliga_matchningar_arbetstagare": 2957
     },
     {
       "datum": "2026-09-30",
@@ -56,8 +56,8 @@
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3333,
-      "mojliga_matchningar_registreringar": 190,
-      "mojliga_matchningar_arbetstagare": 3072
+      "mojliga_matchningar_registreringar": 186,
+      "mojliga_matchningar_arbetstagare": 2989
     },
     {
       "datum": "2026-10-01",
@@ -72,1232 +72,1248 @@
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3360,
-      "mojliga_matchningar_registreringar": 190,
-      "mojliga_matchningar_arbetstagare": 3079
+      "mojliga_matchningar_registreringar": 186,
+      "mojliga_matchningar_arbetstagare": 2996
     },
     {
       "datum": "2026-10-02",
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 435,
-      "mojliga_matchningar_registreringar": 51,
-      "mojliga_matchningar_arbetstagare": 316
+      "mojliga_matchningar_registreringar": 50,
+      "mojliga_matchningar_arbetstagare": 312
     },
     {
       "datum": "2026-10-03",
       "kommun": "Boden",
       "registreringar": 236,
       "arbetstagare": 3324,
-      "mojliga_matchningar_registreringar": 189,
-      "mojliga_matchningar_arbetstagare": 3067
+      "mojliga_matchningar_registreringar": 185,
+      "mojliga_matchningar_arbetstagare": 2984
     },
     {
       "datum": "2026-10-03",
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 433,
-      "mojliga_matchningar_registreringar": 51,
-      "mojliga_matchningar_arbetstagare": 316
+      "mojliga_matchningar_registreringar": 50,
+      "mojliga_matchningar_arbetstagare": 312
     },
     {
       "datum": "2026-10-04",
       "kommun": "Boden",
       "registreringar": 237,
       "arbetstagare": 3298,
-      "mojliga_matchningar_registreringar": 189,
-      "mojliga_matchningar_arbetstagare": 3056
+      "mojliga_matchningar_registreringar": 185,
+      "mojliga_matchningar_arbetstagare": 2973
     },
     {
       "datum": "2026-10-04",
       "kommun": "Luleå",
       "registreringar": 70,
       "arbetstagare": 413,
-      "mojliga_matchningar_registreringar": 50,
-      "mojliga_matchningar_arbetstagare": 301
+      "mojliga_matchningar_registreringar": 49,
+      "mojliga_matchningar_arbetstagare": 297
     },
     {
       "datum": "2026-10-05",
       "kommun": "Boden",
       "registreringar": 238,
       "arbetstagare": 3380,
-      "mojliga_matchningar_registreringar": 189,
-      "mojliga_matchningar_arbetstagare": 3133
+      "mojliga_matchningar_registreringar": 185,
+      "mojliga_matchningar_arbetstagare": 3050
     },
     {
       "datum": "2026-10-05",
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 434,
-      "mojliga_matchningar_registreringar": 52,
-      "mojliga_matchningar_arbetstagare": 326
+      "mojliga_matchningar_registreringar": 51,
+      "mojliga_matchningar_arbetstagare": 322
     },
     {
       "datum": "2026-10-06",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3426,
-      "mojliga_matchningar_registreringar": 192,
-      "mojliga_matchningar_arbetstagare": 3162
+      "mojliga_matchningar_registreringar": 188,
+      "mojliga_matchningar_arbetstagare": 3073
     },
     {
       "datum": "2026-10-06",
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 471,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 361
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 357
     },
     {
       "datum": "2026-10-07",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3435,
-      "mojliga_matchningar_registreringar": 192,
-      "mojliga_matchningar_arbetstagare": 3175
+      "mojliga_matchningar_registreringar": 188,
+      "mojliga_matchningar_arbetstagare": 3087
     },
     {
       "datum": "2026-10-07",
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 475,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 364
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 360
     },
     {
       "datum": "2026-10-08",
       "kommun": "Boden",
       "registreringar": 246,
       "arbetstagare": 3444,
-      "mojliga_matchningar_registreringar": 192,
-      "mojliga_matchningar_arbetstagare": 3180
+      "mojliga_matchningar_registreringar": 188,
+      "mojliga_matchningar_arbetstagare": 3092
     },
     {
       "datum": "2026-10-08",
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 478,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 367
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 363
     },
     {
       "datum": "2026-10-09",
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3461,
-      "mojliga_matchningar_registreringar": 191,
-      "mojliga_matchningar_arbetstagare": 3198
+      "mojliga_matchningar_registreringar": 187,
+      "mojliga_matchningar_arbetstagare": 3110
     },
     {
       "datum": "2026-10-09",
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 478,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 366
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 362
     },
     {
       "datum": "2026-10-10",
       "kommun": "Boden",
       "registreringar": 240,
       "arbetstagare": 3438,
-      "mojliga_matchningar_registreringar": 189,
-      "mojliga_matchningar_arbetstagare": 3193
+      "mojliga_matchningar_registreringar": 185,
+      "mojliga_matchningar_arbetstagare": 3106
     },
     {
       "datum": "2026-10-10",
       "kommun": "Luleå",
       "registreringar": 70,
       "arbetstagare": 435,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 364
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 360
     },
     {
       "datum": "2026-10-11",
       "kommun": "Boden",
       "registreringar": 241,
       "arbetstagare": 3441,
-      "mojliga_matchningar_registreringar": 190,
-      "mojliga_matchningar_arbetstagare": 3199
+      "mojliga_matchningar_registreringar": 186,
+      "mojliga_matchningar_arbetstagare": 3112
     },
     {
       "datum": "2026-10-11",
       "kommun": "Luleå",
       "registreringar": 68,
       "arbetstagare": 415,
-      "mojliga_matchningar_registreringar": 52,
-      "mojliga_matchningar_arbetstagare": 344
+      "mojliga_matchningar_registreringar": 51,
+      "mojliga_matchningar_arbetstagare": 340
     },
     {
       "datum": "2026-10-12",
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3479,
-      "mojliga_matchningar_registreringar": 193,
-      "mojliga_matchningar_arbetstagare": 3237
+      "mojliga_matchningar_registreringar": 189,
+      "mojliga_matchningar_arbetstagare": 3150
     },
     {
       "datum": "2026-10-12",
       "kommun": "Luleå",
       "registreringar": 70,
       "arbetstagare": 445,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 372
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 362
     },
     {
       "datum": "2026-10-13",
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3506,
-      "mojliga_matchningar_registreringar": 193,
-      "mojliga_matchningar_arbetstagare": 3264
+      "mojliga_matchningar_registreringar": 189,
+      "mojliga_matchningar_arbetstagare": 3177
     },
     {
       "datum": "2026-10-13",
       "kommun": "Luleå",
       "registreringar": 71,
       "arbetstagare": 469,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 389
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 379
     },
     {
       "datum": "2026-10-14",
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3520,
-      "mojliga_matchningar_registreringar": 196,
-      "mojliga_matchningar_arbetstagare": 3278
+      "mojliga_matchningar_registreringar": 192,
+      "mojliga_matchningar_arbetstagare": 3188
     },
     {
       "datum": "2026-10-14",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 483,
-      "mojliga_matchningar_registreringar": 55,
-      "mojliga_matchningar_arbetstagare": 398
+      "mojliga_matchningar_registreringar": 54,
+      "mojliga_matchningar_arbetstagare": 388
     },
     {
       "datum": "2026-10-15",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3535,
-      "mojliga_matchningar_registreringar": 197,
-      "mojliga_matchningar_arbetstagare": 3291
+      "mojliga_matchningar_registreringar": 193,
+      "mojliga_matchningar_arbetstagare": 3202
     },
     {
       "datum": "2026-10-15",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 479,
-      "mojliga_matchningar_registreringar": 55,
-      "mojliga_matchningar_arbetstagare": 394
+      "mojliga_matchningar_registreringar": 54,
+      "mojliga_matchningar_arbetstagare": 384
     },
     {
       "datum": "2026-10-16",
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3522,
-      "mojliga_matchningar_registreringar": 198,
-      "mojliga_matchningar_arbetstagare": 3299
+      "mojliga_matchningar_registreringar": 193,
+      "mojliga_matchningar_arbetstagare": 3210
     },
     {
       "datum": "2026-10-16",
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 486,
-      "mojliga_matchningar_registreringar": 56,
-      "mojliga_matchningar_arbetstagare": 404
+      "mojliga_matchningar_registreringar": 55,
+      "mojliga_matchningar_arbetstagare": 394
     },
     {
       "datum": "2026-10-17",
       "kommun": "Boden",
       "registreringar": 240,
       "arbetstagare": 3507,
-      "mojliga_matchningar_registreringar": 198,
-      "mojliga_matchningar_arbetstagare": 3307
+      "mojliga_matchningar_registreringar": 194,
+      "mojliga_matchningar_arbetstagare": 3223
     },
     {
       "datum": "2026-10-17",
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 445,
-      "mojliga_matchningar_registreringar": 56,
-      "mojliga_matchningar_arbetstagare": 400
+      "mojliga_matchningar_registreringar": 55,
+      "mojliga_matchningar_arbetstagare": 390
     },
     {
       "datum": "2026-10-18",
       "kommun": "Boden",
       "registreringar": 240,
       "arbetstagare": 3508,
-      "mojliga_matchningar_registreringar": 198,
-      "mojliga_matchningar_arbetstagare": 3306
+      "mojliga_matchningar_registreringar": 194,
+      "mojliga_matchningar_arbetstagare": 3222
     },
     {
       "datum": "2026-10-18",
       "kommun": "Luleå",
       "registreringar": 71,
       "arbetstagare": 423,
-      "mojliga_matchningar_registreringar": 55,
-      "mojliga_matchningar_arbetstagare": 379
+      "mojliga_matchningar_registreringar": 54,
+      "mojliga_matchningar_arbetstagare": 369
     },
     {
       "datum": "2026-10-19",
       "kommun": "Boden",
       "registreringar": 241,
       "arbetstagare": 3584,
-      "mojliga_matchningar_registreringar": 199,
-      "mojliga_matchningar_arbetstagare": 3383
+      "mojliga_matchningar_registreringar": 195,
+      "mojliga_matchningar_arbetstagare": 3298
     },
     {
       "datum": "2026-10-19",
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 424,
-      "mojliga_matchningar_registreringar": 56,
-      "mojliga_matchningar_arbetstagare": 379
+      "mojliga_matchningar_registreringar": 55,
+      "mojliga_matchningar_arbetstagare": 377
     },
     {
       "datum": "2026-10-20",
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3593,
-      "mojliga_matchningar_registreringar": 201,
-      "mojliga_matchningar_arbetstagare": 3392
+      "mojliga_matchningar_registreringar": 197,
+      "mojliga_matchningar_arbetstagare": 3311
     },
     {
       "datum": "2026-10-20",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 418,
-      "mojliga_matchningar_registreringar": 58,
-      "mojliga_matchningar_arbetstagare": 372
+      "mojliga_matchningar_registreringar": 57,
+      "mojliga_matchningar_arbetstagare": 370
     },
     {
       "datum": "2026-10-21",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3593,
-      "mojliga_matchningar_registreringar": 203,
-      "mojliga_matchningar_arbetstagare": 3389
+      "mojliga_matchningar_registreringar": 199,
+      "mojliga_matchningar_arbetstagare": 3308
     },
     {
       "datum": "2026-10-21",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 420,
-      "mojliga_matchningar_registreringar": 59,
-      "mojliga_matchningar_arbetstagare": 373
+      "mojliga_matchningar_registreringar": 58,
+      "mojliga_matchningar_arbetstagare": 371
     },
     {
       "datum": "2026-10-22",
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3592,
-      "mojliga_matchningar_registreringar": 203,
-      "mojliga_matchningar_arbetstagare": 3390
+      "mojliga_matchningar_registreringar": 199,
+      "mojliga_matchningar_arbetstagare": 3309
     },
     {
       "datum": "2026-10-22",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 426,
-      "mojliga_matchningar_registreringar": 59,
-      "mojliga_matchningar_arbetstagare": 376
+      "mojliga_matchningar_registreringar": 58,
+      "mojliga_matchningar_arbetstagare": 374
     },
     {
       "datum": "2026-10-23",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3604,
-      "mojliga_matchningar_registreringar": 203,
-      "mojliga_matchningar_arbetstagare": 3400
+      "mojliga_matchningar_registreringar": 199,
+      "mojliga_matchningar_arbetstagare": 3319
     },
     {
       "datum": "2026-10-23",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 424,
-      "mojliga_matchningar_registreringar": 59,
-      "mojliga_matchningar_arbetstagare": 376
+      "mojliga_matchningar_registreringar": 58,
+      "mojliga_matchningar_arbetstagare": 374
     },
     {
       "datum": "2026-10-24",
       "kommun": "Boden",
       "registreringar": 246,
       "arbetstagare": 3614,
-      "mojliga_matchningar_registreringar": 204,
-      "mojliga_matchningar_arbetstagare": 3413
+      "mojliga_matchningar_registreringar": 200,
+      "mojliga_matchningar_arbetstagare": 3334
     },
     {
       "datum": "2026-10-24",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 420,
-      "mojliga_matchningar_registreringar": 59,
-      "mojliga_matchningar_arbetstagare": 374
+      "mojliga_matchningar_registreringar": 58,
+      "mojliga_matchningar_arbetstagare": 372
     },
     {
       "datum": "2026-10-25",
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3598,
-      "mojliga_matchningar_registreringar": 203,
-      "mojliga_matchningar_arbetstagare": 3394
+      "mojliga_matchningar_registreringar": 199,
+      "mojliga_matchningar_arbetstagare": 3315
     },
     {
       "datum": "2026-10-25",
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 405,
-      "mojliga_matchningar_registreringar": 57,
-      "mojliga_matchningar_arbetstagare": 361
+      "mojliga_matchningar_registreringar": 56,
+      "mojliga_matchningar_arbetstagare": 359
     },
     {
       "datum": "2026-10-26",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3637,
-      "mojliga_matchningar_registreringar": 204,
-      "mojliga_matchningar_arbetstagare": 3430
+      "mojliga_matchningar_registreringar": 200,
+      "mojliga_matchningar_arbetstagare": 3349
     },
     {
       "datum": "2026-10-26",
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 417,
-      "mojliga_matchningar_registreringar": 60,
-      "mojliga_matchningar_arbetstagare": 379
+      "mojliga_matchningar_registreringar": 59,
+      "mojliga_matchningar_arbetstagare": 377
     },
     {
       "datum": "2026-10-27",
       "kommun": "Boden",
       "registreringar": 246,
       "arbetstagare": 3637,
-      "mojliga_matchningar_registreringar": 207,
-      "mojliga_matchningar_arbetstagare": 3454
+      "mojliga_matchningar_registreringar": 203,
+      "mojliga_matchningar_arbetstagare": 3373
     },
     {
       "datum": "2026-10-27",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 422,
-      "mojliga_matchningar_registreringar": 60,
-      "mojliga_matchningar_arbetstagare": 376
+      "mojliga_matchningar_registreringar": 59,
+      "mojliga_matchningar_arbetstagare": 374
     },
     {
       "datum": "2026-10-28",
       "kommun": "Boden",
       "registreringar": 249,
       "arbetstagare": 3667,
-      "mojliga_matchningar_registreringar": 208,
-      "mojliga_matchningar_arbetstagare": 3471
+      "mojliga_matchningar_registreringar": 204,
+      "mojliga_matchningar_arbetstagare": 3381
     },
     {
       "datum": "2026-10-28",
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 60,
-      "mojliga_matchningar_arbetstagare": 402
+      "mojliga_matchningar_registreringar": 59,
+      "mojliga_matchningar_arbetstagare": 400
     },
     {
       "datum": "2026-10-29",
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3672,
-      "mojliga_matchningar_registreringar": 210,
-      "mojliga_matchningar_arbetstagare": 3483
+      "mojliga_matchningar_registreringar": 206,
+      "mojliga_matchningar_arbetstagare": 3393
     },
     {
       "datum": "2026-10-29",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 489,
-      "mojliga_matchningar_registreringar": 60,
-      "mojliga_matchningar_arbetstagare": 394
+      "mojliga_matchningar_registreringar": 59,
+      "mojliga_matchningar_arbetstagare": 392
     },
     {
       "datum": "2026-10-30",
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3678,
-      "mojliga_matchningar_registreringar": 210,
-      "mojliga_matchningar_arbetstagare": 3491
+      "mojliga_matchningar_registreringar": 206,
+      "mojliga_matchningar_arbetstagare": 3402
     },
     {
       "datum": "2026-10-30",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 489,
-      "mojliga_matchningar_registreringar": 60,
-      "mojliga_matchningar_arbetstagare": 394
+      "mojliga_matchningar_registreringar": 59,
+      "mojliga_matchningar_arbetstagare": 392
     },
     {
       "datum": "2026-10-31",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3642,
-      "mojliga_matchningar_registreringar": 208,
-      "mojliga_matchningar_arbetstagare": 3472
+      "mojliga_matchningar_registreringar": 204,
+      "mojliga_matchningar_arbetstagare": 3384
     },
     {
       "datum": "2026-10-31",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 484,
-      "mojliga_matchningar_registreringar": 60,
-      "mojliga_matchningar_arbetstagare": 393
+      "mojliga_matchningar_registreringar": 59,
+      "mojliga_matchningar_arbetstagare": 391
     },
     {
       "datum": "2026-11-01",
       "kommun": "Boden",
       "registreringar": 241,
       "arbetstagare": 3579,
-      "mojliga_matchningar_registreringar": 209,
-      "mojliga_matchningar_arbetstagare": 3425
+      "mojliga_matchningar_registreringar": 205,
+      "mojliga_matchningar_arbetstagare": 3336
     },
     {
       "datum": "2026-11-01",
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 468,
-      "mojliga_matchningar_registreringar": 58,
-      "mojliga_matchningar_arbetstagare": 382
+      "mojliga_matchningar_registreringar": 57,
+      "mojliga_matchningar_arbetstagare": 380
     },
     {
       "datum": "2026-11-02",
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3675,
-      "mojliga_matchningar_registreringar": 212,
-      "mojliga_matchningar_arbetstagare": 3504
+      "mojliga_matchningar_registreringar": 208,
+      "mojliga_matchningar_arbetstagare": 3408
     },
     {
       "datum": "2026-11-02",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 487,
-      "mojliga_matchningar_registreringar": 61,
-      "mojliga_matchningar_arbetstagare": 407
+      "mojliga_matchningar_registreringar": 60,
+      "mojliga_matchningar_arbetstagare": 405
     },
     {
       "datum": "2026-11-03",
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3675,
-      "mojliga_matchningar_registreringar": 211,
-      "mojliga_matchningar_arbetstagare": 3503
+      "mojliga_matchningar_registreringar": 207,
+      "mojliga_matchningar_arbetstagare": 3407
     },
     {
       "datum": "2026-11-03",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 483,
-      "mojliga_matchningar_registreringar": 61,
-      "mojliga_matchningar_arbetstagare": 403
+      "mojliga_matchningar_registreringar": 60,
+      "mojliga_matchningar_arbetstagare": 401
     },
     {
       "datum": "2026-11-04",
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3674,
-      "mojliga_matchningar_registreringar": 212,
-      "mojliga_matchningar_arbetstagare": 3503
+      "mojliga_matchningar_registreringar": 208,
+      "mojliga_matchningar_arbetstagare": 3405
     },
     {
       "datum": "2026-11-04",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 480,
-      "mojliga_matchningar_registreringar": 61,
-      "mojliga_matchningar_arbetstagare": 402
+      "mojliga_matchningar_registreringar": 60,
+      "mojliga_matchningar_arbetstagare": 400
     },
     {
       "datum": "2026-11-05",
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3682,
-      "mojliga_matchningar_registreringar": 211,
-      "mojliga_matchningar_arbetstagare": 3510
+      "mojliga_matchningar_registreringar": 207,
+      "mojliga_matchningar_arbetstagare": 3412
     },
     {
       "datum": "2026-11-05",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 477,
-      "mojliga_matchningar_registreringar": 61,
-      "mojliga_matchningar_arbetstagare": 401
+      "mojliga_matchningar_registreringar": 60,
+      "mojliga_matchningar_arbetstagare": 399
     },
     {
       "datum": "2026-11-06",
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3688,
-      "mojliga_matchningar_registreringar": 212,
-      "mojliga_matchningar_arbetstagare": 3517
+      "mojliga_matchningar_registreringar": 208,
+      "mojliga_matchningar_arbetstagare": 3419
     },
     {
       "datum": "2026-11-06",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 484,
-      "mojliga_matchningar_registreringar": 62,
-      "mojliga_matchningar_arbetstagare": 409
+      "mojliga_matchningar_registreringar": 61,
+      "mojliga_matchningar_arbetstagare": 407
     },
     {
       "datum": "2026-11-07",
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3682,
-      "mojliga_matchningar_registreringar": 212,
-      "mojliga_matchningar_arbetstagare": 3516
+      "mojliga_matchningar_registreringar": 208,
+      "mojliga_matchningar_arbetstagare": 3419
     },
     {
       "datum": "2026-11-07",
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 482,
-      "mojliga_matchningar_registreringar": 62,
-      "mojliga_matchningar_arbetstagare": 408
+      "mojliga_matchningar_registreringar": 61,
+      "mojliga_matchningar_arbetstagare": 406
     },
     {
       "datum": "2026-11-08",
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3693,
-      "mojliga_matchningar_registreringar": 212,
-      "mojliga_matchningar_arbetstagare": 3532
+      "mojliga_matchningar_registreringar": 208,
+      "mojliga_matchningar_arbetstagare": 3436
     },
     {
       "datum": "2026-11-08",
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 469,
-      "mojliga_matchningar_registreringar": 60,
-      "mojliga_matchningar_arbetstagare": 395
+      "mojliga_matchningar_registreringar": 59,
+      "mojliga_matchningar_arbetstagare": 393
     },
     {
       "datum": "2026-11-09",
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3792,
-      "mojliga_matchningar_registreringar": 219,
-      "mojliga_matchningar_arbetstagare": 3618
+      "mojliga_matchningar_registreringar": 215,
+      "mojliga_matchningar_arbetstagare": 3521
     },
     {
       "datum": "2026-11-09",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 63,
-      "mojliga_matchningar_arbetstagare": 411
+      "mojliga_matchningar_registreringar": 62,
+      "mojliga_matchningar_arbetstagare": 409
     },
     {
       "datum": "2026-11-10",
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3776,
-      "mojliga_matchningar_registreringar": 218,
-      "mojliga_matchningar_arbetstagare": 3603
+      "mojliga_matchningar_registreringar": 214,
+      "mojliga_matchningar_arbetstagare": 3507
     },
     {
       "datum": "2026-11-10",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 511,
-      "mojliga_matchningar_registreringar": 63,
-      "mojliga_matchningar_arbetstagare": 414
+      "mojliga_matchningar_registreringar": 62,
+      "mojliga_matchningar_arbetstagare": 412
     },
     {
       "datum": "2026-11-11",
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3820,
-      "mojliga_matchningar_registreringar": 220,
-      "mojliga_matchningar_arbetstagare": 3647
+      "mojliga_matchningar_registreringar": 216,
+      "mojliga_matchningar_arbetstagare": 3552
     },
     {
       "datum": "2026-11-11",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 511,
-      "mojliga_matchningar_registreringar": 63,
-      "mojliga_matchningar_arbetstagare": 414
+      "mojliga_matchningar_registreringar": 62,
+      "mojliga_matchningar_arbetstagare": 412
     },
     {
       "datum": "2026-11-12",
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3931,
-      "mojliga_matchningar_registreringar": 220,
-      "mojliga_matchningar_arbetstagare": 3758
+      "mojliga_matchningar_registreringar": 216,
+      "mojliga_matchningar_arbetstagare": 3658
     },
     {
       "datum": "2026-11-12",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 510,
-      "mojliga_matchningar_registreringar": 64,
-      "mojliga_matchningar_arbetstagare": 414
+      "mojliga_matchningar_registreringar": 63,
+      "mojliga_matchningar_arbetstagare": 412
     },
     {
       "datum": "2026-11-13",
       "kommun": "Boden",
       "registreringar": 256,
       "arbetstagare": 3934,
-      "mojliga_matchningar_registreringar": 221,
-      "mojliga_matchningar_arbetstagare": 3761
+      "mojliga_matchningar_registreringar": 217,
+      "mojliga_matchningar_arbetstagare": 3661
     },
     {
       "datum": "2026-11-13",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 511,
-      "mojliga_matchningar_registreringar": 64,
-      "mojliga_matchningar_arbetstagare": 413
+      "mojliga_matchningar_registreringar": 63,
+      "mojliga_matchningar_arbetstagare": 411
     },
     {
       "datum": "2026-11-14",
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3924,
-      "mojliga_matchningar_registreringar": 220,
-      "mojliga_matchningar_arbetstagare": 3751
+      "mojliga_matchningar_registreringar": 216,
+      "mojliga_matchningar_arbetstagare": 3652
     },
     {
       "datum": "2026-11-14",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 490,
-      "mojliga_matchningar_registreringar": 64,
-      "mojliga_matchningar_arbetstagare": 412
+      "mojliga_matchningar_registreringar": 63,
+      "mojliga_matchningar_arbetstagare": 410
     },
     {
       "datum": "2026-11-15",
       "kommun": "Boden",
       "registreringar": 253,
       "arbetstagare": 3904,
-      "mojliga_matchningar_registreringar": 219,
-      "mojliga_matchningar_arbetstagare": 3735
+      "mojliga_matchningar_registreringar": 215,
+      "mojliga_matchningar_arbetstagare": 3636
     },
     {
       "datum": "2026-11-15",
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 479,
-      "mojliga_matchningar_registreringar": 62,
-      "mojliga_matchningar_arbetstagare": 402
+      "mojliga_matchningar_registreringar": 61,
+      "mojliga_matchningar_arbetstagare": 400
     },
     {
       "datum": "2026-11-16",
       "kommun": "Boden",
       "registreringar": 260,
       "arbetstagare": 4035,
-      "mojliga_matchningar_registreringar": 225,
-      "mojliga_matchningar_arbetstagare": 3860
+      "mojliga_matchningar_registreringar": 218,
+      "mojliga_matchningar_arbetstagare": 3723
     },
     {
       "datum": "2026-11-16",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 515,
-      "mojliga_matchningar_registreringar": 65,
-      "mojliga_matchningar_arbetstagare": 434
+      "mojliga_matchningar_registreringar": 64,
+      "mojliga_matchningar_arbetstagare": 432
     },
     {
       "datum": "2026-11-17",
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4038,
-      "mojliga_matchningar_registreringar": 225,
-      "mojliga_matchningar_arbetstagare": 3860
+      "mojliga_matchningar_registreringar": 218,
+      "mojliga_matchningar_arbetstagare": 3726
     },
     {
       "datum": "2026-11-17",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 65,
-      "mojliga_matchningar_arbetstagare": 425
+      "mojliga_matchningar_registreringar": 64,
+      "mojliga_matchningar_arbetstagare": 423
     },
     {
       "datum": "2026-11-18",
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4036,
-      "mojliga_matchningar_registreringar": 225,
-      "mojliga_matchningar_arbetstagare": 3855
+      "mojliga_matchningar_registreringar": 218,
+      "mojliga_matchningar_arbetstagare": 3722
     },
     {
       "datum": "2026-11-18",
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 493,
-      "mojliga_matchningar_registreringar": 66,
-      "mojliga_matchningar_arbetstagare": 428
+      "mojliga_matchningar_registreringar": 65,
+      "mojliga_matchningar_arbetstagare": 426
     },
     {
       "datum": "2026-11-19",
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 4034,
-      "mojliga_matchningar_registreringar": 226,
-      "mojliga_matchningar_arbetstagare": 3872
+      "mojliga_matchningar_registreringar": 219,
+      "mojliga_matchningar_arbetstagare": 3739
     },
     {
       "datum": "2026-11-19",
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 476,
-      "mojliga_matchningar_registreringar": 66,
-      "mojliga_matchningar_arbetstagare": 427
+      "mojliga_matchningar_registreringar": 65,
+      "mojliga_matchningar_arbetstagare": 425
     },
     {
       "datum": "2026-11-20",
       "kommun": "Boden",
       "registreringar": 266,
       "arbetstagare": 4052,
-      "mojliga_matchningar_registreringar": 229,
-      "mojliga_matchningar_arbetstagare": 3889
+      "mojliga_matchningar_registreringar": 223,
+      "mojliga_matchningar_arbetstagare": 3758
     },
     {
       "datum": "2026-11-20",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 473,
-      "mojliga_matchningar_registreringar": 66,
-      "mojliga_matchningar_arbetstagare": 426
+      "mojliga_matchningar_registreringar": 65,
+      "mojliga_matchningar_arbetstagare": 424
     },
     {
       "datum": "2026-11-21",
       "kommun": "Boden",
       "registreringar": 261,
       "arbetstagare": 4042,
-      "mojliga_matchningar_registreringar": 228,
-      "mojliga_matchningar_arbetstagare": 3884
+      "mojliga_matchningar_registreringar": 222,
+      "mojliga_matchningar_arbetstagare": 3754
     },
     {
       "datum": "2026-11-21",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 465,
-      "mojliga_matchningar_registreringar": 65,
-      "mojliga_matchningar_arbetstagare": 420
+      "mojliga_matchningar_registreringar": 64,
+      "mojliga_matchningar_arbetstagare": 418
     },
     {
       "datum": "2026-11-22",
       "kommun": "Boden",
       "registreringar": 260,
       "arbetstagare": 4027,
-      "mojliga_matchningar_registreringar": 228,
-      "mojliga_matchningar_arbetstagare": 3879
+      "mojliga_matchningar_registreringar": 222,
+      "mojliga_matchningar_arbetstagare": 3749
     },
     {
       "datum": "2026-11-22",
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 453,
-      "mojliga_matchningar_registreringar": 64,
-      "mojliga_matchningar_arbetstagare": 409
+      "mojliga_matchningar_registreringar": 63,
+      "mojliga_matchningar_arbetstagare": 407
     },
     {
       "datum": "2026-11-23",
       "kommun": "Boden",
       "registreringar": 264,
       "arbetstagare": 4095,
-      "mojliga_matchningar_registreringar": 230,
-      "mojliga_matchningar_arbetstagare": 3936
+      "mojliga_matchningar_registreringar": 223,
+      "mojliga_matchningar_arbetstagare": 3788
     },
     {
       "datum": "2026-11-23",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 503,
-      "mojliga_matchningar_registreringar": 69,
-      "mojliga_matchningar_arbetstagare": 463
+      "mojliga_matchningar_registreringar": 67,
+      "mojliga_matchningar_arbetstagare": 444
     },
     {
       "datum": "2026-11-24",
       "kommun": "Boden",
       "registreringar": 266,
       "arbetstagare": 4114,
-      "mojliga_matchningar_registreringar": 232,
-      "mojliga_matchningar_arbetstagare": 3955
+      "mojliga_matchningar_registreringar": 225,
+      "mojliga_matchningar_arbetstagare": 3812
     },
     {
       "datum": "2026-11-24",
       "kommun": "Luleå",
       "registreringar": 81,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 71,
-      "mojliga_matchningar_arbetstagare": 483
+      "mojliga_matchningar_registreringar": 69,
+      "mojliga_matchningar_arbetstagare": 464
     },
     {
       "datum": "2026-11-25",
       "kommun": "Boden",
       "registreringar": 267,
       "arbetstagare": 4102,
-      "mojliga_matchningar_registreringar": 233,
-      "mojliga_matchningar_arbetstagare": 3946
+      "mojliga_matchningar_registreringar": 226,
+      "mojliga_matchningar_arbetstagare": 3804
     },
     {
       "datum": "2026-11-25",
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 525,
-      "mojliga_matchningar_registreringar": 71,
-      "mojliga_matchningar_arbetstagare": 483
+      "mojliga_matchningar_registreringar": 69,
+      "mojliga_matchningar_arbetstagare": 464
     },
     {
       "datum": "2026-11-26",
       "kommun": "Boden",
       "registreringar": 268,
       "arbetstagare": 4101,
-      "mojliga_matchningar_registreringar": 235,
-      "mojliga_matchningar_arbetstagare": 3953
+      "mojliga_matchningar_registreringar": 227,
+      "mojliga_matchningar_arbetstagare": 3794
     },
     {
       "datum": "2026-11-26",
       "kommun": "Luleå",
       "registreringar": 81,
       "arbetstagare": 520,
-      "mojliga_matchningar_registreringar": 71,
-      "mojliga_matchningar_arbetstagare": 482
+      "mojliga_matchningar_registreringar": 69,
+      "mojliga_matchningar_arbetstagare": 463
     },
     {
       "datum": "2026-11-27",
       "kommun": "Boden",
       "registreringar": 267,
       "arbetstagare": 4087,
-      "mojliga_matchningar_registreringar": 235,
-      "mojliga_matchningar_arbetstagare": 3942
+      "mojliga_matchningar_registreringar": 227,
+      "mojliga_matchningar_arbetstagare": 3788
     },
     {
       "datum": "2026-11-27",
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 72,
-      "mojliga_matchningar_arbetstagare": 485
+      "mojliga_matchningar_registreringar": 70,
+      "mojliga_matchningar_arbetstagare": 466
     },
     {
       "datum": "2026-11-28",
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4068,
-      "mojliga_matchningar_registreringar": 235,
-      "mojliga_matchningar_arbetstagare": 3942
+      "mojliga_matchningar_registreringar": 227,
+      "mojliga_matchningar_arbetstagare": 3789
     },
     {
       "datum": "2026-11-28",
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 521,
-      "mojliga_matchningar_registreringar": 72,
-      "mojliga_matchningar_arbetstagare": 483
+      "mojliga_matchningar_registreringar": 70,
+      "mojliga_matchningar_arbetstagare": 464
     },
     {
       "datum": "2026-11-29",
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4054,
-      "mojliga_matchningar_registreringar": 235,
-      "mojliga_matchningar_arbetstagare": 3927
+      "mojliga_matchningar_registreringar": 227,
+      "mojliga_matchningar_arbetstagare": 3775
     },
     {
       "datum": "2026-11-29",
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 501,
-      "mojliga_matchningar_registreringar": 70,
-      "mojliga_matchningar_arbetstagare": 463
+      "mojliga_matchningar_registreringar": 68,
+      "mojliga_matchningar_arbetstagare": 444
     },
     {
       "datum": "2026-11-30",
       "kommun": "Boden",
       "registreringar": 266,
       "arbetstagare": 4106,
-      "mojliga_matchningar_registreringar": 237,
-      "mojliga_matchningar_arbetstagare": 3978
+      "mojliga_matchningar_registreringar": 228,
+      "mojliga_matchningar_arbetstagare": 3824
     },
     {
       "datum": "2026-11-30",
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 506,
-      "mojliga_matchningar_registreringar": 73,
-      "mojliga_matchningar_arbetstagare": 472
+      "mojliga_matchningar_registreringar": 71,
+      "mojliga_matchningar_arbetstagare": 453
     },
     {
       "datum": "2026-12-01",
       "kommun": "Boden",
       "registreringar": 258,
       "arbetstagare": 3987,
-      "mojliga_matchningar_registreringar": 238,
-      "mojliga_matchningar_arbetstagare": 3888
+      "mojliga_matchningar_registreringar": 228,
+      "mojliga_matchningar_arbetstagare": 3733
     },
     {
       "datum": "2026-12-01",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 508,
-      "mojliga_matchningar_registreringar": 74,
-      "mojliga_matchningar_arbetstagare": 497
+      "mojliga_matchningar_registreringar": 72,
+      "mojliga_matchningar_arbetstagare": 478
     },
     {
       "datum": "2026-12-02",
       "kommun": "Boden",
       "registreringar": 258,
       "arbetstagare": 3987,
-      "mojliga_matchningar_registreringar": 238,
-      "mojliga_matchningar_arbetstagare": 3888
+      "mojliga_matchningar_registreringar": 228,
+      "mojliga_matchningar_arbetstagare": 3733
     },
     {
       "datum": "2026-12-02",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 508,
-      "mojliga_matchningar_registreringar": 74,
-      "mojliga_matchningar_arbetstagare": 497
+      "mojliga_matchningar_registreringar": 72,
+      "mojliga_matchningar_arbetstagare": 478
     },
     {
       "datum": "2026-12-03",
       "kommun": "Boden",
       "registreringar": 260,
       "arbetstagare": 4014,
-      "mojliga_matchningar_registreringar": 241,
-      "mojliga_matchningar_arbetstagare": 3917
+      "mojliga_matchningar_registreringar": 229,
+      "mojliga_matchningar_arbetstagare": 3749
     },
     {
       "datum": "2026-12-03",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 75,
-      "mojliga_matchningar_arbetstagare": 497
+      "mojliga_matchningar_registreringar": 73,
+      "mojliga_matchningar_arbetstagare": 478
     },
     {
       "datum": "2026-12-04",
       "kommun": "Boden",
       "registreringar": 259,
       "arbetstagare": 3911,
-      "mojliga_matchningar_registreringar": 240,
-      "mojliga_matchningar_arbetstagare": 3814
+      "mojliga_matchningar_registreringar": 229,
+      "mojliga_matchningar_arbetstagare": 3647
     },
     {
       "datum": "2026-12-04",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 508,
-      "mojliga_matchningar_registreringar": 75,
-      "mojliga_matchningar_arbetstagare": 500
+      "mojliga_matchningar_registreringar": 73,
+      "mojliga_matchningar_arbetstagare": 481
     },
     {
       "datum": "2026-12-05",
       "kommun": "Boden",
       "registreringar": 254,
       "arbetstagare": 3906,
-      "mojliga_matchningar_registreringar": 241,
-      "mojliga_matchningar_arbetstagare": 3818
+      "mojliga_matchningar_registreringar": 230,
+      "mojliga_matchningar_arbetstagare": 3652
     },
     {
       "datum": "2026-12-05",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 495,
-      "mojliga_matchningar_registreringar": 75,
-      "mojliga_matchningar_arbetstagare": 493
+      "mojliga_matchningar_registreringar": 73,
+      "mojliga_matchningar_arbetstagare": 474
     },
     {
       "datum": "2026-12-06",
       "kommun": "Boden",
       "registreringar": 253,
       "arbetstagare": 3896,
-      "mojliga_matchningar_registreringar": 240,
-      "mojliga_matchningar_arbetstagare": 3810
+      "mojliga_matchningar_registreringar": 229,
+      "mojliga_matchningar_arbetstagare": 3645
     },
     {
       "datum": "2026-12-06",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 478,
-      "mojliga_matchningar_registreringar": 73,
-      "mojliga_matchningar_arbetstagare": 476
+      "mojliga_matchningar_registreringar": 71,
+      "mojliga_matchningar_arbetstagare": 457
     },
     {
       "datum": "2026-12-07",
       "kommun": "Boden",
       "registreringar": 259,
       "arbetstagare": 3923,
-      "mojliga_matchningar_registreringar": 245,
-      "mojliga_matchningar_arbetstagare": 3835
+      "mojliga_matchningar_registreringar": 232,
+      "mojliga_matchningar_arbetstagare": 3655
     },
     {
       "datum": "2026-12-07",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 506,
-      "mojliga_matchningar_registreringar": 76,
-      "mojliga_matchningar_arbetstagare": 505
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 486
     },
     {
       "datum": "2026-12-08",
       "kommun": "Boden",
       "registreringar": 259,
       "arbetstagare": 3895,
-      "mojliga_matchningar_registreringar": 246,
-      "mojliga_matchningar_arbetstagare": 3809
+      "mojliga_matchningar_registreringar": 233,
+      "mojliga_matchningar_arbetstagare": 3639
     },
     {
       "datum": "2026-12-08",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 77,
-      "mojliga_matchningar_arbetstagare": 522
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 486
     },
     {
       "datum": "2026-12-09",
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 3919,
-      "mojliga_matchningar_registreringar": 249,
-      "mojliga_matchningar_arbetstagare": 3833
+      "mojliga_matchningar_registreringar": 235,
+      "mojliga_matchningar_arbetstagare": 3646
     },
     {
       "datum": "2026-12-09",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 77,
-      "mojliga_matchningar_arbetstagare": 521
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 485
     },
     {
       "datum": "2026-12-10",
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 3884,
-      "mojliga_matchningar_registreringar": 249,
-      "mojliga_matchningar_arbetstagare": 3798
+      "mojliga_matchningar_registreringar": 234,
+      "mojliga_matchningar_arbetstagare": 3594
     },
     {
       "datum": "2026-12-10",
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 521,
-      "mojliga_matchningar_registreringar": 77,
-      "mojliga_matchningar_arbetstagare": 519
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 483
     },
     {
       "datum": "2026-12-11",
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 3897,
-      "mojliga_matchningar_registreringar": 251,
-      "mojliga_matchningar_arbetstagare": 3816
+      "mojliga_matchningar_registreringar": 236,
+      "mojliga_matchningar_arbetstagare": 3614
     },
     {
       "datum": "2026-12-11",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 516,
-      "mojliga_matchningar_registreringar": 76,
-      "mojliga_matchningar_arbetstagare": 515
+      "mojliga_matchningar_registreringar": 73,
+      "mojliga_matchningar_arbetstagare": 479
     },
     {
       "datum": "2026-12-12",
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 3897,
-      "mojliga_matchningar_registreringar": 251,
-      "mojliga_matchningar_arbetstagare": 3816
+      "mojliga_matchningar_registreringar": 236,
+      "mojliga_matchningar_arbetstagare": 3614
     },
     {
       "datum": "2026-12-12",
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 519,
-      "mojliga_matchningar_registreringar": 77,
-      "mojliga_matchningar_arbetstagare": 518
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 482
     },
     {
       "datum": "2026-12-13",
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 3890,
-      "mojliga_matchningar_registreringar": 251,
-      "mojliga_matchningar_arbetstagare": 3811
+      "mojliga_matchningar_registreringar": 236,
+      "mojliga_matchningar_arbetstagare": 3609
     },
     {
       "datum": "2026-12-13",
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 501,
-      "mojliga_matchningar_registreringar": 75,
-      "mojliga_matchningar_arbetstagare": 501
+      "mojliga_matchningar_registreringar": 72,
+      "mojliga_matchningar_arbetstagare": 465
     },
     {
       "datum": "2026-12-14",
       "kommun": "Boden",
       "registreringar": 261,
       "arbetstagare": 3943,
-      "mojliga_matchningar_registreringar": 253,
-      "mojliga_matchningar_arbetstagare": 3872
+      "mojliga_matchningar_registreringar": 237,
+      "mojliga_matchningar_arbetstagare": 3680
     },
     {
       "datum": "2026-12-14",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 517,
-      "mojliga_matchningar_registreringar": 77,
-      "mojliga_matchningar_arbetstagare": 517
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 481
     },
     {
       "datum": "2026-12-15",
       "kommun": "Boden",
       "registreringar": 257,
       "arbetstagare": 3835,
-      "mojliga_matchningar_registreringar": 252,
-      "mojliga_matchningar_arbetstagare": 3822
+      "mojliga_matchningar_registreringar": 236,
+      "mojliga_matchningar_arbetstagare": 3640
     },
     {
       "datum": "2026-12-15",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 512,
-      "mojliga_matchningar_registreringar": 76,
-      "mojliga_matchningar_arbetstagare": 512
+      "mojliga_matchningar_registreringar": 73,
+      "mojliga_matchningar_arbetstagare": 476
     },
     {
       "datum": "2026-12-16",
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3777,
-      "mojliga_matchningar_registreringar": 254,
-      "mojliga_matchningar_arbetstagare": 3773
+      "mojliga_matchningar_registreringar": 238,
+      "mojliga_matchningar_arbetstagare": 3591
     },
     {
       "datum": "2026-12-16",
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 496,
-      "mojliga_matchningar_registreringar": 76,
-      "mojliga_matchningar_arbetstagare": 496
+      "mojliga_matchningar_registreringar": 73,
+      "mojliga_matchningar_arbetstagare": 460
     },
     {
       "datum": "2026-12-17",
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3767,
-      "mojliga_matchningar_registreringar": 255,
-      "mojliga_matchningar_arbetstagare": 3767
+      "mojliga_matchningar_registreringar": 239,
+      "mojliga_matchningar_arbetstagare": 3587
     },
     {
       "datum": "2026-12-17",
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 497,
-      "mojliga_matchningar_registreringar": 77,
-      "mojliga_matchningar_arbetstagare": 497
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 461
+    },
+    {
+      "datum": "2026-12-18",
+      "kommun": "Boden",
+      "registreringar": 255,
+      "arbetstagare": 3758,
+      "mojliga_matchningar_registreringar": 239,
+      "mojliga_matchningar_arbetstagare": 3578
+    },
+    {
+      "datum": "2026-12-18",
+      "kommun": "Luleå",
+      "registreringar": 77,
+      "arbetstagare": 491,
+      "mojliga_matchningar_registreringar": 74,
+      "mojliga_matchningar_arbetstagare": 455
     }
   ]
 }
