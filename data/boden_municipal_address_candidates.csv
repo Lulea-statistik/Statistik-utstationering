@@ -1,15 +1,13 @@
 ﻿Adress;Matchad_adress;Score;Latitud;Longitud;Status
-Bangränd 2 96168 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Bodavägen 1 96140 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Brogatan 32 96164 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Domarvägen 2 96139 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Ekvägen 6 96137 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Flarkenvägen 15 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Jokkmokksvägen 1 96196 Boden;Jokkmokksvägen 1, 961 96 Boden;76.14;65.835343809357;21.612276439195;Entydig adresskandidat – kontrollera geografisk precision och återanvändningsvillkor
-Körvelvägen 14 96147 Boden;Körvelvägen 14, 961 47 Boden;73.2;65.773683359554;21.719269101088;Entydig adresskandidat – kontrollera geografisk precision och återanvändningsvillkor
-Malmgatan 19 96167 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Moråsleden 1 96167 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Råbäcken 1 96193 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Safirvägen 4 96146 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Sjövägen 2A 96137 Boden;;;;;Ingen entydig match (0 API-kandidater)
-Örtvägen 20 96147 Boden;;;;;Ingen entydig match (0 API-kandidater)
+Bangränd 2 96168 Boden;;;;;API-fel: <urlopen error timed out>
+Bodavägen 1 96140 Boden;;;;;API-fel: <urlopen error timed out>
+Brogatan 32 96164 Boden;;;;;API-fel: <urlopen error timed out>
+Domarvägen 2 96139 Boden;;;;;API-fel: <urlopen error timed out>
+Ekvägen 6 96137 Boden;;;;;API-fel: <urlopen error timed out>
+Flarkenvägen 15 Boden;;;;;API-fel: <urlopen error timed out>
+Malmgatan 19 96167 Boden;;;;;API-fel: <urlopen error timed out>
+Moråsleden 1 96167 Boden;;;;;API-fel: <urlopen error timed out>
+Råbäcken 1 96193 Boden;;;;;API-fel: <urlopen error timed out>
+Safirvägen 4 96146 Boden;;;;;API-fel: <urlopen error timed out>
+Sjövägen 2A 96137 Boden;;;;;API-fel: <urlopen error timed out>
+Örtvägen 20 96147 Boden;;;;;API-fel: <urlopen error timed out>
