@@ -1,296 +1,284 @@
 ﻿SnapshotDate;RowKey;Kommun;Registreringar;Arbetstagare;Branschkod;Bransch;Branschstatus;BranschObserveradTid;BranschReferens
-2026-12-20;009e84d82463022ab3fae0c480857d15c3cd1640430b499c57a72d52e2ca3ba9;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;01d07a32a6259aecad1817235a09013b290e6ff6d206fc7397aebc3c5c378043;Boden;1;4;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;01f34d4b875690336de1735e432948e1ddbfbc220f7556837bfa912e182cf978;Boden;1;26;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;04802b84d05e081ed17d1b4586135efa3500298b64a16bc714cbf307139e9fd9;Boden;1;83;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;058f4e8bb7e3c0fb185dc0df30e22acc37c824291be5d1458601be47aea81565;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;0944fcfcfc2e0e22a86d2ab05d7aacb76ad91df1c210d61a2ae369d0a9a2723c;Boden;1;18;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;09637b3e33481f7bc242c75b04909dc2ac7c3b2535a8491e7618f32d89b11c51;Boden;1;276;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;09eaa25557d63974d98edac421a4fb8e708c490084ada8cc45b16f2a52a7afd8;Boden;1;4;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;0e277e7b599a01ca62997f558eab2c2395d1c7c805eac1870ef8a5eabbf71dd7;Boden;1;38;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;0e41928afe53b5d3155e431870047f574dc4bdc2988a7dea6eb7a6ea91ee8812;Boden;1;98;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;0f344beef88ef55c78c7eed19a4249df00c85141807c6b3f3a307aefa7e38525;Boden;1;40;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;0fa5e7c2108b7783b219ca9cb63a6805d0b73a04189f14219322c901ae4483ad;Boden;1;36;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;10226c1e2c1335c2d135d0e6f533481cb5a458eb3b4dc72bb1b378759f5964fb;Boden;1;2;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;10850fb6dd5b26659b3504d34dce8b6c6c50287d6f1f6cf4eb361a3b56c8543a;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;11bac17f3c39e4c6db3247c39e5f44819c05d639c687c2e530171805529be55d;Boden;1;5;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;126c91bb1b6a4115894c388ab55a7ee5be6c6d6a15bb93cebbeb86b252311d0b;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;137712bf0339045e9ab152c5a9e244f0b3fbf87f6e4f08d35d467f4b6d36219c;Boden;1;48;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;14948979ffeb8ab2f8d3c6e48c30d265b9ac99591ab23e9b7df2a229f3c0ec59;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;16c1509be5158d2d56616360cce616b105c1688d6ced143c6db07f7d098d5824;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1737d5e3f22d6872d488a3518bfce0390841312905e2edb90986630eb56921a8;Boden;1;53;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;17f430f7ecede1009df21f8a27b9184043bc41a051dc3ddab743e43ac747c6b9;Boden;1;1;62;Dataprogrammering, datakonsultverksamhet o.d.;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;181b76ec1bbb8581a6726e248a28115c136818a26779363e2e2507c9fcd4da3f;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;193996c16ca2dc01c1848102de4ddfdb1417e3aeb35d17358e62f0bae5bb4cc1;Boden;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;19d083130bf9faccf20ef0328ad1d45209ced27c3246b344f7231d17ab3f6918;Boden;1;21;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;19dad33e324aeebc79eea66c1339dd5d46f990aa3c4b6fca16a2c9f671f0762c;Boden;1;15;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1aecee54d7c98e4c000eacc2aa828e66dec23cfd07e46b83736d616761fe6867;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1b3b215e7afa65571f23febcbba95efc54d6ad72645bc7fbf0b3524edb2e0e1a;Boden;1;2;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1b76ca9e1f0f027f2ac3a9d74c425e28883a992809adc84030963f404974d0e0;Boden;1;7;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1c2666ae352d356dfaf654307cd14e0f7667a6cf01d06b537157b5c0433f9682;Boden;1;6;49;"Landtransport; transport i rörsystem";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1c98bc8d57c3d70b524622e0f3817b145227762e93df57feeddb8114f8492583;Boden;1;1;28;Tillverkning av övriga maskiner;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1cf7c853540d8c54e70e1bd58c34c186624f57fd354d8a3e4da39f8498b18ccc;Boden;1;4;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;1dbba0a96d7fdba00781b1a5f1e772087542197e1df439da362fee83cad01ddd;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;203db8c9a1b88f13dac8bfe046bd88b72ae0b27e38b45803730b3907690ba644;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;222b14090158a93dae8a207e5f21deaa333c4250bc2165811e07e239cbfd907b;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;22da89ab31c8de1010edc761983ef986dcaf164c2097993bec14362993827b36;Boden;1;3;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;249023c6a7bb9c4e437070e009486525589021499dd02f6682c4d8bbd1e85351;Boden;1;17;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;24fd90f3066456798ddce8369f1c126afa263413a57c2f3c543db478f4621234;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2590c178e0af27c05a01b36c01d93fae73609050b7eb4bedbee3135898788a12;Boden;1;42;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;264243c5be59dfea40760a1ebe4995c3a9430dbe57ea92cba4c4f848b24319b0;Boden;1;12;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;26a190585e2c4f214cb02ee0227d1ac4891bb87ece275650f9d6b430bfe8c733;Boden;1;19;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2713f87a3dc1a80a2cdbc4faca5bf7884b2a621b77f0a93d10539fac3c32eec6;Boden;1;20;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2a0f477ea345cca3c0c03bf76f3deb4b74e2f652b443ab42ed64f64ccb45f2e0;Boden;1;22;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2a64a97c75f610da7cb3458ec22c1028c8ec9e3940f48fdb37fbef019994bff3;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2c66dcd5c9dd8b68b9e126bece10704a52112a8b38a0294aefff0764831f003f;Boden;1;5;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2c76bbdf0d5caafb526ffc518d59160656a5f7d4a939a2f2f3f0d4f85f84a36f;Boden;1;9;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2ce094e249dc14c8693a403328ebcb19818bdfeb6befcd3c5f8bfd66d5e4e50b;Boden;1;20;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;2d96259f28057728723457c27d68218d96d7ba274e38808acc0398efb27ffd3d;Boden;1;58;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;34317de7c9067dba08d1ea8449b2a615207159a8b676f308942d7c9794bbcc6f;Boden;1;1;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;349a85f589495c186520f15067c7d5fb11b5edd2a5366aca19ee44e63938e2a0;Boden;1;346;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;353d7b829c549d444b006636cfed4cf2b43b5223d0b8616d8753ba0ededa23f2;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;3569c1e46a2a8f0e8ac9a938f862769288002e1878c877ab038942fd079f1fdd;Boden;1;3;32;Annan tillverkning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;36b106bbd83dbb9a20addf03f2d0dc3db89d958e28b229fe4f067103ebbbeaf4;Boden;1;59;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;36ff676aec20afecca29c1b3f7eb698721e18ea3bca6657b9875409be3a74dea;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;373c2e1ddee6bdbc2fa62b696cdea2bafdb8477c0eb0a23c385b38dc1561afd6;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;3a0c7f1537435368d00bed237bb6729b51b125622a153fb595dc7cfa0eadb3fe;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;3b302c26333e5e4f94ce54919deb476e646087e3c47f4fe1551a12de689959ec;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;3d1bc431045c1d03051b1485c5b97c7effecaf6a9c3592976fffd8008583426f;Boden;1;3;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;3dd275b5b01224e539767df0e0c6cd3ac8323864ff054c60d93df2ecfad00b3c;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;3e81a58fff37d9edfb182369b30a723275697fd34e7c7276a05906dfc6b1041e;Boden;1;6;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;3ffc6e085044924392018cf9ef87a028d8963edb3911644235aca3b4978dd9eb;Boden;1;5;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;4009ab5721208918a7859cf3f0fef7457a25fc6469ecd8ab3caf9737c5c3e75e;Boden;1;13;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;40a22868c7533d56694e9b6e2c46eecfa458c19cedd207975f7a70c093362c86;Boden;1;42;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;42771126a3f1665c360a35a05e0c8837447ae6ffd37f09cc337b3456fdff6201;Boden;1;3;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;446028c8e85ca31ba875dcebd751ed6b5b6c25d6215524a0104f5fb0709ceb96;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;44e6d9d6249f9df8c0713fe43e9116b646eba5bd59b4f130301dd14c420b957a;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;45e17de5205557f1f533c8500a5afd982f87895e0699004bf4e1ab9ffb996142;Boden;1;10;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;471bc8685f826871989120097267aa6f1a83f3001bdb04578453ca5455bbbb7c;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;4a27adfd300265138f18a5a0975ad81d6f9daa49efbfc21ac57b1baf9cc7ae4b;Boden;1;8;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;4a8f49728dc018bfb1025e838a074cd5324092e98d095ae5d9cf3d60d1494fdb;Boden;1;5;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;4af78808483f8d7ad071dceed64d395aaecefdcb9f7a69f977a5e2245ba4b04a;Boden;1;6;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;4c2e3d384f7b1d849033d73b81eb7a1f138b4be46ceeaa99a0cf3f4d1db7caab;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;4e6f82fac0edb0d435ba98e98ee6347b62d82f2f80efd9420fba20db115ec0e7;Boden;1;8;52;Magasinering, varulagring och stödverksamhet avseende transport;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;4ec2d84a666e288912aaf461dd6f533e8cea94e4cba6d54115fa42c2c045b6e7;Boden;1;11;24;Stål- och metallframställning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;50436a46abc0ec1b37895f9d4775cf1ad16aa0deeb2e4e851530693a392b0c44;Boden;1;8;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5103a137a5c2b68e09b60973830d961c38fd86d7a58bfa14bcf5d5bd24f81875;Boden;1;5;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5119a07907a6353728f5cbcb6322d59c0fe796ddc2bc5e29c1add9bc051ca1f3;Boden;1;1;49;"Landtransport; transport i rörsystem";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;513141334fb47d234ef0fdc2514a30394de3cce91b5d001be1792f998a744957;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;51a38f7fd40590438da7271296fb3ed02ec30a24ba948cc6c8d8520513dcf1f9;Boden;1;2;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;51fa021d4e666e2c30955cc44708775a3fd5c7b95262ec96cab89a6a981f4f0c;Boden;1;1;61;Telekommunikation;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5398ac2b3f22fbe2a3c10f1cc1bee8ca8e91a26d4c8b7bf995079ae35bd6aab3;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;53e6a84dbd38f4108f80ff6194a0d3135c517f0f3c38ae4b83d47ddf3d4c8fde;Boden;1;3;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;54751708761398247aed9a4da7215914472e9e009f90d380d47e2547b61e0b50;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;54780f02fa8b1a3368410ab31588020d62d62705e4d453ad551adf4b9129c872;Boden;1;1;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;554debd2b8274a655020564551b7e8e716a306673b8dfe6cf872004e719180d9;Boden;1;4;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5593a888b35503846efd84d4447ef9ee3e8607b0aaf1247de25d2322a0d6e5d9;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;55a9519ffbdd20b47b1594c68bd2b1724b7bb12e819169b1bd996907853f484f;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;56eb06eaef76899ae5c7db8c8d626c80a6fc824316319ae9d589d67d94bc2735;Boden;1;2;49;"Landtransport; transport i rörsystem";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;588f82b26d5480630496f1b30d7cfcb83aea531299d56afcdb8e75613e875db8;Boden;1;2;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5b0b5326e9f07c6637d992425c01a1b8879b91c30313e75e5ee34d3a3278be72;Boden;1;7;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5c48618380b3951b4c8ae88d0b7c4d1526b4ac7961d73b6f15ef412eb832f576;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5c84042c30745bc281dd84cd042bce6ddffd33f56f9009c6f982a67689862a94;Boden;1;3;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5d411052f74b94c44cc241b982a62596c93084bc6ade6736e2a29ebd1ddb1076;Boden;1;3;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5f11173388cd02f969cb51fed2fe69e0e33e87bce46bababf592b27edd942114;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5f98555c73da7d0fca355687cdaa054c25f0b26e66d19b68bb18bff98a3c4ce2;Boden;1;31;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;5f992e98156160bbdb5906862944bd7173fd66edee00a928a0f116a0c02355cc;Boden;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;611dbef89913c32825f2b4d3b9f1384a37db478c0fc1084a12e7b866f4ccadf0;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;612a7b9a4979b0f1392ebed561ac96b234d73a74452c8067fdb5423452107beb;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;61986f026358dfabe4445c947805688e77f5289aa8e9c65b4cf58d50f0a4911f;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;6743cf5434b5f89822a33c1710a77f2e54f9b8f4d201c741ba9a3fd17cdcc596;Boden;1;33;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;6c608856620458e55da4d9c81dfd8cab659ca534df8807103ea2f52567fc6d77;Boden;1;5;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;6d9dd0d85d489304a4f33726a77970ebad67543a4defbc328d8b5f986aecd5d4;Boden;1;164;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;6f011b32f2ea0d4b8148938a69a4de81cbd4d33bfccb34d28c35549b4eb9c229;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;6f7caefea6ce57f168b080628a469163d021b9d0e4b9f5def08eb043856ec6cd;Boden;1;59;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;6fb983083bf6d524993340064731e682743d0a94af58d3c692e7827818f716cd;Boden;1;8;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;6fd8c026f4a3478318c7afe11dda8e722bb0331c23e711a71cb95a51a0866773;Boden;1;2;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;70d28b4c03ea36c2c593b18f5aa203549220cc924d27b6e795e9277df46f2677;Boden;1;1;49;"Landtransport; transport i rörsystem";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;719910dd9fd6b9fed90fe34b31f43b29763bf4fc35d4e17a3c23a22132646717;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;72280a5267f71a330484217c5f271e965ce76578c915c1fd2e9f253924ad08a4;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;737545a5c7a3d0b7ec80becbf6b2216abb17d4d24aa78d70453d8d7502c3b8e5;Boden;1;30;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;74dba4156d506f630e210b741eae8c07ea283f05d26c84ef29a37b9321229b8f;Boden;1;17;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;76317a5f76fe8c79303bb6b9a4f0c4af41f4b14b5d39eba8959d6b7ec6ec065d;Boden;1;4;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;765d74010840e5e1e73e9f992b7fe80dd9b8b627adf5577ead9b355f5c5c8c2e;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;76d3b56f3aa72f8901d8e66081d58f9d9528a0e82e2eb71b01ec1914ef377320;Boden;1;5;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;76e4606bb457d300f14c0ea771ef68fd179c0c9e4fdea9003d79e7c30bd37c2b;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;7736e4edc1dc6c6d1b92d9449e412bf175efbfa88bf0513319bcc77d6608e449;Boden;1;8;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;79a13acabef48c456067246172f1eb8b8bec6da98c14f8a46f9f343002864f4c;Boden;1;18;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;79b7621ae24184f3ba2a84835497db1eb4a5a5a56251de03e319897cab636305;Boden;1;10;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;7c6a68195eb35394f349bf371d4be9a36517d24ec4aab83bf85c50fabc5ce859;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;7d9cf6f30bef1d4a6ddfd8714e7c59d45a699b47ffa54fb6f04e87c4b27751b4;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;7e31d829e070a7820a84c152bb9ba6c442396ed6707f20088d200cccaf403619;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;7ecfab999db1bfa6e8a555c761fa2624c59b6902670a84d807651a0f4fe481c2;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;8128b727e0ac882cd7334463a221c2d385d71763eba4481f4ab06c567fe97981;Boden;1;17;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;8571d8131123101217f4791bd3e42897dfc9d02754888bbbffa5c685ff4aa8fe;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;88b64451ffeeab002f88c0052b4c7e80edc8304075d4e914c4fc72e7dbe21066;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;88c80655dcc9cdd2a52c6395d06f7802424c98245c83469651a96b5464ed00ed;Boden;1;223;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;8cf51508c7adf04fe5bbe20dfce3f83c37d630a3e528a22d5a8c367240276753;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;8d87ceb150607ed227b47458cb6276c34dc3a4974548dc1a8e4d33f961d9cf58;Boden;1;1;24;Stål- och metallframställning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;8dac9e38246ae320b74107beebfb00f24ef686fa28903c635c4d1cb248c354f0;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;8de7dce936b799e39375d1704acd8ebe6ea061a658698552a7243e09733d9f9b;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;8df5aeeefd5f2a2607a44488a998925ace512d2db5a2e99ac0355474d503fc1a;Boden;1;12;15;Tillverkning av läder- och skinnvaror och liknande varor av andra material;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;91a6ec2ead1ada366b44a18101513c426ee4bf6a1760b9fba4eb96ccdc17df82;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;93d1d070f0b5a6ec1080a4506e648555e7df71e9d2ec7b52ef8f90dbd5f56bd4;Boden;1;15;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;9416f050a12925bed427e1deec25dde87e29f77bd20b05694cc654ab2af8d835;Boden;1;35;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;9776a6e84da374b20e3ffe665864d09cde16932ea99e9e2cfbd6ff75d89d1ed9;Boden;1;8;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;9c9b64cdd9f895d51d704c981ac750a6a33534be12258dcb9004db7016205119;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a04f0c02f0bb02d68e9bad540fcd7afcb1d01ee032e935fe5b4df8027c0136ed;Boden;1;7;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a25a9e738af530b17caf91c9efd7c3f68586843c54db70d9a80cef2b14b7ab5d;Boden;1;2;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a412fc1f4f30c865a273b918744f5e1fd12e921d12293a3e96b4ffcfd30d900e;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a4260005f02e05e4e6422e9a1cdab0a6af45b5c249776d732774414626c871c2;Boden;1;4;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a4881a6b6ec95719b713681e674a7330d1c144890772abdaec23e81ab2c2ffc3;Boden;1;11;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a5474082e44f60dcfa539960d95b0a4b8ed0045a3023c5819bd5a57413e3cbfa;Boden;1;3;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a556b3be3368082e788893c85836f9f79a9264e43c8d3feec8dfe9df8e4c6363;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a6dd10233685ebb08ff1fc9c87596a396b95a27d64ec470c5ef77e2244f6cdbf;Boden;1;5;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a76f0e61c98839162ef2e196c25334e1aa7016dad344453de6a2787757b3ec02;Boden;1;13;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a7f769e3deae502f9bdba0965a03cd28ef320b13c16570b88a14fbd41bea9e7c;Boden;1;4;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a98746b6ce3b80511af020fda9f0d64ae263835afc61f64d9eb27664653bc3d9;Boden;1;1;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;a9a3e0e173127d7b9994c80d9f57a494567873f00055bad441f2ef646fea02ad;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;aabadc0bd7365758dbe030b1948e236ea2a011c5c20968021022b130e58882fb;Boden;1;4;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ab7689782b4fe7d42a4330899df6971a6b645b0a1f78228ba53fa048a1567db8;Boden;1;37;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;abf64939f0562278f2b138fac2f8aa447b9b593cde61698f0d5326b1a2601543;Boden;1;3;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ac899e4597c58a4476bda10347641300836375bb5af36200d093bcb728ce3db2;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;acb7e72f468594a626d142f2d3d23cea408a13160abe12f481e2a128baf2c482;Boden;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;b01193e929797413e6fbd19259951bfb1ce18717bae1fef76dbd2f79cb3a576e;Boden;1;27;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;b1e45b17454b30f645fe3c0e92794ef12c2efe27d85b3d5c683e8a1df553ad71;Boden;1;65;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;b1f1a285451c0b97a0b16c29f52c355e31d5e22f709dfe314cd7458666ad43f1;Boden;1;2;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;b2056f355f6537baca848653672aa8fd4cf0eb3d162365f59fdbba53557918eb;Boden;1;20;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;b2f9db609807b117b1a7b6ff68077f1e2ecc4a41719a297da076c391a5aa2ab8;Boden;1;17;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;b62778f0fbff956183525464131df4f6f4e7432af88c9fdea3c923aebdbd1b02;Boden;1;5;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;b84a40d303ba52bba05d5471df1b653f51eaf2e0b3fff934a323f289e8bbb05d;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;bbea8c34c7e5299b26a0d0d93983a547c74bca7346ce92bf3318b2420648a373;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;bdfac0213e4f0839c94168c4ab43631569b753bc904abf3c67f1063a284ef0d3;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;be297136fc6c888b8284ff5e3460bd5611566eaf541167d4a84197e04ae52fc8;Boden;1;15;28;Tillverkning av övriga maskiner;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c07c1a64daf9c92dfb911d8f7db392b63f919440384d7818892533ad111ffd01;Boden;1;2;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c18215b9fe977aaad54e04d2fc52aa58ca9bbcd56ffa8015c70b68b685e12544;Boden;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c235b7f0fd97da6d1e86808481299bfd9f181536d17913cb36c4113bb2fed9d4;Boden;1;8;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c3d0eec6f322c4e50c155bb1ddc767a065c467a0587825be32247e3c295452a2;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c562357b47e707a030093a28d5c87b5db95aed726081b9482ec6f01e45b26a6d;Boden;1;11;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c7470b26c56d4c39ef146d1ca04c6eac75d170495c54b67736ffd05abbd4fbc0;Boden;1;4;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c756e8be665c578286d069838f7c5a72e85ea0115487ae8771e151d7ed930ab7;Boden;1;62;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c75abefff487a1d8184c021dc43ec005619fb778df5e1bc91207db37e95694d7;Boden;1;1;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c765dc498a462ecbd8970cc3583767082fbf3003934aaf52f20af4b0be2eada7;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c7929cc7ca2c0adff704342056b76ad568ac4e263389ddf0772d99c42e5cb411;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c7d2a5622b5676ed9af391ae9a4f1641e8f5d696146444660a903db916d158ff;Boden;1;5;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c7ee6c81cfeb23be0f3d544648c81e05fb15275f7f720865e11b51881ae72c06;Boden;1;5;77;Uthyrning och leasing;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c81b3efdc06da63caea6c95f3e9adbd5dfa5aa4bab235f628b4eb4d67ec6cf85;Boden;1;7;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c84400829b7f31c235b88c168f73e5fb858f9f15fdb37401a371d42e8363aea8;Boden;1;8;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c9910ca216f5aa0ef946a57466693cc7068f38e77d3f795301a835a37aff989b;Boden;1;9;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;c99d1ceb83147b40bbe3899dcd59b5446c5957189b67ad9b10baee00438c251a;Boden;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;caaabac752850e7151c27da25e13142bfdd7536e5b52a9b56a3fe16dacf00d35;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;cda7d40972a3a228bf769be576eef1e3e1ef1b715e9478a2973d82f973b9ce01;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;cf31fa1ea492a3f3d8a0ab9c0c60c28ce2119aac8556d954b4c86b83dca62e52;Boden;1;5;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;d027b0d34fe42d44371a5aa5c79ae6d3567f2d53e3cbb278ed740b114aa2175e;Boden;1;22;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;d08df4d0e5b13437c7a6b8ca0813209b13e63f4d1514a818828791e3e6cfd735;Boden;1;3;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;d132bec7b8509f877a95ddcc97ebd0cc07d2033708303589b6ef57e1ad873655;Boden;1;1;61;Telekommunikation;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;d1a05d982737dc4c7554431cb6bf578f7d294512214e279d674ac624a3e02303;Boden;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;d44f210b40c633ec106377c5998944a0f4c94ba31df1f9c3441bbec7a34d4038;Boden;1;44;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;d8460c9bf45c458c97ecb7290b5537e56f74eabbee36a424e4db56cf74ca73d3;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;d8814b4be3496fbad09fd1b3a520894ed90b82368a71124d1fa94882b224f47b;Boden;1;6;61;Telekommunikation;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;db4c94259d3ae6fb7ff858f1f8b1fdfb381831910565faf3123ccca42eb2cd42;Boden;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;de3d3cf7979f99c99380fcb90a562f2d43c299afd0702051f7bd6350d66cd9dc;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e0fc84fd0fb069ac60e445cb17b8a2f674a70eb3559104ce8a049477e18958cd;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e136715d3ee86532c8ad865db7f9b983cf7647e6a60169bdb237e8b9dcd32339;Boden;1;1;63;Datainfrastruktur, databehandling, hosting och annan informationsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e1adb0c4ea89ae5ba9a6796f9b6dc80a582c197299b566b2bd227dec17f00773;Boden;1;24;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e1ee557544275dc71ebdd6174fe06905f5f2053f25d06ba4707649d618190abb;Boden;1;4;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e2006a52f08860df82b7a67cdf03e6d7306294244585e7fa2ee21dc6ca96813a;Boden;1;35;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e2632eecd924f8f18ae368f310c72c0ea2b6e0a0bc1d1638265bb4e201d0d10e;Boden;1;3;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e2715aa3a2167f3c0371b909fffd90e43fe27665dac1c0213c641c60526004c7;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e369553eb08222b9833529b08f59f5d919db729f45a61fd282737e8ea528fac9;Boden;1;17;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e380e0f942ed41731284e6ca7b0bc4577675ecb8778c20564bfb80200ceda0e6;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e57741ffc0a8a6e5429f92f95d376eba921a729c3200eebe7c9fc1858a569c2b;Boden;1;16;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e615c899ee307a167792796f1a0ec3e2f6272fdfef635d8d8953b21196665ea7;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e641c1e2acfee0d79dc94c09d105af0b34dd6c352b7e8d3f4c635113d944a5ac;Boden;1;4;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e6f6926ec28d5eb3fcf4e5acbf614b43ac29953c409a89c138ad19c92677a307;Boden;1;12;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e77a67ebe0c7beb62aaf7ee9378f04f4a8bedb8473c857a13865b67d180d8948;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e7915d36867c9689efe28c0025a046e556338070f128177ddd7657de6ab58147;Boden;1;5;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;e7cb74bf36f7e3c276725191e891abeaa27a892831a27fe94552e1213a9e9caf;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ea003407d6a8c0e9e0897e49ceac75475ef59b0748d29b272c55f5f2759b49f2;Boden;1;6;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;eab70bf65a736d99a61e2faef3a9822ca8b75aa04c95e31f612e7129e76f1d3d;Boden;1;5;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;eb9b0d2db0fb702708dfaa23f3a21178a385dc4859a9a7b255a11d8ebcde074c;Boden;1;3;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ec05e01ebf3cc6da04033935e3d7da6f77c2b5a222459fe9d4e112e958e9f527;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ec62ec9982b91e858eeb5c0b3ce072f90b3ffb491b1043d267c413de4234052f;Boden;1;19;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ec701a3a6dc1a01108de500f152452b7c336a9895517932c5ab5e1303ae9b251;Boden;1;27;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ece5d4983c41dc1306f06b4a5078122d26dae932ca06c762fd0add0aee75d14c;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ed807df767fe4904ea0e20f1b5192339adc7db98408710a6c0cc08bf7ad2b739;Boden;1;6;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;ef06602956588bbd51412c81a6ac385a16a807383f7295094719d4c16b98d1ee;Boden;1;14;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f13398eca4d33eb577ec7303a05713d1ef57522ea5d0aed7d1bc2126201c6f84;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f161eff94b5ec8f759a82805763ab3f75818344479416c72c941357010ef374e;Boden;1;12;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f1ca222ab543b6ca3fb88b27063bdafc494cfe98127acc178ee18b5163472f08;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f2aa2c55e5f986acccd92e9381389556737ea66f31cb97afde5817fa2b6b8d15;Boden;1;110;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f4ae9ae15bb217f4d074d90f819aabfe14d1c52318e45f2384edd602efaad7ab;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f52d03e7aa7fab67d90ab66af82058cd357273d38ebdfbc55700813ac2728ddb;Boden;1;49;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f7d2229be97f5d374a2e6f87eba42d1e05744eb7136041d980cd56649f930770;Boden;1;130;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f89393ba28189604e97f3302fa6837469b448545110a6f8a1ed92ba6ded6d6ad;Boden;1;20;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f8c9383cc6b84a550e62833f2bba03b79b144ff5f7072a6a42d361b5b9bbbd36;Boden;1;6;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f9d11a5f129a3d9760932d834e6f3fd53738d83d12bb53bccde21fdf678e52cc;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;f9e581a260f11e027cab9e1629f2d7afe0ac6403e39881ea619bafc3d2a39268;Boden;1;26;42;Anläggningsarbeten;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;fb5e9d3b4b27ce0034e4e7e5df00fde92b554f095d4327627d7d4217d9311d89;Boden;1;1;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;fbdaef4710e5a4f8b346360ecdefef128616f7dda10e1130031d30cd265cface;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;fcee3320427059b6f0dbb26af6b901df139cfd3c9242a5c5802a726ac7d233c7;Boden;1;32;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;fd37753a4a78bc27c38f1d409a811e597f9b3b3999ea7edd7e29f72f9942e96b;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:52:34.919766+01:00;slutbaslinje
-2026-12-20;0014621715021dcc9b2ef5754fe1ddccc784e7014a2da36bb671bfd5bbfbf212;Luleå;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;01a8c622206ceae8d5ac8275367e3cbf4d5d313bc0a94e537ddb0851c03f7a53;Luleå;1;47;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;0d1960c978173c93f26fc07d77d25fa2be1019d8d9def1ef729215ed5447c443;Luleå;1;3;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;12c0aaebbb4aaac600019559d5fd66bfff3a8390cde9bd8fe9c7c532406426b7;Luleå;1;11;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;13319e0443e5ba38c3b722582ed5e182038e6af45bc9cf5c4e8e0fcb67311183;Luleå;1;4;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;14ffef5ecd5ddead35c4b69febdd409a80799a7079b4773e89599509ab747dd4;Luleå;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;1508973644460d1177fb12dd432325a727cb7d0c4b24bde29f990d9ea76a085b;Luleå;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;16210a12c6984bbc65add0c9829ac79b2105ecbaad2c8283d9416c5fb1e518b9;Luleå;1;17;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;198ea55bf108392554021564d5c12262874f0924f62d105d35585b3c9f313c1f;Luleå;1;44;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;1ca83b8c0973ffc9ccdecf7ea91c7b3abb17482dd04f1d3c778ba78c5570c2dd;Luleå;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;2305bc4beb388b38973780f90d4455c6754bc8132741574278f4935d9294aa3e;Luleå;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;231490bf152caeaba1830b339968ae32f4922a5d510be03cf794486ad5bd49a8;Luleå;1;9;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;27ad2f5ae7b945ec2837dadc588173ead6b385109ca75cc6bc3fdf9825654e12;Luleå;1;5;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;2d2af6e9e2d11753eb2adc11545d0a4f971869802d4f97a6529d6b26ddb70859;Luleå;1;1;62;Dataprogrammering, datakonsultverksamhet o.d.;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;2e8b355ce32627c0ec672d8da95ee64c68bb29d6e6959157d70311714edd7ce1;Luleå;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;2ef089c0291f6e081d2a7c0ef03898ceac4eb928b79aeadaa78f55215e6687be;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;30f050063c613e75b80822f1ea4177d3924775e7e5887464dc1a85a77510af2a;Luleå;1;15;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;33319a9297a8b46a3e123fa619e7c1997ee0e8accd679b2ecf098bc8f328bbcd;Luleå;1;2;28;Tillverkning av övriga maskiner;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;344ef88cf33d61607171678511ee5b57b0848e6795590ca00958746b7bfed54b;Luleå;1;6;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;39d4ce13744d994f6aef40c977126a1ff4c8ac72b84b2cc15cfafae044a1c15d;Luleå;1;12;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;44301c2620cee612f9b72d4dfa40bd538787c84424b1fb652a5685bb0a7af9eb;Luleå;1;9;28;Tillverkning av övriga maskiner;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;454f1f29c25e4786b2d7a794fab428a0591db049dc7188a6f3c26a95602a1806;Luleå;1;8;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;459925cb6ce50bda048db4398d35ac569ba4ebd066f3ef63c130133f41b9ea28;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;48435f9e4e43dddb188331072c4cf9e39f590ab90ad0a055107b6b28292e1a50;Luleå;1;5;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;4d1d34ddcb8f683720955d8836fd5809e52132806aa899eea5ae26a0b957349c;Luleå;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;4e7a805de0b5aa2102e3f3186ecd84913e2693d74a0ae3232ee269a4fea7c423;Luleå;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;5ea55d206216cf7fe5b11c52b7d02b308e1fbe6453fc7a7ca8a651b46dd3ff5f;Luleå;1;1;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;6008195a784fb49c7bfeeac9c855d91e1094c85f279cfc9562daf23528839421;Luleå;1;29;24;Stål- och metallframställning;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;61231b44ebb1fb9a2935bffd431fff5fbbd523c606d7e85b32e63c49baf13e87;Luleå;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;64597381974003b8377fb797a9e342550dc97a20ee9824725b44b05559fff7ce;Luleå;1;3;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;68b1121659b2e95a7f7845a4f1037c462cc7ce7eae41c745dddd0ff0af20f75e;Luleå;1;1;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;6bf70c61ea852d0976cb2bdb1404bef7ba6f21b52dd89448384b0037f4e1a8ad;Luleå;1;20;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;74a5c4b83273cfcf28cd7e7488ab94b186763960321c1650e5cf05f089247f42;Luleå;1;21;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;83c1aaea6166fdec832deba71abf4cafd6974c8530a1d90b4d9b571ff144585a;Luleå;1;5;09;Stödverksamhet avseende utvinning;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;88972ffbd5f1e0eb72c9827abb532f7dd4a802ed8f5357859c12e29854c444de;Luleå;1;3;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;8990bcf1bc40e03269f834390f1251d916ab14ae0367dc5af0badff9d1dff2c3;Luleå;1;2;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;89bd3d7f29a3491b3210bd0856c727e9053295a42bb662c2a62f8e33fe7628e0;Luleå;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;89d8865d4504a53f06e56786ea9256dd0a2e882f68eb433b2b91cf8bfa71aab8;Luleå;1;2;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;89e2e6d097d44a06a49221c4b860121c60bff468c9cec73749fba89ff3211bc2;Luleå;1;9;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;8a7ad27a894c8c778a44a90ae473ba9c0c237a0cdfa38e4c34a76e0139e53959;Luleå;1;3;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;8ba7601965f9b8922ea19f6e956baf415672b4b78a7a55f5178d469bd4fbb328;Luleå;1;2;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;8d2f3d3b4e0266f5c54ce4c6c542502a5e93841d6e2ccf89d033c5b6eca724ce;Luleå;1;1;62;Dataprogrammering, datakonsultverksamhet o.d.;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;8de467ff35dba4f79731cf7f24f124c6b28ae6a61d72b6e267d851ff3301e80f;Luleå;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;8df097c3c236714de5e75bc09ba4c29006e823f479d155fad35a655a5d39ddfc;Luleå;1;2;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;91998fc26e87cf5940b1ac15f5a1861f15a3d5581e01e12ec4e3d7d529775b4e;Luleå;1;5;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;927b586338f820f828f374ca15a007b638953ee723b3194d96a6fd972e60329c;Luleå;1;2;96;Konsumenttjänster;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;9fc140e4fc947a573452c4cd4cd230e67ca76ff6f0328bbbf96147dd40a851f2;Luleå;1;4;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;a0fa3d9bd13f8bd54381a554b423f4f3288be794e928f1e1ff4709bd7001f413;Luleå;1;2;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;a5d16981dd75cf8aeed28da031365de0683f1e58a727c204310d9b62f3857f7b;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;a6e5f63ff05a3b86d7171e7472e79e0b1b5fe4634eb955c2783eb27dbba49121;Luleå;1;4;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;ad220fada358b6ff936033d415c380c275a47f13177a812096888f0db67141d9;Luleå;1;1;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;b48379547fb6c8e471eb97eebbca40704ff4ac9cd7a16378c3382112c79debc2;Luleå;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;b8049d016beee377095a69090cca0c095c070f118b7d5c83313e5e9290acb839;Luleå;1;7;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;c5af67f5cafdae3eabda7eb0540904a02846e1c0bcb7f6ebea5476bfeee61590;Luleå;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;c6f59dd08c0c4e5c15e849eb75fe4bbc5aac78e399f534e6b07ab0fa8acf07af;Luleå;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;c877de52330b8dc55af3535e7441bcd25f98bbe879c17fb56a4db6b11d2a5218;Luleå;1;1;24;Stål- och metallframställning;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;cbdc2bfd2c8622625860fcb84ef11a9eb13ec64453ce301c7d536db0d39741e7;Luleå;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;da7ccc6828d54500ba118bd494b2b7bc85886ab06a0ee08a823fc190575461ff;Luleå;1;2;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;dc072ab1ae44bae8ce727d36306c707c0e582ddd072fa468f4afc165ada68773;Luleå;1;2;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;dfbafc1afa1806b0881bf07cfc7167305e543ba119d490e77308ca9cef1a5201;Luleå;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;f2c248d9160448ceee717a6d3243e3b3fb1a5ae39195c1f1235ae2f7a4e744ab;Luleå;1;2;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;f49eaff568e183ad602fc9455ec9c4f35397268a4a244d69438d1d4bc453d427;Luleå;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;f5ffb407eceb8ad9ee1bc2fb96a694acbb1da377d7fbfcfe9028385d9a00e385;Luleå;1;12;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;fd60ce83dc6943b6f409dcbb1d985fcca7819c6254c6db5a6b9fc115fa5daabc;Luleå;1;1;42;Anläggningsarbeten;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
-2026-12-20;ff319996b01b4057a0c9d8d2fd081a32748d2b985fda0a22313256b63afc8fe4;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-20T11:48:57.723332+01:00;slutbaslinje
+2026-12-21;009e84d82463022ab3fae0c480857d15c3cd1640430b499c57a72d52e2ca3ba9;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;01d07a32a6259aecad1817235a09013b290e6ff6d206fc7397aebc3c5c378043;Boden;1;4;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;01f34d4b875690336de1735e432948e1ddbfbc220f7556837bfa912e182cf978;Boden;1;26;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;04802b84d05e081ed17d1b4586135efa3500298b64a16bc714cbf307139e9fd9;Boden;1;52;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;058f4e8bb7e3c0fb185dc0df30e22acc37c824291be5d1458601be47aea81565;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;0944fcfcfc2e0e22a86d2ab05d7aacb76ad91df1c210d61a2ae369d0a9a2723c;Boden;1;18;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;09637b3e33481f7bc242c75b04909dc2ac7c3b2535a8491e7618f32d89b11c51;Boden;1;276;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;09eaa25557d63974d98edac421a4fb8e708c490084ada8cc45b16f2a52a7afd8;Boden;1;4;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;0e277e7b599a01ca62997f558eab2c2395d1c7c805eac1870ef8a5eabbf71dd7;Boden;1;38;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;0e41928afe53b5d3155e431870047f574dc4bdc2988a7dea6eb7a6ea91ee8812;Boden;1;98;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;0f344beef88ef55c78c7eed19a4249df00c85141807c6b3f3a307aefa7e38525;Boden;1;40;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;0fa5e7c2108b7783b219ca9cb63a6805d0b73a04189f14219322c901ae4483ad;Boden;1;36;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;10226c1e2c1335c2d135d0e6f533481cb5a458eb3b4dc72bb1b378759f5964fb;Boden;1;2;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;10850fb6dd5b26659b3504d34dce8b6c6c50287d6f1f6cf4eb361a3b56c8543a;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;11bac17f3c39e4c6db3247c39e5f44819c05d639c687c2e530171805529be55d;Boden;1;5;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;126c91bb1b6a4115894c388ab55a7ee5be6c6d6a15bb93cebbeb86b252311d0b;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;14948979ffeb8ab2f8d3c6e48c30d265b9ac99591ab23e9b7df2a229f3c0ec59;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;16c1509be5158d2d56616360cce616b105c1688d6ced143c6db07f7d098d5824;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1737d5e3f22d6872d488a3518bfce0390841312905e2edb90986630eb56921a8;Boden;1;49;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;17f430f7ecede1009df21f8a27b9184043bc41a051dc3ddab743e43ac747c6b9;Boden;1;1;62;Dataprogrammering, datakonsultverksamhet o.d.;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;181b76ec1bbb8581a6726e248a28115c136818a26779363e2e2507c9fcd4da3f;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;193996c16ca2dc01c1848102de4ddfdb1417e3aeb35d17358e62f0bae5bb4cc1;Boden;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;19d083130bf9faccf20ef0328ad1d45209ced27c3246b344f7231d17ab3f6918;Boden;1;21;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;19dad33e324aeebc79eea66c1339dd5d46f990aa3c4b6fca16a2c9f671f0762c;Boden;1;15;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1aecee54d7c98e4c000eacc2aa828e66dec23cfd07e46b83736d616761fe6867;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1b3b215e7afa65571f23febcbba95efc54d6ad72645bc7fbf0b3524edb2e0e1a;Boden;1;2;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1b76ca9e1f0f027f2ac3a9d74c425e28883a992809adc84030963f404974d0e0;Boden;1;7;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1c2666ae352d356dfaf654307cd14e0f7667a6cf01d06b537157b5c0433f9682;Boden;1;6;49;"Landtransport; transport i rörsystem";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1c98bc8d57c3d70b524622e0f3817b145227762e93df57feeddb8114f8492583;Boden;1;1;28;Tillverkning av övriga maskiner;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1cf7c853540d8c54e70e1bd58c34c186624f57fd354d8a3e4da39f8498b18ccc;Boden;1;4;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;1dbba0a96d7fdba00781b1a5f1e772087542197e1df439da362fee83cad01ddd;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;203db8c9a1b88f13dac8bfe046bd88b72ae0b27e38b45803730b3907690ba644;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;222b14090158a93dae8a207e5f21deaa333c4250bc2165811e07e239cbfd907b;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;22da89ab31c8de1010edc761983ef986dcaf164c2097993bec14362993827b36;Boden;1;3;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;249023c6a7bb9c4e437070e009486525589021499dd02f6682c4d8bbd1e85351;Boden;1;17;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;24fd90f3066456798ddce8369f1c126afa263413a57c2f3c543db478f4621234;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2590c178e0af27c05a01b36c01d93fae73609050b7eb4bedbee3135898788a12;Boden;1;42;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;264243c5be59dfea40760a1ebe4995c3a9430dbe57ea92cba4c4f848b24319b0;Boden;1;12;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;26a190585e2c4f214cb02ee0227d1ac4891bb87ece275650f9d6b430bfe8c733;Boden;1;19;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2713f87a3dc1a80a2cdbc4faca5bf7884b2a621b77f0a93d10539fac3c32eec6;Boden;1;20;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2a0f477ea345cca3c0c03bf76f3deb4b74e2f652b443ab42ed64f64ccb45f2e0;Boden;1;22;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2a64a97c75f610da7cb3458ec22c1028c8ec9e3940f48fdb37fbef019994bff3;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2c66dcd5c9dd8b68b9e126bece10704a52112a8b38a0294aefff0764831f003f;Boden;1;5;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2c76bbdf0d5caafb526ffc518d59160656a5f7d4a939a2f2f3f0d4f85f84a36f;Boden;1;9;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2ce094e249dc14c8693a403328ebcb19818bdfeb6befcd3c5f8bfd66d5e4e50b;Boden;1;20;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;2d96259f28057728723457c27d68218d96d7ba274e38808acc0398efb27ffd3d;Boden;1;38;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;349a85f589495c186520f15067c7d5fb11b5edd2a5366aca19ee44e63938e2a0;Boden;1;346;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;353d7b829c549d444b006636cfed4cf2b43b5223d0b8616d8753ba0ededa23f2;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;3569c1e46a2a8f0e8ac9a938f862769288002e1878c877ab038942fd079f1fdd;Boden;1;3;32;Annan tillverkning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;36b106bbd83dbb9a20addf03f2d0dc3db89d958e28b229fe4f067103ebbbeaf4;Boden;1;59;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;36ff676aec20afecca29c1b3f7eb698721e18ea3bca6657b9875409be3a74dea;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;373c2e1ddee6bdbc2fa62b696cdea2bafdb8477c0eb0a23c385b38dc1561afd6;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;3a0c7f1537435368d00bed237bb6729b51b125622a153fb595dc7cfa0eadb3fe;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;3b302c26333e5e4f94ce54919deb476e646087e3c47f4fe1551a12de689959ec;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;3d1bc431045c1d03051b1485c5b97c7effecaf6a9c3592976fffd8008583426f;Boden;1;3;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;3dd275b5b01224e539767df0e0c6cd3ac8323864ff054c60d93df2ecfad00b3c;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;3e81a58fff37d9edfb182369b30a723275697fd34e7c7276a05906dfc6b1041e;Boden;1;6;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;3ffc6e085044924392018cf9ef87a028d8963edb3911644235aca3b4978dd9eb;Boden;1;5;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;4009ab5721208918a7859cf3f0fef7457a25fc6469ecd8ab3caf9737c5c3e75e;Boden;1;13;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;40a22868c7533d56694e9b6e2c46eecfa458c19cedd207975f7a70c093362c86;Boden;1;22;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;42771126a3f1665c360a35a05e0c8837447ae6ffd37f09cc337b3456fdff6201;Boden;1;2;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;446028c8e85ca31ba875dcebd751ed6b5b6c25d6215524a0104f5fb0709ceb96;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;44e6d9d6249f9df8c0713fe43e9116b646eba5bd59b4f130301dd14c420b957a;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;45e17de5205557f1f533c8500a5afd982f87895e0699004bf4e1ab9ffb996142;Boden;1;10;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;471bc8685f826871989120097267aa6f1a83f3001bdb04578453ca5455bbbb7c;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;4a27adfd300265138f18a5a0975ad81d6f9daa49efbfc21ac57b1baf9cc7ae4b;Boden;1;8;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;4a8f49728dc018bfb1025e838a074cd5324092e98d095ae5d9cf3d60d1494fdb;Boden;1;5;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;4af78808483f8d7ad071dceed64d395aaecefdcb9f7a69f977a5e2245ba4b04a;Boden;1;6;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;4c2e3d384f7b1d849033d73b81eb7a1f138b4be46ceeaa99a0cf3f4d1db7caab;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;4e6f82fac0edb0d435ba98e98ee6347b62d82f2f80efd9420fba20db115ec0e7;Boden;1;8;52;Magasinering, varulagring och stödverksamhet avseende transport;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;4ec2d84a666e288912aaf461dd6f533e8cea94e4cba6d54115fa42c2c045b6e7;Boden;1;11;24;Stål- och metallframställning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;50436a46abc0ec1b37895f9d4775cf1ad16aa0deeb2e4e851530693a392b0c44;Boden;1;8;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5103a137a5c2b68e09b60973830d961c38fd86d7a58bfa14bcf5d5bd24f81875;Boden;1;5;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5119a07907a6353728f5cbcb6322d59c0fe796ddc2bc5e29c1add9bc051ca1f3;Boden;1;1;49;"Landtransport; transport i rörsystem";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;513141334fb47d234ef0fdc2514a30394de3cce91b5d001be1792f998a744957;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;51a38f7fd40590438da7271296fb3ed02ec30a24ba948cc6c8d8520513dcf1f9;Boden;1;2;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;51fa021d4e666e2c30955cc44708775a3fd5c7b95262ec96cab89a6a981f4f0c;Boden;1;1;61;Telekommunikation;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5398ac2b3f22fbe2a3c10f1cc1bee8ca8e91a26d4c8b7bf995079ae35bd6aab3;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;53e6a84dbd38f4108f80ff6194a0d3135c517f0f3c38ae4b83d47ddf3d4c8fde;Boden;1;3;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;54751708761398247aed9a4da7215914472e9e009f90d380d47e2547b61e0b50;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;54780f02fa8b1a3368410ab31588020d62d62705e4d453ad551adf4b9129c872;Boden;1;1;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;554debd2b8274a655020564551b7e8e716a306673b8dfe6cf872004e719180d9;Boden;1;4;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5593a888b35503846efd84d4447ef9ee3e8607b0aaf1247de25d2322a0d6e5d9;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;55a9519ffbdd20b47b1594c68bd2b1724b7bb12e819169b1bd996907853f484f;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;56eb06eaef76899ae5c7db8c8d626c80a6fc824316319ae9d589d67d94bc2735;Boden;1;2;49;"Landtransport; transport i rörsystem";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;588f82b26d5480630496f1b30d7cfcb83aea531299d56afcdb8e75613e875db8;Boden;1;2;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5b0b5326e9f07c6637d992425c01a1b8879b91c30313e75e5ee34d3a3278be72;Boden;1;7;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5c48618380b3951b4c8ae88d0b7c4d1526b4ac7961d73b6f15ef412eb832f576;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5c84042c30745bc281dd84cd042bce6ddffd33f56f9009c6f982a67689862a94;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5d411052f74b94c44cc241b982a62596c93084bc6ade6736e2a29ebd1ddb1076;Boden;1;3;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5f11173388cd02f969cb51fed2fe69e0e33e87bce46bababf592b27edd942114;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5f98555c73da7d0fca355687cdaa054c25f0b26e66d19b68bb18bff98a3c4ce2;Boden;1;30;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;5f992e98156160bbdb5906862944bd7173fd66edee00a928a0f116a0c02355cc;Boden;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;611dbef89913c32825f2b4d3b9f1384a37db478c0fc1084a12e7b866f4ccadf0;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;612a7b9a4979b0f1392ebed561ac96b234d73a74452c8067fdb5423452107beb;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;61986f026358dfabe4445c947805688e77f5289aa8e9c65b4cf58d50f0a4911f;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;6743cf5434b5f89822a33c1710a77f2e54f9b8f4d201c741ba9a3fd17cdcc596;Boden;1;33;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;6c608856620458e55da4d9c81dfd8cab659ca534df8807103ea2f52567fc6d77;Boden;1;5;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;6d9dd0d85d489304a4f33726a77970ebad67543a4defbc328d8b5f986aecd5d4;Boden;1;170;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;6f011b32f2ea0d4b8148938a69a4de81cbd4d33bfccb34d28c35549b4eb9c229;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;6f7caefea6ce57f168b080628a469163d021b9d0e4b9f5def08eb043856ec6cd;Boden;1;59;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;6fb983083bf6d524993340064731e682743d0a94af58d3c692e7827818f716cd;Boden;1;8;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;6fd8c026f4a3478318c7afe11dda8e722bb0331c23e711a71cb95a51a0866773;Boden;1;2;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;70d28b4c03ea36c2c593b18f5aa203549220cc924d27b6e795e9277df46f2677;Boden;1;1;49;"Landtransport; transport i rörsystem";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;719910dd9fd6b9fed90fe34b31f43b29763bf4fc35d4e17a3c23a22132646717;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;72280a5267f71a330484217c5f271e965ce76578c915c1fd2e9f253924ad08a4;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;737545a5c7a3d0b7ec80becbf6b2216abb17d4d24aa78d70453d8d7502c3b8e5;Boden;1;30;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;74dba4156d506f630e210b741eae8c07ea283f05d26c84ef29a37b9321229b8f;Boden;1;17;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;76317a5f76fe8c79303bb6b9a4f0c4af41f4b14b5d39eba8959d6b7ec6ec065d;Boden;1;4;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;765d74010840e5e1e73e9f992b7fe80dd9b8b627adf5577ead9b355f5c5c8c2e;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;76d3b56f3aa72f8901d8e66081d58f9d9528a0e82e2eb71b01ec1914ef377320;Boden;1;5;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;76e4606bb457d300f14c0ea771ef68fd179c0c9e4fdea9003d79e7c30bd37c2b;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;79a13acabef48c456067246172f1eb8b8bec6da98c14f8a46f9f343002864f4c;Boden;1;18;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;79b7621ae24184f3ba2a84835497db1eb4a5a5a56251de03e319897cab636305;Boden;1;10;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;7c6a68195eb35394f349bf371d4be9a36517d24ec4aab83bf85c50fabc5ce859;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;7d9cf6f30bef1d4a6ddfd8714e7c59d45a699b47ffa54fb6f04e87c4b27751b4;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;7e31d829e070a7820a84c152bb9ba6c442396ed6707f20088d200cccaf403619;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;7ecfab999db1bfa6e8a555c761fa2624c59b6902670a84d807651a0f4fe481c2;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;8128b727e0ac882cd7334463a221c2d385d71763eba4481f4ab06c567fe97981;Boden;1;17;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;8571d8131123101217f4791bd3e42897dfc9d02754888bbbffa5c685ff4aa8fe;Boden;1;2;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;88b64451ffeeab002f88c0052b4c7e80edc8304075d4e914c4fc72e7dbe21066;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;88c80655dcc9cdd2a52c6395d06f7802424c98245c83469651a96b5464ed00ed;Boden;1;223;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;8cf51508c7adf04fe5bbe20dfce3f83c37d630a3e528a22d5a8c367240276753;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;8d87ceb150607ed227b47458cb6276c34dc3a4974548dc1a8e4d33f961d9cf58;Boden;1;1;24;Stål- och metallframställning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;8dac9e38246ae320b74107beebfb00f24ef686fa28903c635c4d1cb248c354f0;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;8de7dce936b799e39375d1704acd8ebe6ea061a658698552a7243e09733d9f9b;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;8df5aeeefd5f2a2607a44488a998925ace512d2db5a2e99ac0355474d503fc1a;Boden;1;12;15;Tillverkning av läder- och skinnvaror och liknande varor av andra material;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;91a6ec2ead1ada366b44a18101513c426ee4bf6a1760b9fba4eb96ccdc17df82;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;93d1d070f0b5a6ec1080a4506e648555e7df71e9d2ec7b52ef8f90dbd5f56bd4;Boden;1;15;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;9416f050a12925bed427e1deec25dde87e29f77bd20b05694cc654ab2af8d835;Boden;1;35;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;9776a6e84da374b20e3ffe665864d09cde16932ea99e9e2cfbd6ff75d89d1ed9;Boden;1;8;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;9c9b64cdd9f895d51d704c981ac750a6a33534be12258dcb9004db7016205119;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a04f0c02f0bb02d68e9bad540fcd7afcb1d01ee032e935fe5b4df8027c0136ed;Boden;1;6;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a25a9e738af530b17caf91c9efd7c3f68586843c54db70d9a80cef2b14b7ab5d;Boden;1;2;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a350bac071c9afd5d57e21e6362e78fab69a57c704559c5aff893a825246cd28;Boden;1;2;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a412fc1f4f30c865a273b918744f5e1fd12e921d12293a3e96b4ffcfd30d900e;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a4260005f02e05e4e6422e9a1cdab0a6af45b5c249776d732774414626c871c2;Boden;1;4;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a4881a6b6ec95719b713681e674a7330d1c144890772abdaec23e81ab2c2ffc3;Boden;1;11;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a5474082e44f60dcfa539960d95b0a4b8ed0045a3023c5819bd5a57413e3cbfa;Boden;1;3;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a556b3be3368082e788893c85836f9f79a9264e43c8d3feec8dfe9df8e4c6363;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a6dd10233685ebb08ff1fc9c87596a396b95a27d64ec470c5ef77e2244f6cdbf;Boden;1;5;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a76f0e61c98839162ef2e196c25334e1aa7016dad344453de6a2787757b3ec02;Boden;1;13;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a7f769e3deae502f9bdba0965a03cd28ef320b13c16570b88a14fbd41bea9e7c;Boden;1;4;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a98746b6ce3b80511af020fda9f0d64ae263835afc61f64d9eb27664653bc3d9;Boden;1;1;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;a9a3e0e173127d7b9994c80d9f57a494567873f00055bad441f2ef646fea02ad;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;aabadc0bd7365758dbe030b1948e236ea2a011c5c20968021022b130e58882fb;Boden;1;4;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ab7689782b4fe7d42a4330899df6971a6b645b0a1f78228ba53fa048a1567db8;Boden;1;37;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;abf64939f0562278f2b138fac2f8aa447b9b593cde61698f0d5326b1a2601543;Boden;1;3;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ac899e4597c58a4476bda10347641300836375bb5af36200d093bcb728ce3db2;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;acb7e72f468594a626d142f2d3d23cea408a13160abe12f481e2a128baf2c482;Boden;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;b01193e929797413e6fbd19259951bfb1ce18717bae1fef76dbd2f79cb3a576e;Boden;1;27;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;b1e45b17454b30f645fe3c0e92794ef12c2efe27d85b3d5c683e8a1df553ad71;Boden;1;56;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;b1f1a285451c0b97a0b16c29f52c355e31d5e22f709dfe314cd7458666ad43f1;Boden;1;2;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;b2056f355f6537baca848653672aa8fd4cf0eb3d162365f59fdbba53557918eb;Boden;1;20;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;b2f9db609807b117b1a7b6ff68077f1e2ecc4a41719a297da076c391a5aa2ab8;Boden;1;17;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;b62778f0fbff956183525464131df4f6f4e7432af88c9fdea3c923aebdbd1b02;Boden;1;5;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;bbea8c34c7e5299b26a0d0d93983a547c74bca7346ce92bf3318b2420648a373;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;bdfac0213e4f0839c94168c4ab43631569b753bc904abf3c67f1063a284ef0d3;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;be297136fc6c888b8284ff5e3460bd5611566eaf541167d4a84197e04ae52fc8;Boden;1;15;28;Tillverkning av övriga maskiner;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c07c1a64daf9c92dfb911d8f7db392b63f919440384d7818892533ad111ffd01;Boden;1;2;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c18215b9fe977aaad54e04d2fc52aa58ca9bbcd56ffa8015c70b68b685e12544;Boden;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c235b7f0fd97da6d1e86808481299bfd9f181536d17913cb36c4113bb2fed9d4;Boden;1;8;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c3d0eec6f322c4e50c155bb1ddc767a065c467a0587825be32247e3c295452a2;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c562357b47e707a030093a28d5c87b5db95aed726081b9482ec6f01e45b26a6d;Boden;1;11;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c7470b26c56d4c39ef146d1ca04c6eac75d170495c54b67736ffd05abbd4fbc0;Boden;1;4;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c756e8be665c578286d069838f7c5a72e85ea0115487ae8771e151d7ed930ab7;Boden;1;62;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c75abefff487a1d8184c021dc43ec005619fb778df5e1bc91207db37e95694d7;Boden;1;1;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c765dc498a462ecbd8970cc3583767082fbf3003934aaf52f20af4b0be2eada7;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c7929cc7ca2c0adff704342056b76ad568ac4e263389ddf0772d99c42e5cb411;Boden;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c7d2a5622b5676ed9af391ae9a4f1641e8f5d696146444660a903db916d158ff;Boden;1;5;35;El-, gas- och ångförsörjning samt luftkonditionering;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c7ee6c81cfeb23be0f3d544648c81e05fb15275f7f720865e11b51881ae72c06;Boden;1;5;77;Uthyrning och leasing;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c81b3efdc06da63caea6c95f3e9adbd5dfa5aa4bab235f628b4eb4d67ec6cf85;Boden;1;7;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c9910ca216f5aa0ef946a57466693cc7068f38e77d3f795301a835a37aff989b;Boden;1;9;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;c99d1ceb83147b40bbe3899dcd59b5446c5957189b67ad9b10baee00438c251a;Boden;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;caaabac752850e7151c27da25e13142bfdd7536e5b52a9b56a3fe16dacf00d35;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;cda7d40972a3a228bf769be576eef1e3e1ef1b715e9478a2973d82f973b9ce01;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;cf31fa1ea492a3f3d8a0ab9c0c60c28ce2119aac8556d954b4c86b83dca62e52;Boden;1;5;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d027b0d34fe42d44371a5aa5c79ae6d3567f2d53e3cbb278ed740b114aa2175e;Boden;1;20;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d08df4d0e5b13437c7a6b8ca0813209b13e63f4d1514a818828791e3e6cfd735;Boden;1;3;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d132bec7b8509f877a95ddcc97ebd0cc07d2033708303589b6ef57e1ad873655;Boden;1;1;61;Telekommunikation;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d1a05d982737dc4c7554431cb6bf578f7d294512214e279d674ac624a3e02303;Boden;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d1acff040e45ce90719feedfe659f76862c618515e81f9598f2c2619af4b9650;Boden;1;2;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d44f210b40c633ec106377c5998944a0f4c94ba31df1f9c3441bbec7a34d4038;Boden;1;44;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d8460c9bf45c458c97ecb7290b5537e56f74eabbee36a424e4db56cf74ca73d3;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;d8814b4be3496fbad09fd1b3a520894ed90b82368a71124d1fa94882b224f47b;Boden;1;6;61;Telekommunikation;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;db4c94259d3ae6fb7ff858f1f8b1fdfb381831910565faf3123ccca42eb2cd42;Boden;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;de3d3cf7979f99c99380fcb90a562f2d43c299afd0702051f7bd6350d66cd9dc;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e0fc84fd0fb069ac60e445cb17b8a2f674a70eb3559104ce8a049477e18958cd;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e136715d3ee86532c8ad865db7f9b983cf7647e6a60169bdb237e8b9dcd32339;Boden;1;1;63;Datainfrastruktur, databehandling, hosting och annan informationsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e1adb0c4ea89ae5ba9a6796f9b6dc80a582c197299b566b2bd227dec17f00773;Boden;1;24;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e1ee557544275dc71ebdd6174fe06905f5f2053f25d06ba4707649d618190abb;Boden;1;4;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e2006a52f08860df82b7a67cdf03e6d7306294244585e7fa2ee21dc6ca96813a;Boden;1;35;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e2632eecd924f8f18ae368f310c72c0ea2b6e0a0bc1d1638265bb4e201d0d10e;Boden;1;3;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e2715aa3a2167f3c0371b909fffd90e43fe27665dac1c0213c641c60526004c7;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e369553eb08222b9833529b08f59f5d919db729f45a61fd282737e8ea528fac9;Boden;1;17;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e380e0f942ed41731284e6ca7b0bc4577675ecb8778c20564bfb80200ceda0e6;Boden;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e57741ffc0a8a6e5429f92f95d376eba921a729c3200eebe7c9fc1858a569c2b;Boden;1;15;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e615c899ee307a167792796f1a0ec3e2f6272fdfef635d8d8953b21196665ea7;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e641c1e2acfee0d79dc94c09d105af0b34dd6c352b7e8d3f4c635113d944a5ac;Boden;1;4;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e6f6926ec28d5eb3fcf4e5acbf614b43ac29953c409a89c138ad19c92677a307;Boden;1;12;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e77a67ebe0c7beb62aaf7ee9378f04f4a8bedb8473c857a13865b67d180d8948;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e7915d36867c9689efe28c0025a046e556338070f128177ddd7657de6ab58147;Boden;1;5;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;e7cb74bf36f7e3c276725191e891abeaa27a892831a27fe94552e1213a9e9caf;Boden;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ea003407d6a8c0e9e0897e49ceac75475ef59b0748d29b272c55f5f2759b49f2;Boden;1;6;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;eab70bf65a736d99a61e2faef3a9822ca8b75aa04c95e31f612e7129e76f1d3d;Boden;1;5;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;eb9b0d2db0fb702708dfaa23f3a21178a385dc4859a9a7b255a11d8ebcde074c;Boden;1;3;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ec05e01ebf3cc6da04033935e3d7da6f77c2b5a222459fe9d4e112e958e9f527;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ec62ec9982b91e858eeb5c0b3ce072f90b3ffb491b1043d267c413de4234052f;Boden;1;19;25;Tillverkning av metallvaror utom maskiner och apparater;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ec701a3a6dc1a01108de500f152452b7c336a9895517932c5ab5e1303ae9b251;Boden;1;27;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ece5d4983c41dc1306f06b4a5078122d26dae932ca06c762fd0add0aee75d14c;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ed807df767fe4904ea0e20f1b5192339adc7db98408710a6c0cc08bf7ad2b739;Boden;1;6;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;ef06602956588bbd51412c81a6ac385a16a807383f7295094719d4c16b98d1ee;Boden;1;14;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f13398eca4d33eb577ec7303a05713d1ef57522ea5d0aed7d1bc2126201c6f84;Boden;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f161eff94b5ec8f759a82805763ab3f75818344479416c72c941357010ef374e;Boden;1;12;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f1ca222ab543b6ca3fb88b27063bdafc494cfe98127acc178ee18b5163472f08;Boden;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f2aa2c55e5f986acccd92e9381389556737ea66f31cb97afde5817fa2b6b8d15;Boden;1;110;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f4ae9ae15bb217f4d074d90f819aabfe14d1c52318e45f2384edd602efaad7ab;Boden;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f52d03e7aa7fab67d90ab66af82058cd357273d38ebdfbc55700813ac2728ddb;Boden;1;49;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f7d2229be97f5d374a2e6f87eba42d1e05744eb7136041d980cd56649f930770;Boden;1;130;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f89393ba28189604e97f3302fa6837469b448545110a6f8a1ed92ba6ded6d6ad;Boden;1;20;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f8c9383cc6b84a550e62833f2bba03b79b144ff5f7072a6a42d361b5b9bbbd36;Boden;1;6;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f9d11a5f129a3d9760932d834e6f3fd53738d83d12bb53bccde21fdf678e52cc;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;f9e581a260f11e027cab9e1629f2d7afe0ac6403e39881ea619bafc3d2a39268;Boden;1;26;42;Anläggningsarbeten;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;fbdaef4710e5a4f8b346360ecdefef128616f7dda10e1130031d30cd265cface;Boden;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;fcee3320427059b6f0dbb26af6b901df139cfd3c9242a5c5802a726ac7d233c7;Boden;1;32;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;fd37753a4a78bc27c38f1d409a811e597f9b3b3999ea7edd7e29f72f9942e96b;Boden;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:59:46.601396+01:00;slutbaslinje
+2026-12-21;0014621715021dcc9b2ef5754fe1ddccc784e7014a2da36bb671bfd5bbfbf212;Luleå;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;01a8c622206ceae8d5ac8275367e3cbf4d5d313bc0a94e537ddb0851c03f7a53;Luleå;1;47;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;0d1960c978173c93f26fc07d77d25fa2be1019d8d9def1ef729215ed5447c443;Luleå;1;3;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;12c0aaebbb4aaac600019559d5fd66bfff3a8390cde9bd8fe9c7c532406426b7;Luleå;1;11;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;14ffef5ecd5ddead35c4b69febdd409a80799a7079b4773e89599509ab747dd4;Luleå;1;3;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;1508973644460d1177fb12dd432325a727cb7d0c4b24bde29f990d9ea76a085b;Luleå;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;16210a12c6984bbc65add0c9829ac79b2105ecbaad2c8283d9416c5fb1e518b9;Luleå;1;17;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;198ea55bf108392554021564d5c12262874f0924f62d105d35585b3c9f313c1f;Luleå;1;44;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;1ca83b8c0973ffc9ccdecf7ea91c7b3abb17482dd04f1d3c778ba78c5570c2dd;Luleå;1;7;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;2305bc4beb388b38973780f90d4455c6754bc8132741574278f4935d9294aa3e;Luleå;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;27ad2f5ae7b945ec2837dadc588173ead6b385109ca75cc6bc3fdf9825654e12;Luleå;1;5;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;2d2af6e9e2d11753eb2adc11545d0a4f971869802d4f97a6529d6b26ddb70859;Luleå;1;1;62;Dataprogrammering, datakonsultverksamhet o.d.;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;2e8b355ce32627c0ec672d8da95ee64c68bb29d6e6959157d70311714edd7ce1;Luleå;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;2ef089c0291f6e081d2a7c0ef03898ceac4eb928b79aeadaa78f55215e6687be;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;30f050063c613e75b80822f1ea4177d3924775e7e5887464dc1a85a77510af2a;Luleå;1;15;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;33319a9297a8b46a3e123fa619e7c1997ee0e8accd679b2ecf098bc8f328bbcd;Luleå;1;2;28;Tillverkning av övriga maskiner;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;344ef88cf33d61607171678511ee5b57b0848e6795590ca00958746b7bfed54b;Luleå;1;6;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;39d4ce13744d994f6aef40c977126a1ff4c8ac72b84b2cc15cfafae044a1c15d;Luleå;1;12;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;44301c2620cee612f9b72d4dfa40bd538787c84424b1fb652a5685bb0a7af9eb;Luleå;1;9;28;Tillverkning av övriga maskiner;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;454f1f29c25e4786b2d7a794fab428a0591db049dc7188a6f3c26a95602a1806;Luleå;1;8;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;459925cb6ce50bda048db4398d35ac569ba4ebd066f3ef63c130133f41b9ea28;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;48435f9e4e43dddb188331072c4cf9e39f590ab90ad0a055107b6b28292e1a50;Luleå;1;5;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;4d1d34ddcb8f683720955d8836fd5809e52132806aa899eea5ae26a0b957349c;Luleå;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;4e7a805de0b5aa2102e3f3186ecd84913e2693d74a0ae3232ee269a4fea7c423;Luleå;1;6;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;5ea55d206216cf7fe5b11c52b7d02b308e1fbe6453fc7a7ca8a651b46dd3ff5f;Luleå;1;1;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;6008195a784fb49c7bfeeac9c855d91e1094c85f279cfc9562daf23528839421;Luleå;1;29;24;Stål- och metallframställning;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;61231b44ebb1fb9a2935bffd431fff5fbbd523c606d7e85b32e63c49baf13e87;Luleå;1;1;74;Annan verksamhet inom juridik, ekonomi, vetenskap och teknik;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;68b1121659b2e95a7f7845a4f1037c462cc7ce7eae41c745dddd0ff0af20f75e;Luleå;1;1;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;6bf70c61ea852d0976cb2bdb1404bef7ba6f21b52dd89448384b0037f4e1a8ad;Luleå;1;20;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;74a5c4b83273cfcf28cd7e7488ab94b186763960321c1650e5cf05f089247f42;Luleå;1;21;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;83c1aaea6166fdec832deba71abf4cafd6974c8530a1d90b4d9b571ff144585a;Luleå;1;6;09;Stödverksamhet avseende utvinning;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;88972ffbd5f1e0eb72c9827abb532f7dd4a802ed8f5357859c12e29854c444de;Luleå;1;3;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;8990bcf1bc40e03269f834390f1251d916ab14ae0367dc5af0badff9d1dff2c3;Luleå;1;1;33;Reparation, underhåll och installation av maskiner och utrustning;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;89bd3d7f29a3491b3210bd0856c727e9053295a42bb662c2a62f8e33fe7628e0;Luleå;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;89e2e6d097d44a06a49221c4b860121c60bff468c9cec73749fba89ff3211bc2;Luleå;1;9;41;Byggande av bostadshus och andra byggnader;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;8a7ad27a894c8c778a44a90ae473ba9c0c237a0cdfa38e4c34a76e0139e53959;Luleå;1;3;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;8ba7601965f9b8922ea19f6e956baf415672b4b78a7a55f5178d469bd4fbb328;Luleå;1;2;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;8d2f3d3b4e0266f5c54ce4c6c542502a5e93841d6e2ccf89d033c5b6eca724ce;Luleå;1;1;62;Dataprogrammering, datakonsultverksamhet o.d.;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;8de467ff35dba4f79731cf7f24f124c6b28ae6a61d72b6e267d851ff3301e80f;Luleå;1;1;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;91998fc26e87cf5940b1ac15f5a1861f15a3d5581e01e12ec4e3d7d529775b4e;Luleå;1;5;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;9fc140e4fc947a573452c4cd4cd230e67ca76ff6f0328bbbf96147dd40a851f2;Luleå;1;4;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;a0fa3d9bd13f8bd54381a554b423f4f3288be794e928f1e1ff4709bd7001f413;Luleå;1;2;82;Kontorstjänster och annan stödverksamhet till företag;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;a5d16981dd75cf8aeed28da031365de0683f1e58a727c204310d9b62f3857f7b;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;a6e5f63ff05a3b86d7171e7472e79e0b1b5fe4634eb955c2783eb27dbba49121;Luleå;1;4;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;ad220fada358b6ff936033d415c380c275a47f13177a812096888f0db67141d9;Luleå;1;1;78;Arbetsförmedling, bemanning och annan personalrelaterad verksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;b48379547fb6c8e471eb97eebbca40704ff4ac9cd7a16378c3382112c79debc2;Luleå;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;b8049d016beee377095a69090cca0c095c070f118b7d5c83313e5e9290acb839;Luleå;1;7;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;c6f59dd08c0c4e5c15e849eb75fe4bbc5aac78e399f534e6b07ab0fa8acf07af;Luleå;1;1;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;c877de52330b8dc55af3535e7441bcd25f98bbe879c17fb56a4db6b11d2a5218;Luleå;1;1;24;Stål- och metallframställning;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;cbdc2bfd2c8622625860fcb84ef11a9eb13ec64453ce301c7d536db0d39741e7;Luleå;1;1;43;Specialiserad bygg- och anläggningsverksamhet;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;da7ccc6828d54500ba118bd494b2b7bc85886ab06a0ee08a823fc190575461ff;Luleå;1;2;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;dfbafc1afa1806b0881bf07cfc7167305e543ba119d490e77308ca9cef1a5201;Luleå;1;2;00;Bransch saknas;bransch_saknas_kallan;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;f2c248d9160448ceee717a6d3243e3b3fb1a5ae39195c1f1235ae2f7a4e744ab;Luleå;1;2;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;f49eaff568e183ad602fc9455ec9c4f35397268a4a244d69438d1d4bc453d427;Luleå;1;1;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;f5ffb407eceb8ad9ee1bc2fb96a694acbb1da377d7fbfcfe9028385d9a00e385;Luleå;1;12;71;"Arkitekt- och teknisk konsultverksamhet; teknisk provning och analys";verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;fd60ce83dc6943b6f409dcbb1d985fcca7819c6254c6db5a6b9fc115fa5daabc;Luleå;1;1;42;Anläggningsarbeten;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
+2026-12-21;ff319996b01b4057a0c9d8d2fd081a32748d2b985fda0a22313256b63afc8fe4;Luleå;1;2;70;Verksamheter som utövas av huvudkontor samt konsultverksamhet avseende företag;verifierad;2026-12-21T13:57:08.049028+01:00;slutbaslinje
