@@ -1,5 +1,5 @@
 {
-  "observerad_branchtidpunkt": "2026-12-24",
+  "observerad_branchtidpunkt": "2026-12-25",
   "metod": "Exakt gruppidentitet mot dagens verifierade källmapping. Kandidater, inte historiskt verifierade branscher.",
   "historiska_rader_med_ogiltigt_datum_eller_antal": 0,
   "per_dag_kommun": [
@@ -1392,6 +1392,22 @@
       "kommun": "Luleå",
       "registreringar": 56,
       "arbetstagare": 349,
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 329
+    },
+    {
+      "datum": "2026-12-24",
+      "kommun": "Boden",
+      "registreringar": 215,
+      "arbetstagare": 3048,
+      "mojliga_matchningar_registreringar": 215,
+      "mojliga_matchningar_arbetstagare": 3048
+    },
+    {
+      "datum": "2026-12-24",
+      "kommun": "Luleå",
+      "registreringar": 53,
+      "arbetstagare": 329,
       "mojliga_matchningar_registreringar": 53,
       "mojliga_matchningar_arbetstagare": 329
     }

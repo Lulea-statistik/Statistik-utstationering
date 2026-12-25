@@ -1,6 +1,6 @@
 {
-  "datum": "2026-12-24",
-  "ordinarie_fil_sha256": "686df0de4f119efbbc89b20d0ec1e8b00ef133f824c8c11ff06b0396937a8591",
+  "datum": "2026-12-25",
+  "ordinarie_fil_sha256": "e49376e22819ea91aa4e0bcb6c656f0a1b08b86e0c70400b428143cf04c4557a",
   "status": "avstamd_full_matchning",
   "aktiva_branscher": {
     "Luleå": [
@@ -95,7 +95,7 @@
   "kallreferenser": {
     "Luleå": {
       "typ": "slutbaslinje",
-      "tid": "2026-12-24T13:25:22.175765+01:00",
+      "tid": "2026-12-25T13:10:26.047678+01:00",
       "status": "avstamd",
       "klassificerat": {
         "registreringar": 53,
@@ -104,7 +104,7 @@
     },
     "Boden": {
       "typ": "slutbaslinje",
-      "tid": "2026-12-24T13:27:46.777659+01:00",
+      "tid": "2026-12-25T13:12:56.485195+01:00",
       "status": "avstamd",
       "klassificerat": {
         "registreringar": 215,
@@ -113,5 +113,5 @@
     }
   },
   "metod": "Bransch observerad vid separat dagsinsamling; antal från ordinarie snapshot. Ej matchade har ingen branschkod.",
-  "branschfil_sha256": "bdb3b743aa18e9c53f5522a6e8e36b984dbe6b05dd29c3baa67ad47d026b8dc3"
+  "branschfil_sha256": "05ff6c3fffdbedd1e2719efdf30387689257eb77567ed6e3bdf5b17e393d8dcd"
 }
