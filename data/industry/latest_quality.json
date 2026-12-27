@@ -1,6 +1,6 @@
 {
-  "datum": "2026-12-26",
-  "ordinarie_fil_sha256": "e03f9fb595f0f426c681a0f7fd5b716f0922fc9850afd8576ea81243870bc635",
+  "datum": "2026-12-27",
+  "ordinarie_fil_sha256": "f0074a36fd1e4694b9a8ac63bd8cf505ad343767f3c0beae7fd224ed176622e2",
   "status": "avstamd_full_matchning",
   "aktiva_branscher": {
     "Luleå": [
@@ -70,16 +70,16 @@
     },
     "Boden": {
       "totalt": {
-        "registreringar": 214,
-        "arbetstagare": 3010
+        "registreringar": 212,
+        "arbetstagare": 3008
       },
       "matchat": {
-        "registreringar": 214,
-        "arbetstagare": 3010
+        "registreringar": 212,
+        "arbetstagare": 3008
       },
       "kand_bransch": {
-        "registreringar": 178,
-        "arbetstagare": 2587
+        "registreringar": 176,
+        "arbetstagare": 2585
       },
       "bransch_saknas_00": {
         "registreringar": 36,
@@ -95,7 +95,7 @@
   "kallreferenser": {
     "Luleå": {
       "typ": "slutbaslinje",
-      "tid": "2026-12-26T12:40:34.390204+01:00",
+      "tid": "2026-12-27T12:47:39.579791+01:00",
       "status": "avstamd",
       "klassificerat": {
         "registreringar": 53,
@@ -104,14 +104,14 @@
     },
     "Boden": {
       "typ": "slutbaslinje",
-      "tid": "2026-12-26T12:43:06.792310+01:00",
+      "tid": "2026-12-27T12:50:25.513955+01:00",
       "status": "avstamd",
       "klassificerat": {
-        "registreringar": 214,
-        "arbetstagare": 3010
+        "registreringar": 212,
+        "arbetstagare": 3008
       }
     }
   },
   "metod": "Bransch observerad vid separat dagsinsamling; antal från ordinarie snapshot. Ej matchade har ingen branschkod.",
-  "branschfil_sha256": "f15c52ea2fb3ec34efad21cab2e5e718a666452e6de5ea9fca43ca7bd5cbea26"
+  "branschfil_sha256": "79f22b6fc1730cd8bf76ff6c5be7a801396b70ed122b54c191318b095b6c5d26"
 }
