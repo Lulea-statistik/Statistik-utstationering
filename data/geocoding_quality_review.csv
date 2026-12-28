@@ -1,13 +1,12 @@
 ﻿Adress;Kommun;Arbetstagare senaste;Precision;Kalla;Matchad plats;Status
-Stålverket 20 96140 Boden;Boden;3187;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Stålverket 20, 961 40 Boden;"PRIORITET: Ratsit och Hitta stöder nuvarande adressreferens; TIC visar avvikande fastighetsposition. Ej verifierad arbetsplatsposition."
-Svartövägen 22 97437 Luleå;Luleå;252;street;OpenStreetMap Nominatim;Svartövägen, Svartöstan, Luleå, Luleå kommun, Norrbottens län, 974 37, Sverige;PRIORITET: endast gatuposition, husnummer 22 inte verifierat
-Haparandavägen 300 97596 Luleå;Luleå;55;street;OpenStreetMap Nominatim;Haparandavägen, Inibyn, Björsbyn, Luleå kommun, Norrbottens län, 977 55, Sverige;Granska lägesnoggrannhet
+Stålverket 20 96140 Boden;Boden;2916;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Stålverket 20, 961 40 Boden;"PRIORITET: Ratsit och Hitta stöder nuvarande adressreferens; TIC visar avvikande fastighetsposition. Ej verifierad arbetsplatsposition."
+Svartövägen 22 97437 Luleå;Luleå;245;street;OpenStreetMap Nominatim;Svartövägen, Svartöstan, Luleå, Luleå kommun, Norrbottens län, 974 37, Sverige;PRIORITET: endast gatuposition, husnummer 22 inte verifierat
+Haparandavägen 300 97596 Luleå;Luleå;50;street;OpenStreetMap Nominatim;Haparandavägen, Inibyn, Björsbyn, Luleå kommun, Norrbottens län, 977 55, Sverige;Granska lägesnoggrannhet
 Lavettvägen 1 96143 Boden;Boden;26;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Lavettvägen 1, 961 43 Boden;Exakt adress behöver oberoende kontroll
 Råbäcken 1 96193 Boden;Boden;20;street;OpenStreetMap Nominatim;Råbäcken, Bodens kommun, Norrbottens län, 961 43, Sverige;Granska lägesnoggrannhet
 Gamla riksvägen 273 97595 Luleå;Luleå;10;street;OpenStreetMap Nominatim;Gamla riksvägen, Bränslan, Luleå, Luleå kommun, Norrbottens län, 975 93, Sverige;Granska lägesnoggrannhet
 Svartövägen 20 97437 Luleå;Luleå;10;street;OpenStreetMap Nominatim;Svartövägen, Svartöstan, Luleå, Luleå kommun, Norrbottens län, 974 37, Sverige;Granska lägesnoggrannhet
 Teknikvägen 3 96150 Boden;Boden;10;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Teknikvägen 3, 961 50 Boden;Exakt adress behöver oberoende kontroll
-Svartön 1 97597 Luleå;Luleå;9;street;OpenStreetMap Nominatim;Svartön, Luleå, Luleå kommun, Norrbottens län, Sverige;Granska lägesnoggrannhet
 Storklinten 2 96198 Boden;Boden;7;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Storklinten 2, 961 98 Boden;Exakt adress behöver oberoende kontroll
 Övre Buddbyn 141 96192 Boden;Boden;7;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Övre Buddbyn 141, 961 92 Boden;Exakt adress behöver oberoende kontroll
 Ronningsvägen 15 96140 Boden;Boden;6;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Ronningsvägen 15, 961 40 Boden;Exakt adress behöver oberoende kontroll
@@ -19,7 +18,6 @@ Drottninggatan 4 96135 Boden;Boden;3;exact;Bodens kommun, GaidaLocator_Address/G
 Svartövägen 10 97437 Luleå;Luleå;3;street;OpenStreetMap Nominatim;Svartövägen, Svartöstan, Luleå, Luleå kommun, Norrbottens län, 974 37, Sverige;Granska lägesnoggrannhet
 Uddebovägen 8 97437 Luleå;Luleå;2;street;OpenStreetMap Nominatim;Uddebovägen, Örnäset, Luleå, Luleå kommun, Norrbottens län, 974 38, Sverige;Granska lägesnoggrannhet
 Victoriavägen 8 97437 Luleå;Luleå;2;street;OpenStreetMap Nominatim;Victoriavägen, Luleå, Luleå kommun, Norrbottens län, 974 54, Sverige;Granska lägesnoggrannhet
-Baldersgatan 1 96133 Boden;Boden;1;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Baldersgatan 1, 961 33 Boden;Exakt adress behöver oberoende kontroll
 Betongvägen 15 97345 Luleå;Luleå;1;street;OpenStreetMap Nominatim;Betongvägen, Storheden, Luleå, Luleå kommun, Norrbottens län, 973 45, Sverige;Granska lägesnoggrannhet
 Hangargränd 1 96143 Boden;Boden;1;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Hangargränd 1, 961 43 Boden;Exakt adress behöver oberoende kontroll
 Hydrogränd 2 96143 Boden;Boden;1;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Hydrogränd 2, 961 43 Boden;Exakt adress behöver oberoende kontroll
@@ -28,6 +26,7 @@ Strömörvägen 7 97437 Luleå;Luleå;1;street;OpenStreetMap Nominatim;Strömör
 Sturegatan 5A 96173 Boden;Boden;1;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Sturegatan 5A, 961 73 Boden;Exakt adress behöver oberoende kontroll
 Teknikvägen 13 96150 Boden;Boden;1;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Teknikvägen 13, 961 50 Boden;Exakt adress behöver oberoende kontroll
 Agronomvägen 2 95441 Södra Sunderbyn;Luleå;0;exact;OpenStreetMap Nominatim;2, Agronomvägen, Marieberg, Södra Sunderbyn, Luleå kommun, Norrbottens län, 954 41, Sverige;Exakt adress behöver oberoende kontroll
+Baldersgatan 1 96133 Boden;Boden;0;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Baldersgatan 1, 961 33 Boden;Exakt adress behöver oberoende kontroll
 Bangränd 2 96168 Boden;Boden;0;street;OpenStreetMap Nominatim;Bangränd, Torpgärdan, Boden, Bodens kommun, Norrbottens län, 961 73, Sverige;Granska lägesnoggrannhet
 Banvägen 21C 97346 Luleå;Luleå;0;street;OpenStreetMap Nominatim;Banvägen, Porsödalen, Tuna, Luleå, Luleå kommun, Norrbottens län, 973 46, Sverige;Granska lägesnoggrannhet
 Banvägen 25C 97346 Luleå;Luleå;0;street;OpenStreetMap Nominatim;Banvägen, Porsödalen, Tuna, Luleå, Luleå kommun, Norrbottens län, 973 46, Sverige;Granska lägesnoggrannhet
@@ -82,6 +81,7 @@ Strömörvägen 2C 97437 Luleå;Luleå;0;street;OpenStreetMap Nominatim;Strömö
 Sturegatan 34 96133 Boden;Boden;0;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Sturegatan 34, 961 33 Boden;Exakt adress behöver oberoende kontroll
 Sturegatan 4B 96173 Boden;Boden;0;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Sturegatan 4B, 961 73 Boden;Exakt adress behöver oberoende kontroll
 Svartbyvägen 1 96137 Boden;Boden;0;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Svartbyvägen 1, 961 37 Boden;Exakt adress behöver oberoende kontroll
+Svartön 1 97597 Luleå;Luleå;0;street;OpenStreetMap Nominatim;Svartön, Luleå, Luleå kommun, Norrbottens län, Sverige;Granska lägesnoggrannhet
 Svedjebergsvägen 8 96140 Boden;Boden;0;exact;Bodens kommun, GaidaLocator_Address/GeocodeServer;Svedjebergsvägen 8, 961 40 Boden;Exakt adress behöver oberoende kontroll
 Södra Böle 113 95591 Råneå;Luleå;0;street;OpenStreetMap Nominatim;Södra Böle, Näset, Böle, Luleå kommun, Norrbottens län, 955 31, Sverige;Granska lägesnoggrannhet
 Teknikvägen 1 97347 Luleå;Luleå;0;unknown;OpenStreetMap Nominatim;;Granska lägesnoggrannhet
