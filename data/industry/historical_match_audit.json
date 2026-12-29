@@ -1,5 +1,5 @@
 {
-  "observerad_branchtidpunkt": "2026-12-28",
+  "observerad_branchtidpunkt": "2026-12-29",
   "metod": "Exakt gruppidentitet mot dagens verifierade källmapping. Kandidater, inte historiskt verifierade branscher.",
   "historiska_rader_med_ogiltigt_datum_eller_antal": 0,
   "per_dag_kommun": [
@@ -16,8 +16,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 484,
-      "mojliga_matchningar_registreringar": 36,
-      "mojliga_matchningar_arbetstagare": 253
+      "mojliga_matchningar_registreringar": 35,
+      "mojliga_matchningar_arbetstagare": 252
     },
     {
       "datum": "2026-09-29",
@@ -32,8 +32,8 @@
       "kommun": "Luleå",
       "registreringar": 70,
       "arbetstagare": 429,
-      "mojliga_matchningar_registreringar": 37,
-      "mojliga_matchningar_arbetstagare": 254
+      "mojliga_matchningar_registreringar": 36,
+      "mojliga_matchningar_arbetstagare": 253
     },
     {
       "datum": "2026-09-30",
@@ -48,8 +48,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 438,
-      "mojliga_matchningar_registreringar": 38,
-      "mojliga_matchningar_arbetstagare": 257
+      "mojliga_matchningar_registreringar": 37,
+      "mojliga_matchningar_arbetstagare": 256
     },
     {
       "datum": "2026-10-01",
@@ -64,8 +64,8 @@
       "kommun": "Luleå",
       "registreringar": 69,
       "arbetstagare": 411,
-      "mojliga_matchningar_registreringar": 39,
-      "mojliga_matchningar_arbetstagare": 230
+      "mojliga_matchningar_registreringar": 38,
+      "mojliga_matchningar_arbetstagare": 229
     },
     {
       "datum": "2026-10-02",
@@ -80,8 +80,8 @@
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 435,
-      "mojliga_matchningar_registreringar": 40,
-      "mojliga_matchningar_arbetstagare": 231
+      "mojliga_matchningar_registreringar": 39,
+      "mojliga_matchningar_arbetstagare": 230
     },
     {
       "datum": "2026-10-03",
@@ -96,8 +96,8 @@
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 433,
-      "mojliga_matchningar_registreringar": 40,
-      "mojliga_matchningar_arbetstagare": 231
+      "mojliga_matchningar_registreringar": 39,
+      "mojliga_matchningar_arbetstagare": 230
     },
     {
       "datum": "2026-10-04",
@@ -112,8 +112,8 @@
       "kommun": "Luleå",
       "registreringar": 70,
       "arbetstagare": 413,
-      "mojliga_matchningar_registreringar": 40,
-      "mojliga_matchningar_arbetstagare": 229
+      "mojliga_matchningar_registreringar": 39,
+      "mojliga_matchningar_arbetstagare": 228
     },
     {
       "datum": "2026-10-05",
@@ -128,8 +128,8 @@
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 434,
-      "mojliga_matchningar_registreringar": 40,
-      "mojliga_matchningar_arbetstagare": 232
+      "mojliga_matchningar_registreringar": 39,
+      "mojliga_matchningar_arbetstagare": 231
     },
     {
       "datum": "2026-10-06",
@@ -144,8 +144,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 471,
-      "mojliga_matchningar_registreringar": 41,
-      "mojliga_matchningar_arbetstagare": 266
+      "mojliga_matchningar_registreringar": 40,
+      "mojliga_matchningar_arbetstagare": 265
     },
     {
       "datum": "2026-10-07",
@@ -160,8 +160,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 475,
-      "mojliga_matchningar_registreringar": 41,
-      "mojliga_matchningar_arbetstagare": 265
+      "mojliga_matchningar_registreringar": 40,
+      "mojliga_matchningar_arbetstagare": 264
     },
     {
       "datum": "2026-10-08",
@@ -176,8 +176,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 478,
-      "mojliga_matchningar_registreringar": 41,
-      "mojliga_matchningar_arbetstagare": 267
+      "mojliga_matchningar_registreringar": 40,
+      "mojliga_matchningar_arbetstagare": 266
     },
     {
       "datum": "2026-10-09",
@@ -192,8 +192,8 @@
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 478,
-      "mojliga_matchningar_registreringar": 41,
-      "mojliga_matchningar_arbetstagare": 269
+      "mojliga_matchningar_registreringar": 40,
+      "mojliga_matchningar_arbetstagare": 268
     },
     {
       "datum": "2026-10-10",
@@ -208,8 +208,8 @@
       "kommun": "Luleå",
       "registreringar": 70,
       "arbetstagare": 435,
-      "mojliga_matchningar_registreringar": 41,
-      "mojliga_matchningar_arbetstagare": 268
+      "mojliga_matchningar_registreringar": 40,
+      "mojliga_matchningar_arbetstagare": 267
     },
     {
       "datum": "2026-10-11",
@@ -224,8 +224,8 @@
       "kommun": "Luleå",
       "registreringar": 68,
       "arbetstagare": 415,
-      "mojliga_matchningar_registreringar": 41,
-      "mojliga_matchningar_arbetstagare": 266
+      "mojliga_matchningar_registreringar": 40,
+      "mojliga_matchningar_arbetstagare": 265
     },
     {
       "datum": "2026-10-12",
@@ -240,8 +240,8 @@
       "kommun": "Luleå",
       "registreringar": 70,
       "arbetstagare": 445,
-      "mojliga_matchningar_registreringar": 42,
-      "mojliga_matchningar_arbetstagare": 276
+      "mojliga_matchningar_registreringar": 41,
+      "mojliga_matchningar_arbetstagare": 275
     },
     {
       "datum": "2026-10-13",
@@ -256,8 +256,8 @@
       "kommun": "Luleå",
       "registreringar": 71,
       "arbetstagare": 469,
-      "mojliga_matchningar_registreringar": 42,
-      "mojliga_matchningar_arbetstagare": 277
+      "mojliga_matchningar_registreringar": 41,
+      "mojliga_matchningar_arbetstagare": 276
     },
     {
       "datum": "2026-10-14",
@@ -272,8 +272,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 483,
-      "mojliga_matchningar_registreringar": 42,
-      "mojliga_matchningar_arbetstagare": 276
+      "mojliga_matchningar_registreringar": 41,
+      "mojliga_matchningar_arbetstagare": 275
     },
     {
       "datum": "2026-10-15",
@@ -288,8 +288,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 479,
-      "mojliga_matchningar_registreringar": 42,
-      "mojliga_matchningar_arbetstagare": 276
+      "mojliga_matchningar_registreringar": 41,
+      "mojliga_matchningar_arbetstagare": 275
     },
     {
       "datum": "2026-10-16",
@@ -304,8 +304,8 @@
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 486,
-      "mojliga_matchningar_registreringar": 43,
-      "mojliga_matchningar_arbetstagare": 278
+      "mojliga_matchningar_registreringar": 42,
+      "mojliga_matchningar_arbetstagare": 277
     },
     {
       "datum": "2026-10-17",
@@ -320,8 +320,8 @@
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 445,
-      "mojliga_matchningar_registreringar": 43,
-      "mojliga_matchningar_arbetstagare": 278
+      "mojliga_matchningar_registreringar": 42,
+      "mojliga_matchningar_arbetstagare": 277
     },
     {
       "datum": "2026-10-18",
@@ -336,8 +336,8 @@
       "kommun": "Luleå",
       "registreringar": 71,
       "arbetstagare": 423,
-      "mojliga_matchningar_registreringar": 43,
-      "mojliga_matchningar_arbetstagare": 278
+      "mojliga_matchningar_registreringar": 42,
+      "mojliga_matchningar_arbetstagare": 277
     },
     {
       "datum": "2026-10-19",
@@ -352,8 +352,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 424,
-      "mojliga_matchningar_registreringar": 43,
-      "mojliga_matchningar_arbetstagare": 282
+      "mojliga_matchningar_registreringar": 42,
+      "mojliga_matchningar_arbetstagare": 281
     },
     {
       "datum": "2026-10-20",
@@ -368,8 +368,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 418,
-      "mojliga_matchningar_registreringar": 45,
-      "mojliga_matchningar_arbetstagare": 282
+      "mojliga_matchningar_registreringar": 44,
+      "mojliga_matchningar_arbetstagare": 281
     },
     {
       "datum": "2026-10-21",
@@ -384,8 +384,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 420,
-      "mojliga_matchningar_registreringar": 45,
-      "mojliga_matchningar_arbetstagare": 279
+      "mojliga_matchningar_registreringar": 44,
+      "mojliga_matchningar_arbetstagare": 278
     },
     {
       "datum": "2026-10-22",
@@ -400,8 +400,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 426,
-      "mojliga_matchningar_registreringar": 45,
-      "mojliga_matchningar_arbetstagare": 282
+      "mojliga_matchningar_registreringar": 44,
+      "mojliga_matchningar_arbetstagare": 281
     },
     {
       "datum": "2026-10-23",
@@ -416,8 +416,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 424,
-      "mojliga_matchningar_registreringar": 45,
-      "mojliga_matchningar_arbetstagare": 282
+      "mojliga_matchningar_registreringar": 44,
+      "mojliga_matchningar_arbetstagare": 281
     },
     {
       "datum": "2026-10-24",
@@ -432,8 +432,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 420,
-      "mojliga_matchningar_registreringar": 45,
-      "mojliga_matchningar_arbetstagare": 281
+      "mojliga_matchningar_registreringar": 44,
+      "mojliga_matchningar_arbetstagare": 280
     },
     {
       "datum": "2026-10-25",
@@ -448,8 +448,8 @@
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 405,
-      "mojliga_matchningar_registreringar": 45,
-      "mojliga_matchningar_arbetstagare": 279
+      "mojliga_matchningar_registreringar": 44,
+      "mojliga_matchningar_arbetstagare": 278
     },
     {
       "datum": "2026-10-26",
@@ -464,8 +464,8 @@
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 417,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 288
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 287
     },
     {
       "datum": "2026-10-27",
@@ -480,8 +480,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 422,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 285
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 284
     },
     {
       "datum": "2026-10-28",
@@ -496,8 +496,8 @@
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 311
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 310
     },
     {
       "datum": "2026-10-29",
@@ -512,8 +512,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 489,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 311
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 310
     },
     {
       "datum": "2026-10-30",
@@ -528,8 +528,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 489,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 311
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 310
     },
     {
       "datum": "2026-10-31",
@@ -544,8 +544,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 484,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 310
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 309
     },
     {
       "datum": "2026-11-01",
@@ -560,8 +560,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 468,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 304
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 303
     },
     {
       "datum": "2026-11-02",
@@ -576,8 +576,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 487,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 308
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 307
     },
     {
       "datum": "2026-11-03",
@@ -592,8 +592,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 483,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 309
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 308
     },
     {
       "datum": "2026-11-04",
@@ -608,8 +608,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 480,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 308
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 307
     },
     {
       "datum": "2026-11-05",
@@ -624,8 +624,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 477,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 308
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 307
     },
     {
       "datum": "2026-11-06",
@@ -640,8 +640,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 484,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 309
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 308
     },
     {
       "datum": "2026-11-07",
@@ -656,8 +656,8 @@
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 482,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 308
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 307
     },
     {
       "datum": "2026-11-08",
@@ -672,8 +672,8 @@
       "kommun": "Luleå",
       "registreringar": 72,
       "arbetstagare": 469,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 304
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 303
     },
     {
       "datum": "2026-11-09",
@@ -688,8 +688,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 309
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 308
     },
     {
       "datum": "2026-11-10",
@@ -704,8 +704,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 511,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 312
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 311
     },
     {
       "datum": "2026-11-11",
@@ -720,8 +720,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 511,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 311
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 310
     },
     {
       "datum": "2026-11-12",
@@ -736,8 +736,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 510,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 311
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 310
     },
     {
       "datum": "2026-11-13",
@@ -752,8 +752,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 511,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 310
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 309
     },
     {
       "datum": "2026-11-14",
@@ -768,8 +768,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 490,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 310
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 309
     },
     {
       "datum": "2026-11-15",
@@ -784,8 +784,8 @@
       "kommun": "Luleå",
       "registreringar": 73,
       "arbetstagare": 479,
-      "mojliga_matchningar_registreringar": 46,
-      "mojliga_matchningar_arbetstagare": 309
+      "mojliga_matchningar_registreringar": 45,
+      "mojliga_matchningar_arbetstagare": 308
     },
     {
       "datum": "2026-11-16",
@@ -800,8 +800,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 515,
-      "mojliga_matchningar_registreringar": 47,
-      "mojliga_matchningar_arbetstagare": 319
+      "mojliga_matchningar_registreringar": 46,
+      "mojliga_matchningar_arbetstagare": 318
     },
     {
       "datum": "2026-11-17",
@@ -816,8 +816,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 47,
-      "mojliga_matchningar_arbetstagare": 320
+      "mojliga_matchningar_registreringar": 46,
+      "mojliga_matchningar_arbetstagare": 319
     },
     {
       "datum": "2026-11-18",
@@ -832,8 +832,8 @@
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 493,
-      "mojliga_matchningar_registreringar": 48,
-      "mojliga_matchningar_arbetstagare": 323
+      "mojliga_matchningar_registreringar": 47,
+      "mojliga_matchningar_arbetstagare": 322
     },
     {
       "datum": "2026-11-19",
@@ -848,8 +848,8 @@
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 476,
-      "mojliga_matchningar_registreringar": 48,
-      "mojliga_matchningar_arbetstagare": 321
+      "mojliga_matchningar_registreringar": 47,
+      "mojliga_matchningar_arbetstagare": 320
     },
     {
       "datum": "2026-11-20",
@@ -864,8 +864,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 473,
-      "mojliga_matchningar_registreringar": 48,
-      "mojliga_matchningar_arbetstagare": 321
+      "mojliga_matchningar_registreringar": 47,
+      "mojliga_matchningar_arbetstagare": 320
     },
     {
       "datum": "2026-11-21",
@@ -880,8 +880,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 465,
-      "mojliga_matchningar_registreringar": 47,
-      "mojliga_matchningar_arbetstagare": 316
+      "mojliga_matchningar_registreringar": 46,
+      "mojliga_matchningar_arbetstagare": 315
     },
     {
       "datum": "2026-11-22",
@@ -896,8 +896,8 @@
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 453,
-      "mojliga_matchningar_registreringar": 48,
-      "mojliga_matchningar_arbetstagare": 315
+      "mojliga_matchningar_registreringar": 47,
+      "mojliga_matchningar_arbetstagare": 314
     },
     {
       "datum": "2026-11-23",
@@ -912,8 +912,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 503,
-      "mojliga_matchningar_registreringar": 49,
-      "mojliga_matchningar_arbetstagare": 325
+      "mojliga_matchningar_registreringar": 48,
+      "mojliga_matchningar_arbetstagare": 324
     },
     {
       "datum": "2026-11-24",
@@ -928,8 +928,8 @@
       "kommun": "Luleå",
       "registreringar": 81,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 50,
-      "mojliga_matchningar_arbetstagare": 331
+      "mojliga_matchningar_registreringar": 49,
+      "mojliga_matchningar_arbetstagare": 330
     },
     {
       "datum": "2026-11-25",
@@ -944,8 +944,8 @@
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 525,
-      "mojliga_matchningar_registreringar": 50,
-      "mojliga_matchningar_arbetstagare": 329
+      "mojliga_matchningar_registreringar": 49,
+      "mojliga_matchningar_arbetstagare": 328
     },
     {
       "datum": "2026-11-26",
@@ -960,8 +960,8 @@
       "kommun": "Luleå",
       "registreringar": 81,
       "arbetstagare": 520,
-      "mojliga_matchningar_registreringar": 50,
-      "mojliga_matchningar_arbetstagare": 329
+      "mojliga_matchningar_registreringar": 49,
+      "mojliga_matchningar_arbetstagare": 328
     },
     {
       "datum": "2026-11-27",
@@ -976,8 +976,8 @@
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 51,
-      "mojliga_matchningar_arbetstagare": 332
+      "mojliga_matchningar_registreringar": 50,
+      "mojliga_matchningar_arbetstagare": 331
     },
     {
       "datum": "2026-11-28",
@@ -992,8 +992,8 @@
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 521,
-      "mojliga_matchningar_registreringar": 51,
-      "mojliga_matchningar_arbetstagare": 330
+      "mojliga_matchningar_registreringar": 50,
+      "mojliga_matchningar_arbetstagare": 329
     },
     {
       "datum": "2026-11-29",
@@ -1008,8 +1008,8 @@
       "kommun": "Luleå",
       "registreringar": 80,
       "arbetstagare": 501,
-      "mojliga_matchningar_registreringar": 51,
-      "mojliga_matchningar_arbetstagare": 324
+      "mojliga_matchningar_registreringar": 50,
+      "mojliga_matchningar_arbetstagare": 323
     },
     {
       "datum": "2026-11-30",
@@ -1024,8 +1024,8 @@
       "kommun": "Luleå",
       "registreringar": 82,
       "arbetstagare": 506,
-      "mojliga_matchningar_registreringar": 52,
-      "mojliga_matchningar_arbetstagare": 327
+      "mojliga_matchningar_registreringar": 51,
+      "mojliga_matchningar_arbetstagare": 326
     },
     {
       "datum": "2026-12-01",
@@ -1040,8 +1040,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 508,
-      "mojliga_matchningar_registreringar": 52,
-      "mojliga_matchningar_arbetstagare": 340
+      "mojliga_matchningar_registreringar": 51,
+      "mojliga_matchningar_arbetstagare": 339
     },
     {
       "datum": "2026-12-02",
@@ -1056,8 +1056,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 508,
-      "mojliga_matchningar_registreringar": 52,
-      "mojliga_matchningar_arbetstagare": 340
+      "mojliga_matchningar_registreringar": 51,
+      "mojliga_matchningar_arbetstagare": 339
     },
     {
       "datum": "2026-12-03",
@@ -1072,8 +1072,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 505,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 339
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 338
     },
     {
       "datum": "2026-12-04",
@@ -1088,8 +1088,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 508,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 342
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 341
     },
     {
       "datum": "2026-12-05",
@@ -1104,8 +1104,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 495,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 335
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 334
     },
     {
       "datum": "2026-12-06",
@@ -1120,8 +1120,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 478,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 333
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 332
     },
     {
       "datum": "2026-12-07",
@@ -1136,8 +1136,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 506,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 346
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 345
     },
     {
       "datum": "2026-12-08",
@@ -1152,8 +1152,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 346
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 345
     },
     {
       "datum": "2026-12-09",
@@ -1168,8 +1168,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 523,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 345
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 344
     },
     {
       "datum": "2026-12-10",
@@ -1184,8 +1184,8 @@
       "kommun": "Luleå",
       "registreringar": 79,
       "arbetstagare": 521,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 343
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 342
     },
     {
       "datum": "2026-12-11",
@@ -1200,8 +1200,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 516,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 341
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 340
     },
     {
       "datum": "2026-12-12",
@@ -1216,8 +1216,8 @@
       "kommun": "Luleå",
       "registreringar": 78,
       "arbetstagare": 519,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 344
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 343
     },
     {
       "datum": "2026-12-13",
@@ -1232,8 +1232,8 @@
       "kommun": "Luleå",
       "registreringar": 75,
       "arbetstagare": 501,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 344
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 343
     },
     {
       "datum": "2026-12-14",
@@ -1248,8 +1248,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 517,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 352
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 351
     },
     {
       "datum": "2026-12-15",
@@ -1264,8 +1264,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 512,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 348
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 347
     },
     {
       "datum": "2026-12-16",
@@ -1280,8 +1280,8 @@
       "kommun": "Luleå",
       "registreringar": 76,
       "arbetstagare": 496,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 348
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 347
     },
     {
       "datum": "2026-12-17",
@@ -1296,8 +1296,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 497,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 349
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 348
     },
     {
       "datum": "2026-12-18",
@@ -1312,8 +1312,8 @@
       "kommun": "Luleå",
       "registreringar": 77,
       "arbetstagare": 491,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 350
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 349
     },
     {
       "datum": "2026-12-19",
@@ -1328,8 +1328,8 @@
       "kommun": "Luleå",
       "registreringar": 74,
       "arbetstagare": 436,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 346
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 345
     },
     {
       "datum": "2026-12-20",
@@ -1344,8 +1344,8 @@
       "kommun": "Luleå",
       "registreringar": 65,
       "arbetstagare": 396,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 346
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 345
     },
     {
       "datum": "2026-12-21",
@@ -1360,8 +1360,8 @@
       "kommun": "Luleå",
       "registreringar": 57,
       "arbetstagare": 371,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 346
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 345
     },
     {
       "datum": "2026-12-22",
@@ -1376,8 +1376,8 @@
       "kommun": "Luleå",
       "registreringar": 57,
       "arbetstagare": 369,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 344
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 343
     },
     {
       "datum": "2026-12-23",
@@ -1392,8 +1392,8 @@
       "kommun": "Luleå",
       "registreringar": 56,
       "arbetstagare": 349,
-      "mojliga_matchningar_registreringar": 54,
-      "mojliga_matchningar_arbetstagare": 333
+      "mojliga_matchningar_registreringar": 53,
+      "mojliga_matchningar_arbetstagare": 332
     },
     {
       "datum": "2026-12-24",
@@ -1408,8 +1408,8 @@
       "kommun": "Luleå",
       "registreringar": 53,
       "arbetstagare": 329,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 329
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 328
     },
     {
       "datum": "2026-12-25",
@@ -1424,8 +1424,8 @@
       "kommun": "Luleå",
       "registreringar": 53,
       "arbetstagare": 329,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 329
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 328
     },
     {
       "datum": "2026-12-26",
@@ -1440,8 +1440,8 @@
       "kommun": "Luleå",
       "registreringar": 53,
       "arbetstagare": 326,
-      "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 326
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 325
     },
     {
       "datum": "2026-12-27",
@@ -1456,8 +1456,24 @@
       "kommun": "Luleå",
       "registreringar": 53,
       "arbetstagare": 326,
+      "mojliga_matchningar_registreringar": 52,
+      "mojliga_matchningar_arbetstagare": 325
+    },
+    {
+      "datum": "2026-12-28",
+      "kommun": "Boden",
+      "registreringar": 214,
+      "arbetstagare": 3038,
+      "mojliga_matchningar_registreringar": 214,
+      "mojliga_matchningar_arbetstagare": 3038
+    },
+    {
+      "datum": "2026-12-28",
+      "kommun": "Luleå",
+      "registreringar": 54,
+      "arbetstagare": 331,
       "mojliga_matchningar_registreringar": 53,
-      "mojliga_matchningar_arbetstagare": 326
+      "mojliga_matchningar_arbetstagare": 330
     }
   ]
 }

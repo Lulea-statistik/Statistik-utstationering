@@ -1,6 +1,6 @@
 {
-  "datum": "2026-12-28",
-  "ordinarie_fil_sha256": "041cb1b42517d9c6f3981617caea98772bc12ed3a8c33e3e17cf953bec1ae542",
+  "datum": "2026-12-29",
+  "ordinarie_fil_sha256": "9d519133222ee40aadb63fec61b0b3bbca17c060187b54ef920409df23df8c47",
   "status": "avstamd_full_matchning",
   "aktiva_branscher": {
     "Luleå": [
@@ -47,16 +47,16 @@
   "tackning": {
     "Luleå": {
       "totalt": {
-        "registreringar": 54,
-        "arbetstagare": 331
+        "registreringar": 53,
+        "arbetstagare": 330
       },
       "matchat": {
-        "registreringar": 54,
-        "arbetstagare": 331
+        "registreringar": 53,
+        "arbetstagare": 330
       },
       "kand_bransch": {
-        "registreringar": 50,
-        "arbetstagare": 318
+        "registreringar": 49,
+        "arbetstagare": 317
       },
       "bransch_saknas_00": {
         "registreringar": 4,
@@ -71,19 +71,19 @@
     "Boden": {
       "totalt": {
         "registreringar": 214,
-        "arbetstagare": 3038
+        "arbetstagare": 3034
       },
       "matchat": {
         "registreringar": 214,
-        "arbetstagare": 3038
+        "arbetstagare": 3034
       },
       "kand_bransch": {
         "registreringar": 178,
-        "arbetstagare": 2615
+        "arbetstagare": 2612
       },
       "bransch_saknas_00": {
         "registreringar": 36,
-        "arbetstagare": 423
+        "arbetstagare": 422
       },
       "ej_matchat": {
         "registreringar": 0,
@@ -95,23 +95,23 @@
   "kallreferenser": {
     "Luleå": {
       "typ": "slutbaslinje",
-      "tid": "2026-12-28T15:11:27.298766+01:00",
+      "tid": "2026-12-29T14:31:27.435735+01:00",
       "status": "avstamd",
       "klassificerat": {
-        "registreringar": 54,
-        "arbetstagare": 331
+        "registreringar": 53,
+        "arbetstagare": 330
       }
     },
     "Boden": {
       "typ": "slutbaslinje",
-      "tid": "2026-12-28T15:13:59.479364+01:00",
+      "tid": "2026-12-29T14:33:59.216814+01:00",
       "status": "avstamd",
       "klassificerat": {
         "registreringar": 214,
-        "arbetstagare": 3038
+        "arbetstagare": 3034
       }
     }
   },
   "metod": "Bransch observerad vid separat dagsinsamling; antal från ordinarie snapshot. Ej matchade har ingen branschkod.",
-  "branschfil_sha256": "84ac102d16337a755f19e9337c7df586c29a92a8088053cce41aa8c730e0d4ec"
+  "branschfil_sha256": "7c377063dc67d00743137c0372c1e68c45ac4f09687290684a191a54663790e0"
 }
