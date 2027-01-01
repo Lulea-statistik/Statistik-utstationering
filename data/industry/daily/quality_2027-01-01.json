@@ -1,0 +1,113 @@
+{
+  "datum": "2027-01-01",
+  "ordinarie_fil_sha256": "1fbf9d6429ba51d2e696c9f05632b69f9128fb7fd40c8bb4c561a4e3cdf7b862",
+  "status": "avstamd_full_matchning",
+  "aktiva_branscher": {
+    "Luleå": [
+      "00",
+      "09",
+      "24",
+      "28",
+      "33",
+      "41",
+      "42",
+      "43",
+      "62",
+      "70",
+      "71",
+      "74",
+      "78",
+      "82"
+    ],
+    "Boden": [
+      "00",
+      "15",
+      "25",
+      "28",
+      "33",
+      "35",
+      "41",
+      "42",
+      "43",
+      "49",
+      "61",
+      "62",
+      "70",
+      "71",
+      "74",
+      "77",
+      "78",
+      "82"
+    ]
+  },
+  "tackning": {
+    "Luleå": {
+      "totalt": {
+        "registreringar": 41,
+        "arbetstagare": 292
+      },
+      "matchat": {
+        "registreringar": 41,
+        "arbetstagare": 292
+      },
+      "kand_bransch": {
+        "registreringar": 38,
+        "arbetstagare": 282
+      },
+      "bransch_saknas_00": {
+        "registreringar": 3,
+        "arbetstagare": 10
+      },
+      "ej_matchat": {
+        "registreringar": 0,
+        "arbetstagare": 0
+      },
+      "andel_matchade_arbetstagare": 1.0
+    },
+    "Boden": {
+      "totalt": {
+        "registreringar": 141,
+        "arbetstagare": 1823
+      },
+      "matchat": {
+        "registreringar": 141,
+        "arbetstagare": 1823
+      },
+      "kand_bransch": {
+        "registreringar": 119,
+        "arbetstagare": 1507
+      },
+      "bransch_saknas_00": {
+        "registreringar": 22,
+        "arbetstagare": 316
+      },
+      "ej_matchat": {
+        "registreringar": 0,
+        "arbetstagare": 0
+      },
+      "andel_matchade_arbetstagare": 1.0
+    }
+  },
+  "kallreferenser": {
+    "Luleå": {
+      "typ": "slutbaslinje",
+      "tid": "2027-01-01T14:38:23.736977+01:00",
+      "status": "avstamd",
+      "klassificerat": {
+        "registreringar": 41,
+        "arbetstagare": 292
+      }
+    },
+    "Boden": {
+      "typ": "slutbaslinje",
+      "tid": "2027-01-01T14:40:26.142878+01:00",
+      "status": "avstamd",
+      "klassificerat": {
+        "registreringar": 141,
+        "arbetstagare": 1823
+      }
+    }
+  },
+  "metod": "Bransch observerad vid separat dagsinsamling; antal från ordinarie snapshot. Ej matchade har ingen branschkod.",
+  "branschfil_sha256": "a94a29b02c3c186f0cc1c107f02c3ed12d21a2fc855ce6af749492ebe39cb65b"
+}
