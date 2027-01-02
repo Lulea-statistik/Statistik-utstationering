@@ -1,5 +1,5 @@
 {
-  "observerad_branchtidpunkt": "2027-01-01",
+  "observerad_branchtidpunkt": "2027-01-02",
   "metod": "Exakt gruppidentitet mot dagens verifierade källmapping. Kandidater, inte historiskt verifierade branscher.",
   "historiska_rader_med_ogiltigt_datum_eller_antal": 0,
   "per_dag_kommun": [
@@ -8,8 +8,8 @@
       "kommun": "Boden",
       "registreringar": 251,
       "arbetstagare": 3314,
-      "mojliga_matchningar_registreringar": 109,
-      "mojliga_matchningar_arbetstagare": 2054
+      "mojliga_matchningar_registreringar": 110,
+      "mojliga_matchningar_arbetstagare": 2072
     },
     {
       "datum": "2026-09-28",
@@ -24,8 +24,8 @@
       "kommun": "Boden",
       "registreringar": 251,
       "arbetstagare": 3342,
-      "mojliga_matchningar_registreringar": 110,
-      "mojliga_matchningar_arbetstagare": 2088
+      "mojliga_matchningar_registreringar": 111,
+      "mojliga_matchningar_arbetstagare": 2106
     },
     {
       "datum": "2026-09-29",
@@ -40,8 +40,8 @@
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3358,
-      "mojliga_matchningar_registreringar": 110,
-      "mojliga_matchningar_arbetstagare": 2087
+      "mojliga_matchningar_registreringar": 111,
+      "mojliga_matchningar_arbetstagare": 2105
     },
     {
       "datum": "2026-09-30",
@@ -56,8 +56,8 @@
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3333,
-      "mojliga_matchningar_registreringar": 112,
-      "mojliga_matchningar_arbetstagare": 2128
+      "mojliga_matchningar_registreringar": 113,
+      "mojliga_matchningar_arbetstagare": 2146
     },
     {
       "datum": "2026-10-01",
@@ -72,8 +72,8 @@
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3360,
-      "mojliga_matchningar_registreringar": 112,
-      "mojliga_matchningar_arbetstagare": 2135
+      "mojliga_matchningar_registreringar": 113,
+      "mojliga_matchningar_arbetstagare": 2153
     },
     {
       "datum": "2026-10-02",
@@ -88,8 +88,8 @@
       "kommun": "Boden",
       "registreringar": 236,
       "arbetstagare": 3324,
-      "mojliga_matchningar_registreringar": 112,
-      "mojliga_matchningar_arbetstagare": 2126
+      "mojliga_matchningar_registreringar": 113,
+      "mojliga_matchningar_arbetstagare": 2144
     },
     {
       "datum": "2026-10-03",
@@ -104,8 +104,8 @@
       "kommun": "Boden",
       "registreringar": 237,
       "arbetstagare": 3298,
-      "mojliga_matchningar_registreringar": 112,
-      "mojliga_matchningar_arbetstagare": 2123
+      "mojliga_matchningar_registreringar": 113,
+      "mojliga_matchningar_arbetstagare": 2135
     },
     {
       "datum": "2026-10-04",
@@ -120,8 +120,8 @@
       "kommun": "Boden",
       "registreringar": 238,
       "arbetstagare": 3380,
-      "mojliga_matchningar_registreringar": 112,
-      "mojliga_matchningar_arbetstagare": 2165
+      "mojliga_matchningar_registreringar": 113,
+      "mojliga_matchningar_arbetstagare": 2177
     },
     {
       "datum": "2026-10-05",
@@ -136,8 +136,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3426,
-      "mojliga_matchningar_registreringar": 114,
-      "mojliga_matchningar_arbetstagare": 2185
+      "mojliga_matchningar_registreringar": 115,
+      "mojliga_matchningar_arbetstagare": 2197
     },
     {
       "datum": "2026-10-06",
@@ -152,8 +152,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3435,
-      "mojliga_matchningar_registreringar": 114,
-      "mojliga_matchningar_arbetstagare": 2192
+      "mojliga_matchningar_registreringar": 115,
+      "mojliga_matchningar_arbetstagare": 2204
     },
     {
       "datum": "2026-10-07",
@@ -168,8 +168,8 @@
       "kommun": "Boden",
       "registreringar": 246,
       "arbetstagare": 3444,
-      "mojliga_matchningar_registreringar": 114,
-      "mojliga_matchningar_arbetstagare": 2192
+      "mojliga_matchningar_registreringar": 115,
+      "mojliga_matchningar_arbetstagare": 2204
     },
     {
       "datum": "2026-10-08",
@@ -184,8 +184,8 @@
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3461,
-      "mojliga_matchningar_registreringar": 113,
-      "mojliga_matchningar_arbetstagare": 2207
+      "mojliga_matchningar_registreringar": 114,
+      "mojliga_matchningar_arbetstagare": 2219
     },
     {
       "datum": "2026-10-09",
@@ -200,8 +200,8 @@
       "kommun": "Boden",
       "registreringar": 240,
       "arbetstagare": 3438,
-      "mojliga_matchningar_registreringar": 112,
-      "mojliga_matchningar_arbetstagare": 2204
+      "mojliga_matchningar_registreringar": 113,
+      "mojliga_matchningar_arbetstagare": 2218
     },
     {
       "datum": "2026-10-10",
@@ -216,8 +216,8 @@
       "kommun": "Boden",
       "registreringar": 241,
       "arbetstagare": 3441,
-      "mojliga_matchningar_registreringar": 112,
-      "mojliga_matchningar_arbetstagare": 2209
+      "mojliga_matchningar_registreringar": 113,
+      "mojliga_matchningar_arbetstagare": 2223
     },
     {
       "datum": "2026-10-11",
@@ -232,8 +232,8 @@
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3479,
-      "mojliga_matchningar_registreringar": 115,
-      "mojliga_matchningar_arbetstagare": 2229
+      "mojliga_matchningar_registreringar": 116,
+      "mojliga_matchningar_arbetstagare": 2243
     },
     {
       "datum": "2026-10-12",
@@ -248,8 +248,8 @@
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3506,
-      "mojliga_matchningar_registreringar": 115,
-      "mojliga_matchningar_arbetstagare": 2230
+      "mojliga_matchningar_registreringar": 116,
+      "mojliga_matchningar_arbetstagare": 2244
     },
     {
       "datum": "2026-10-13",
@@ -264,8 +264,8 @@
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3520,
-      "mojliga_matchningar_registreringar": 117,
-      "mojliga_matchningar_arbetstagare": 2230
+      "mojliga_matchningar_registreringar": 118,
+      "mojliga_matchningar_arbetstagare": 2244
     },
     {
       "datum": "2026-10-14",
@@ -280,8 +280,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3535,
-      "mojliga_matchningar_registreringar": 117,
-      "mojliga_matchningar_arbetstagare": 2239
+      "mojliga_matchningar_registreringar": 118,
+      "mojliga_matchningar_arbetstagare": 2253
     },
     {
       "datum": "2026-10-15",
@@ -296,8 +296,8 @@
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3522,
-      "mojliga_matchningar_registreringar": 118,
-      "mojliga_matchningar_arbetstagare": 2250
+      "mojliga_matchningar_registreringar": 119,
+      "mojliga_matchningar_arbetstagare": 2264
     },
     {
       "datum": "2026-10-16",
@@ -312,8 +312,8 @@
       "kommun": "Boden",
       "registreringar": 240,
       "arbetstagare": 3507,
-      "mojliga_matchningar_registreringar": 118,
-      "mojliga_matchningar_arbetstagare": 2259
+      "mojliga_matchningar_registreringar": 119,
+      "mojliga_matchningar_arbetstagare": 2275
     },
     {
       "datum": "2026-10-17",
@@ -328,8 +328,8 @@
       "kommun": "Boden",
       "registreringar": 240,
       "arbetstagare": 3508,
-      "mojliga_matchningar_registreringar": 118,
-      "mojliga_matchningar_arbetstagare": 2259
+      "mojliga_matchningar_registreringar": 119,
+      "mojliga_matchningar_arbetstagare": 2273
     },
     {
       "datum": "2026-10-18",
@@ -344,8 +344,8 @@
       "kommun": "Boden",
       "registreringar": 241,
       "arbetstagare": 3584,
-      "mojliga_matchningar_registreringar": 119,
-      "mojliga_matchningar_arbetstagare": 2286
+      "mojliga_matchningar_registreringar": 120,
+      "mojliga_matchningar_arbetstagare": 2300
     },
     {
       "datum": "2026-10-19",
@@ -360,8 +360,8 @@
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3593,
-      "mojliga_matchningar_registreringar": 119,
-      "mojliga_matchningar_arbetstagare": 2296
+      "mojliga_matchningar_registreringar": 120,
+      "mojliga_matchningar_arbetstagare": 2310
     },
     {
       "datum": "2026-10-20",
@@ -376,8 +376,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3593,
-      "mojliga_matchningar_registreringar": 119,
-      "mojliga_matchningar_arbetstagare": 2291
+      "mojliga_matchningar_registreringar": 120,
+      "mojliga_matchningar_arbetstagare": 2305
     },
     {
       "datum": "2026-10-21",
@@ -392,8 +392,8 @@
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3592,
-      "mojliga_matchningar_registreringar": 119,
-      "mojliga_matchningar_arbetstagare": 2291
+      "mojliga_matchningar_registreringar": 120,
+      "mojliga_matchningar_arbetstagare": 2305
     },
     {
       "datum": "2026-10-22",
@@ -408,8 +408,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3604,
-      "mojliga_matchningar_registreringar": 119,
-      "mojliga_matchningar_arbetstagare": 2302
+      "mojliga_matchningar_registreringar": 120,
+      "mojliga_matchningar_arbetstagare": 2316
     },
     {
       "datum": "2026-10-23",
@@ -424,8 +424,8 @@
       "kommun": "Boden",
       "registreringar": 246,
       "arbetstagare": 3614,
-      "mojliga_matchningar_registreringar": 120,
-      "mojliga_matchningar_arbetstagare": 2319
+      "mojliga_matchningar_registreringar": 121,
+      "mojliga_matchningar_arbetstagare": 2333
     },
     {
       "datum": "2026-10-24",
@@ -440,8 +440,8 @@
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3598,
-      "mojliga_matchningar_registreringar": 119,
-      "mojliga_matchningar_arbetstagare": 2303
+      "mojliga_matchningar_registreringar": 120,
+      "mojliga_matchningar_arbetstagare": 2314
     },
     {
       "datum": "2026-10-25",
@@ -456,8 +456,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3637,
-      "mojliga_matchningar_registreringar": 119,
-      "mojliga_matchningar_arbetstagare": 2323
+      "mojliga_matchningar_registreringar": 120,
+      "mojliga_matchningar_arbetstagare": 2330
     },
     {
       "datum": "2026-10-26",
@@ -472,8 +472,8 @@
       "kommun": "Boden",
       "registreringar": 246,
       "arbetstagare": 3637,
-      "mojliga_matchningar_registreringar": 121,
-      "mojliga_matchningar_arbetstagare": 2347
+      "mojliga_matchningar_registreringar": 122,
+      "mojliga_matchningar_arbetstagare": 2353
     },
     {
       "datum": "2026-10-27",
@@ -488,8 +488,8 @@
       "kommun": "Boden",
       "registreringar": 249,
       "arbetstagare": 3667,
-      "mojliga_matchningar_registreringar": 121,
-      "mojliga_matchningar_arbetstagare": 2351
+      "mojliga_matchningar_registreringar": 122,
+      "mojliga_matchningar_arbetstagare": 2357
     },
     {
       "datum": "2026-10-28",
@@ -504,8 +504,8 @@
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3672,
-      "mojliga_matchningar_registreringar": 122,
-      "mojliga_matchningar_arbetstagare": 2353
+      "mojliga_matchningar_registreringar": 123,
+      "mojliga_matchningar_arbetstagare": 2359
     },
     {
       "datum": "2026-10-29",
@@ -520,8 +520,8 @@
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3678,
-      "mojliga_matchningar_registreringar": 122,
-      "mojliga_matchningar_arbetstagare": 2362
+      "mojliga_matchningar_registreringar": 123,
+      "mojliga_matchningar_arbetstagare": 2368
     },
     {
       "datum": "2026-10-30",
@@ -536,8 +536,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3642,
-      "mojliga_matchningar_registreringar": 120,
-      "mojliga_matchningar_arbetstagare": 2341
+      "mojliga_matchningar_registreringar": 121,
+      "mojliga_matchningar_arbetstagare": 2350
     },
     {
       "datum": "2026-10-31",
@@ -552,8 +552,8 @@
       "kommun": "Boden",
       "registreringar": 241,
       "arbetstagare": 3579,
-      "mojliga_matchningar_registreringar": 121,
-      "mojliga_matchningar_arbetstagare": 2310
+      "mojliga_matchningar_registreringar": 122,
+      "mojliga_matchningar_arbetstagare": 2319
     },
     {
       "datum": "2026-11-01",
@@ -568,8 +568,8 @@
       "kommun": "Boden",
       "registreringar": 245,
       "arbetstagare": 3675,
-      "mojliga_matchningar_registreringar": 123,
-      "mojliga_matchningar_arbetstagare": 2369
+      "mojliga_matchningar_registreringar": 124,
+      "mojliga_matchningar_arbetstagare": 2378
     },
     {
       "datum": "2026-11-02",
@@ -584,8 +584,8 @@
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3675,
-      "mojliga_matchningar_registreringar": 123,
-      "mojliga_matchningar_arbetstagare": 2372
+      "mojliga_matchningar_registreringar": 124,
+      "mojliga_matchningar_arbetstagare": 2381
     },
     {
       "datum": "2026-11-03",
@@ -600,8 +600,8 @@
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3674,
-      "mojliga_matchningar_registreringar": 123,
-      "mojliga_matchningar_arbetstagare": 2368
+      "mojliga_matchningar_registreringar": 124,
+      "mojliga_matchningar_arbetstagare": 2377
     },
     {
       "datum": "2026-11-04",
@@ -616,8 +616,8 @@
       "kommun": "Boden",
       "registreringar": 243,
       "arbetstagare": 3682,
-      "mojliga_matchningar_registreringar": 123,
-      "mojliga_matchningar_arbetstagare": 2372
+      "mojliga_matchningar_registreringar": 124,
+      "mojliga_matchningar_arbetstagare": 2381
     },
     {
       "datum": "2026-11-05",
@@ -632,8 +632,8 @@
       "kommun": "Boden",
       "registreringar": 244,
       "arbetstagare": 3688,
-      "mojliga_matchningar_registreringar": 123,
-      "mojliga_matchningar_arbetstagare": 2378
+      "mojliga_matchningar_registreringar": 124,
+      "mojliga_matchningar_arbetstagare": 2387
     },
     {
       "datum": "2026-11-06",
@@ -648,8 +648,8 @@
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3682,
-      "mojliga_matchningar_registreringar": 123,
-      "mojliga_matchningar_arbetstagare": 2373
+      "mojliga_matchningar_registreringar": 124,
+      "mojliga_matchningar_arbetstagare": 2387
     },
     {
       "datum": "2026-11-07",
@@ -664,8 +664,8 @@
       "kommun": "Boden",
       "registreringar": 242,
       "arbetstagare": 3693,
-      "mojliga_matchningar_registreringar": 123,
-      "mojliga_matchningar_arbetstagare": 2390
+      "mojliga_matchningar_registreringar": 124,
+      "mojliga_matchningar_arbetstagare": 2405
     },
     {
       "datum": "2026-11-08",
@@ -680,8 +680,8 @@
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3792,
-      "mojliga_matchningar_registreringar": 127,
-      "mojliga_matchningar_arbetstagare": 2458
+      "mojliga_matchningar_registreringar": 128,
+      "mojliga_matchningar_arbetstagare": 2473
     },
     {
       "datum": "2026-11-09",
@@ -696,8 +696,8 @@
       "kommun": "Boden",
       "registreringar": 252,
       "arbetstagare": 3776,
-      "mojliga_matchningar_registreringar": 126,
-      "mojliga_matchningar_arbetstagare": 2442
+      "mojliga_matchningar_registreringar": 127,
+      "mojliga_matchningar_arbetstagare": 2457
     },
     {
       "datum": "2026-11-10",
@@ -712,8 +712,8 @@
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3820,
-      "mojliga_matchningar_registreringar": 128,
-      "mojliga_matchningar_arbetstagare": 2492
+      "mojliga_matchningar_registreringar": 129,
+      "mojliga_matchningar_arbetstagare": 2507
     },
     {
       "datum": "2026-11-11",
@@ -728,8 +728,8 @@
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3931,
-      "mojliga_matchningar_registreringar": 128,
-      "mojliga_matchningar_arbetstagare": 2597
+      "mojliga_matchningar_registreringar": 129,
+      "mojliga_matchningar_arbetstagare": 2612
     },
     {
       "datum": "2026-11-12",
@@ -744,8 +744,8 @@
       "kommun": "Boden",
       "registreringar": 256,
       "arbetstagare": 3934,
-      "mojliga_matchningar_registreringar": 129,
-      "mojliga_matchningar_arbetstagare": 2600
+      "mojliga_matchningar_registreringar": 130,
+      "mojliga_matchningar_arbetstagare": 2615
     },
     {
       "datum": "2026-11-13",
@@ -760,8 +760,8 @@
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3924,
-      "mojliga_matchningar_registreringar": 129,
-      "mojliga_matchningar_arbetstagare": 2594
+      "mojliga_matchningar_registreringar": 130,
+      "mojliga_matchningar_arbetstagare": 2609
     },
     {
       "datum": "2026-11-14",
@@ -776,8 +776,8 @@
       "kommun": "Boden",
       "registreringar": 253,
       "arbetstagare": 3904,
-      "mojliga_matchningar_registreringar": 128,
-      "mojliga_matchningar_arbetstagare": 2585
+      "mojliga_matchningar_registreringar": 129,
+      "mojliga_matchningar_arbetstagare": 2597
     },
     {
       "datum": "2026-11-15",
@@ -792,8 +792,8 @@
       "kommun": "Boden",
       "registreringar": 260,
       "arbetstagare": 4035,
-      "mojliga_matchningar_registreringar": 131,
-      "mojliga_matchningar_arbetstagare": 2656
+      "mojliga_matchningar_registreringar": 132,
+      "mojliga_matchningar_arbetstagare": 2667
     },
     {
       "datum": "2026-11-16",
@@ -808,8 +808,8 @@
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4038,
-      "mojliga_matchningar_registreringar": 131,
-      "mojliga_matchningar_arbetstagare": 2658
+      "mojliga_matchningar_registreringar": 132,
+      "mojliga_matchningar_arbetstagare": 2669
     },
     {
       "datum": "2026-11-17",
@@ -824,8 +824,8 @@
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4036,
-      "mojliga_matchningar_registreringar": 130,
-      "mojliga_matchningar_arbetstagare": 2644
+      "mojliga_matchningar_registreringar": 131,
+      "mojliga_matchningar_arbetstagare": 2655
     },
     {
       "datum": "2026-11-18",
@@ -840,8 +840,8 @@
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 4034,
-      "mojliga_matchningar_registreringar": 132,
-      "mojliga_matchningar_arbetstagare": 2670
+      "mojliga_matchningar_registreringar": 133,
+      "mojliga_matchningar_arbetstagare": 2680
     },
     {
       "datum": "2026-11-19",
@@ -856,8 +856,8 @@
       "kommun": "Boden",
       "registreringar": 266,
       "arbetstagare": 4052,
-      "mojliga_matchningar_registreringar": 134,
-      "mojliga_matchningar_arbetstagare": 2678
+      "mojliga_matchningar_registreringar": 135,
+      "mojliga_matchningar_arbetstagare": 2688
     },
     {
       "datum": "2026-11-20",
@@ -872,8 +872,8 @@
       "kommun": "Boden",
       "registreringar": 261,
       "arbetstagare": 4042,
-      "mojliga_matchningar_registreringar": 133,
-      "mojliga_matchningar_arbetstagare": 2674
+      "mojliga_matchningar_registreringar": 134,
+      "mojliga_matchningar_arbetstagare": 2684
     },
     {
       "datum": "2026-11-21",
@@ -888,8 +888,8 @@
       "kommun": "Boden",
       "registreringar": 260,
       "arbetstagare": 4027,
-      "mojliga_matchningar_registreringar": 133,
-      "mojliga_matchningar_arbetstagare": 2668
+      "mojliga_matchningar_registreringar": 134,
+      "mojliga_matchningar_arbetstagare": 2680
     },
     {
       "datum": "2026-11-22",
@@ -904,8 +904,8 @@
       "kommun": "Boden",
       "registreringar": 264,
       "arbetstagare": 4095,
-      "mojliga_matchningar_registreringar": 134,
-      "mojliga_matchningar_arbetstagare": 2701
+      "mojliga_matchningar_registreringar": 135,
+      "mojliga_matchningar_arbetstagare": 2714
     },
     {
       "datum": "2026-11-23",
@@ -920,8 +920,8 @@
       "kommun": "Boden",
       "registreringar": 266,
       "arbetstagare": 4114,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2716
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2729
     },
     {
       "datum": "2026-11-24",
@@ -936,8 +936,8 @@
       "kommun": "Boden",
       "registreringar": 267,
       "arbetstagare": 4102,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2706
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2719
     },
     {
       "datum": "2026-11-25",
@@ -952,8 +952,8 @@
       "kommun": "Boden",
       "registreringar": 268,
       "arbetstagare": 4101,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2696
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2709
     },
     {
       "datum": "2026-11-26",
@@ -968,8 +968,8 @@
       "kommun": "Boden",
       "registreringar": 267,
       "arbetstagare": 4087,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2692
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2705
     },
     {
       "datum": "2026-11-27",
@@ -984,8 +984,8 @@
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4068,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2690
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2707
     },
     {
       "datum": "2026-11-28",
@@ -1000,8 +1000,8 @@
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 4054,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2681
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2695
     },
     {
       "datum": "2026-11-29",
@@ -1016,8 +1016,8 @@
       "kommun": "Boden",
       "registreringar": 266,
       "arbetstagare": 4106,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2728
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2742
     },
     {
       "datum": "2026-11-30",
@@ -1032,8 +1032,8 @@
       "kommun": "Boden",
       "registreringar": 258,
       "arbetstagare": 3987,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2707
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2721
     },
     {
       "datum": "2026-12-01",
@@ -1048,8 +1048,8 @@
       "kommun": "Boden",
       "registreringar": 258,
       "arbetstagare": 3987,
-      "mojliga_matchningar_registreringar": 136,
-      "mojliga_matchningar_arbetstagare": 2707
+      "mojliga_matchningar_registreringar": 137,
+      "mojliga_matchningar_arbetstagare": 2721
     },
     {
       "datum": "2026-12-02",
@@ -1064,8 +1064,8 @@
       "kommun": "Boden",
       "registreringar": 260,
       "arbetstagare": 4014,
-      "mojliga_matchningar_registreringar": 137,
-      "mojliga_matchningar_arbetstagare": 2725
+      "mojliga_matchningar_registreringar": 138,
+      "mojliga_matchningar_arbetstagare": 2739
     },
     {
       "datum": "2026-12-03",
@@ -1080,8 +1080,8 @@
       "kommun": "Boden",
       "registreringar": 259,
       "arbetstagare": 3911,
-      "mojliga_matchningar_registreringar": 138,
-      "mojliga_matchningar_arbetstagare": 2702
+      "mojliga_matchningar_registreringar": 139,
+      "mojliga_matchningar_arbetstagare": 2716
     },
     {
       "datum": "2026-12-04",
@@ -1096,8 +1096,8 @@
       "kommun": "Boden",
       "registreringar": 254,
       "arbetstagare": 3906,
-      "mojliga_matchningar_registreringar": 138,
-      "mojliga_matchningar_arbetstagare": 2701
+      "mojliga_matchningar_registreringar": 139,
+      "mojliga_matchningar_arbetstagare": 2714
     },
     {
       "datum": "2026-12-05",
@@ -1112,8 +1112,8 @@
       "kommun": "Boden",
       "registreringar": 253,
       "arbetstagare": 3896,
-      "mojliga_matchningar_registreringar": 138,
-      "mojliga_matchningar_arbetstagare": 2704
+      "mojliga_matchningar_registreringar": 139,
+      "mojliga_matchningar_arbetstagare": 2712
     },
     {
       "datum": "2026-12-06",
@@ -1128,8 +1128,8 @@
       "kommun": "Boden",
       "registreringar": 259,
       "arbetstagare": 3923,
-      "mojliga_matchningar_registreringar": 138,
-      "mojliga_matchningar_arbetstagare": 2708
+      "mojliga_matchningar_registreringar": 139,
+      "mojliga_matchningar_arbetstagare": 2716
     },
     {
       "datum": "2026-12-07",
@@ -1144,8 +1144,8 @@
       "kommun": "Boden",
       "registreringar": 259,
       "arbetstagare": 3895,
-      "mojliga_matchningar_registreringar": 139,
-      "mojliga_matchningar_arbetstagare": 2691
+      "mojliga_matchningar_registreringar": 140,
+      "mojliga_matchningar_arbetstagare": 2699
     },
     {
       "datum": "2026-12-08",
@@ -1160,8 +1160,8 @@
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 3919,
-      "mojliga_matchningar_registreringar": 139,
-      "mojliga_matchningar_arbetstagare": 2695
+      "mojliga_matchningar_registreringar": 140,
+      "mojliga_matchningar_arbetstagare": 2703
     },
     {
       "datum": "2026-12-09",
@@ -1176,8 +1176,8 @@
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 3884,
-      "mojliga_matchningar_registreringar": 138,
-      "mojliga_matchningar_arbetstagare": 2644
+      "mojliga_matchningar_registreringar": 139,
+      "mojliga_matchningar_arbetstagare": 2652
     },
     {
       "datum": "2026-12-10",
@@ -1192,8 +1192,8 @@
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 3897,
-      "mojliga_matchningar_registreringar": 139,
-      "mojliga_matchningar_arbetstagare": 2663
+      "mojliga_matchningar_registreringar": 140,
+      "mojliga_matchningar_arbetstagare": 2671
     },
     {
       "datum": "2026-12-11",
@@ -1208,8 +1208,8 @@
       "kommun": "Boden",
       "registreringar": 263,
       "arbetstagare": 3897,
-      "mojliga_matchningar_registreringar": 139,
-      "mojliga_matchningar_arbetstagare": 2663
+      "mojliga_matchningar_registreringar": 140,
+      "mojliga_matchningar_arbetstagare": 2671
     },
     {
       "datum": "2026-12-12",
@@ -1224,8 +1224,8 @@
       "kommun": "Boden",
       "registreringar": 262,
       "arbetstagare": 3890,
-      "mojliga_matchningar_registreringar": 139,
-      "mojliga_matchningar_arbetstagare": 2659
+      "mojliga_matchningar_registreringar": 140,
+      "mojliga_matchningar_arbetstagare": 2667
     },
     {
       "datum": "2026-12-13",
@@ -1240,8 +1240,8 @@
       "kommun": "Boden",
       "registreringar": 261,
       "arbetstagare": 3943,
-      "mojliga_matchningar_registreringar": 140,
-      "mojliga_matchningar_arbetstagare": 2735
+      "mojliga_matchningar_registreringar": 141,
+      "mojliga_matchningar_arbetstagare": 2743
     },
     {
       "datum": "2026-12-14",
@@ -1256,8 +1256,8 @@
       "kommun": "Boden",
       "registreringar": 257,
       "arbetstagare": 3835,
-      "mojliga_matchningar_registreringar": 139,
-      "mojliga_matchningar_arbetstagare": 2695
+      "mojliga_matchningar_registreringar": 140,
+      "mojliga_matchningar_arbetstagare": 2703
     },
     {
       "datum": "2026-12-15",
@@ -1272,8 +1272,8 @@
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3777,
-      "mojliga_matchningar_registreringar": 141,
-      "mojliga_matchningar_arbetstagare": 2648
+      "mojliga_matchningar_registreringar": 142,
+      "mojliga_matchningar_arbetstagare": 2656
     },
     {
       "datum": "2026-12-16",
@@ -1288,8 +1288,8 @@
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3767,
-      "mojliga_matchningar_registreringar": 141,
-      "mojliga_matchningar_arbetstagare": 2646
+      "mojliga_matchningar_registreringar": 142,
+      "mojliga_matchningar_arbetstagare": 2654
     },
     {
       "datum": "2026-12-17",
@@ -1304,8 +1304,8 @@
       "kommun": "Boden",
       "registreringar": 255,
       "arbetstagare": 3758,
-      "mojliga_matchningar_registreringar": 141,
-      "mojliga_matchningar_arbetstagare": 2638
+      "mojliga_matchningar_registreringar": 142,
+      "mojliga_matchningar_arbetstagare": 2646
     },
     {
       "datum": "2026-12-18",
@@ -1320,8 +1320,8 @@
       "kommun": "Boden",
       "registreringar": 239,
       "arbetstagare": 3546,
-      "mojliga_matchningar_registreringar": 141,
-      "mojliga_matchningar_arbetstagare": 2629
+      "mojliga_matchningar_registreringar": 142,
+      "mojliga_matchningar_arbetstagare": 2637
     },
     {
       "datum": "2026-12-19",
@@ -1336,8 +1336,8 @@
       "kommun": "Boden",
       "registreringar": 230,
       "arbetstagare": 3460,
-      "mojliga_matchningar_registreringar": 140,
-      "mojliga_matchningar_arbetstagare": 2605
+      "mojliga_matchningar_registreringar": 141,
+      "mojliga_matchningar_arbetstagare": 2613
     },
     {
       "datum": "2026-12-20",
@@ -1522,6 +1522,22 @@
       "arbetstagare": 343,
       "mojliga_matchningar_registreringar": 41,
       "mojliga_matchningar_arbetstagare": 308
+    },
+    {
+      "datum": "2027-01-01",
+      "kommun": "Boden",
+      "registreringar": 141,
+      "arbetstagare": 1823,
+      "mojliga_matchningar_registreringar": 141,
+      "mojliga_matchningar_arbetstagare": 1823
+    },
+    {
+      "datum": "2027-01-01",
+      "kommun": "Luleå",
+      "registreringar": 41,
+      "arbetstagare": 292,
+      "mojliga_matchningar_registreringar": 41,
+      "mojliga_matchningar_arbetstagare": 292
     }
   ]
 }
